@@ -1,0 +1,56 @@
+Project Izumi d2vzw — fix4 hardware checkpoint
+
+Use official TWRP 3.6.2_9-0. Keep the LE6 unlocked bootloader and MF1 modem.
+This is a full ROM update, not a boot-only TAR. It changes boot and system only.
+Recovery development remains deferred. Hardware success is not yet established.
+
+Before installation
+Keep a known-good Boot/System/Data backup and important files on external SD/PC.
+ZIP: 628,934,780 bytes
+SHA256: cdee6795118b1cae3164de498a3d8d7869db638844f9045f19366e770bad7db9
+Use the accompanying .sha256sum to verify the downloaded ZIP:
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix4.zip SHA256
+Compare with the supplied checksum before sideloading.
+
+Update the existing Izumi installation
+Do not wipe Data, System, EFS or firmware partitions for this update.
+In official TWRP choose Advanced -> ADB Sideload, then run:
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix4.zip
+After successful installation, reboot System. Do not install the Izumi recovery.
+If the phone is no longer running Izumi, restore the matching Izumi backup first
+or follow the fresh-install instructions; this checkpoint assumes the existing
+Izumi data from fix3.
+
+Observe Samsung splash -> Izumi animation -> Android setup. Record display,
+touch, startup sound, vibrations and whether USB enumerates. Allow up to about
+10 minutes for a first-boot observation; no deliberate music delay is added.
+
+ADB remains authenticated. An unauthorized entry is useful evidence of working
+USB; authorize this PC when the screen permits. Debug builds default to adb,
+but persisted USB preferences can override that default.
+  adb devices -l
+  adb logcat -b all -v threadtime > izumi-fix4-logcat.txt
+Stop capture with Ctrl+C after failure or setup. Once authorized:
+  adb shell getprop sys.boot_completed
+  adb shell getenforce
+  adb shell "getprop ro.bootloader; getprop gsm.version.baseband"
+  adb shell "cat /proc/mounts; ls -lZ /dev/mpu /dev/mpuirq /dev/timerirq" > izumi-fix4-mounts-sensors.txt
+
+If the screen remains black or ADB cannot be authorized
+Return directly to official TWRP using a warm/button restart if possible.
+Avoid a battery pull: last_kmsg is retained in RAM and can disappear after loss
+of power. Do not boot another Android ROM before capturing the failed boot.
+  adb shell cat /proc/last_kmsg > izumi-fix4-last_kmsg.txt
+Mount Data in official TWRP, then:
+  adb pull /data/tombstones izumi-fix4-tombstones
+  adb pull /tmp/recovery.log izumi-fix4-fallback-recovery.log
+Pstore is not enabled. If last_kmsg is missing, report that and keep tombstones.
+Restore the matching known-good Boot/System/Data backup if needed.
+
+Confirmed fixes are source/build validated, not hardware validated:
+- disable unsupported GLES3 background blur that aborted SurfaceFlinger;
+- include correctly labeled efs/persist/firmware-mdm root mount directories;
+- connect Android 11 adbd to FunctionFS on the Samsung USB gadget.
+Sensor HAL inv_set_mpu_sensors crash remains unresolved. Audio registration,
+radio, startup sound and the rest of the functionality matrix remain unverified.
+No SPL increase, SELinux permissive mode, authentication bypass or firmware flash.

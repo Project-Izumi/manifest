@@ -1,0 +1,13 @@
+{
+  "hardware_validated": false,
+  "mountpoints": {
+    "efs": "efs_file",
+    "persist": "persist_file",
+    "firmware-mdm": "firmware_file"
+  },
+  "blur_opt_out": true,
+  "adb_authenticated": true,
+  "adb_debug_default": true,
+  "functionfs_init": true,
+  "functionfs_kernel_symbols": true
+}

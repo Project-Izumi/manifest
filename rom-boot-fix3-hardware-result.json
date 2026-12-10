@@ -1,0 +1,17 @@
+{
+  "candidate": "boot-fix3",
+  "owner_observation": "Samsung splash followed by black screen; no crash to bootloader reported",
+  "boot_success": false,
+  "first_stage_mount_verified": true,
+  "adb_status": "absent on host",
+  "next_evidence": "adb devices -l; live logcat if authorized; otherwise last_kmsg from official TWRP before another Android boot",
+  "second_stage_android_services_running": true,
+  "data_cache_ext4_mounts_verified": true,
+  "last_kmsg_received": true,
+  "confirmed_packaging_defect": "efs, persist and firmware-mdm mount directories absent from read-only root image",
+  "pending_diagnosis": "Sensor HAL inv_set_mpu_sensors null dereference; audio HAL registration still unverified",
+  "shutdown_cause": "Owner confirmed power-button-forced shutdown",
+  "display_failure": "SurfaceFlinger aborts: Blurs require OpenGL ES 3.0. Please unset ro.surface_flinger.supports_background_blur",
+  "usb_source_defect": "Android 11 adbd requires FunctionFS; S3 gadget lacked FunctionFS integration",
+  "tombstones_received": true
+}

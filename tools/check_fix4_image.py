@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Check fix4 properties and mountpoint labels in the actual sparse system image."""
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+
+root = Path.cwd()
+product = root / 'android/out/target/product/d2vzw'
+system = product / 'obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.img'
+record = {'hardware_validated': False, 'mountpoints': {}}
+with tempfile.TemporaryDirectory(prefix='izumi-fix4-') as temp:
+    raw = Path(temp) / 'system.raw'
+    subprocess.run([str(root / 'android/out/host/linux-x86/bin/simg2img'), str(system), str(raw)], check=True)
+    def read(command):
+        return subprocess.run(['debugfs', '-R', command, str(raw)], check=True, capture_output=True, text=True).stdout
+    for name, label in [('efs', 'efs_file'), ('persist', 'persist_file'), ('firmware-mdm', 'firmware_file')]:
+        stat = read('stat /' + name)
+        assert 'Type: directory' in stat, stat
+        assert 'u:object_r:' + label + ':s0' in stat, stat
+        record['mountpoints'][name] = label
+    props = '\n'.join(read('cat ' + name) for name in ['/system/build.prop', '/system/product/build.prop', '/default.prop'])
+    assert 'ro.surface_flinger.supports_background_blur=1' not in props
+    assert 'ro.adb.secure=1' in props
+    assert 'persist.sys.usb.config=adb' in props
+    usb = read('cat /init.qcom.usb.rc')
+    assert 'mount functionfs adb /dev/usb-ffs/adb uid=2000,gid=2000' in usb
+    assert 'setprop sys.usb.ffs.aio_compat 1' in usb
+    assert 'setprop ro.adb.nonblocking_ffs false' in usb
+    record.update(blur_opt_out=True, adb_authenticated=True, adb_debug_default=True, functionfs_init=True)
+symbols = (product / 'obj/KERNEL_OBJ/System.map').read_text()
+assert all(name in symbols for name in [' ffs_function_init', ' ffs_function_bind_config', ' ffs_function_enable'])
+record['functionfs_kernel_symbols'] = True
+Path('records/fix4-image-validation.json').write_text(json.dumps(record, indent=2) + '\n')
+print(json.dumps(record, indent=2))

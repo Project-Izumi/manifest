@@ -1,0 +1,39 @@
+Project Izumi d2vzw — userspace/USB bring-up fix4
+
+Hardware evidence from fix3:
+- Android second-stage init and hwservicemanager run; data/cache mount ext4.
+- 17 SurfaceFlinger tombstones abort on GLES3-only background blur.
+- 17 sensor-service tombstones dereference null in inv_set_mpu_sensors.
+- No ADB enumeration. The final PMIC shutdown was owner-forced.
+
+Changes:
+- Opt d2vzw out of Kasumi's GLES3 background blur capability advertisement.
+  Preserve other theme resources; no GPU blob replacement.
+- Precreate efs, persist and firmware-mdm in the read-only root image.
+  Label firmware-mdm with the existing firmware_file type. No new access grants.
+- Adapt jf 720da9f4156a04865c294f6ee6dbc48bd9bbb356 FunctionFS integration
+  into d2's Samsung composite gadget. Preserve existing USB functions.
+  Callbacks resolve the existing gadget rather than a function pointer cleared
+  on composition changes. This binds descriptors even before selection and
+  avoids the later jf rebind path, incompatible with this f_fs bound-bit check.
+- Mount FunctionFS and select Android's existing synchronous/v1 fallback path.
+  No FunctionFS AIO, whole USB-driver transplant, or adbd authentication bypass.
+- Default debug builds to adb USB configuration; ro.adb.secure remains 1.
+  Persisted user USB preferences may override this default.
+
+Known limitations:
+Sensor-service crash remains unresolved; audio registration, radio, startup
+sound and other hardware still require runtime diagnosis. Compilation does not
+prove display or USB functionality. Recovery remains deferred and unchanged
+on the phone. No firmware/bootloader/EFS/NV flashing or SPL change.
+
+This update changes the system image as well as boot. Install the complete
+fix4 ZIP with official TWRP; the old boot-only workflow is insufficient.
+
+Build: records/rom-build-25.log, successful.
+ZIP: 628934780 bytes; SHA256 cdee6795118b1cae3164de498a3d8d7869db638844f9045f19366e770bad7db9
+Boot: 4993024 bytes / 10485760 capacity.
+System: 1572864000 bytes / 1572864000 capacity;
+58724352 bytes free inside ext4.
+ZIP CRC, development signature, unchanged installer actions and tested
+ENOSYS-compatible updater all passed. See rom-fix4-audit.json.

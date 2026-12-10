@@ -886,12 +886,12 @@
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
   <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="github" revision="f4dd7153a0da3d5723690e2fda7ac0e80c98b18b" />
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="c8b8bf7f2791e9eb74395fdee78e684b56635330" />
-  <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="be711fb4242b624e29f0f8c2c20d3c692f9908af" />
-  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="72ac5e44c64268dbff7e7d992e529e3c1e80afed" />
-  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="01ebbd95e85bdcb151b4d9b27299caa174db4d71" />
-  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="0ffc7706c94a44578f9f8c401185863c51cb0e9d" />
+  <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
+  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="cfcb2e88175251720286db6d59a0ca062d30e882" />
+  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="eac14d4e8ef958e445c8e9bbeece261e2d956d5b" />
+  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="dd318a9235787b07092516a7b85b9214cd79d366" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
-  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3" />
+  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="9394c5a71bad4f4f0d16b0a6ace0ba20f4a3e0fd" />
   <project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="434297f8334a00e529b1b7087dfc294cc15970d9" />
   <project name="Project-Izumi/frameworks_av" path="frameworks/av" remote="github" revision="0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9" />
   <project name="Project-Izumi/frameworks_native" path="frameworks/native" remote="github" revision="0ab1665f879b527ee87ef3521a3007e5c7c83bf2" />

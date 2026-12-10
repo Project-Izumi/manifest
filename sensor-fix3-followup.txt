@@ -1,0 +1,8 @@
+Tombstone: libmllite inv_set_mpu_sensors+132 null dereference after MPLSensor::initMPL.
+Potential access-path issue: current policy has no specific /dev/mpu or
+/dev/mpuirq labels; /dev/timerirq uses timerirq_dev with the historical
+system_server grant, while Android 11 runs sensors in hal_sensors_default.
+Do not treat this as a proven cause without device nodes/AVC or HAL logs.
+Next capture: ls -lZ /dev/mpu /dev/mpuirq /dev/timerirq, all-buffer logcat,
+last_kmsg/AVCs. Determine actual labels, failed open/ioctl and required operations
+before changing labels/grants. No permissive workaround or blob patch applied.

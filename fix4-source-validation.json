@@ -1,0 +1,9 @@
+{
+  "hardware_validated": false,
+  "kernel_ffs_symbols": true,
+  "mirrors_match": {
+    "sources/kernel-d2/drivers/usb/gadget/android.c": true,
+    "sources/d2vzw/izumi_d2vzw.mk": true,
+    "sources/vendor-kasumi/config/common_full.mk": true
+  }
+}
