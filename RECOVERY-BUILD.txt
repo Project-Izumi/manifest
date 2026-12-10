@@ -27,6 +27,16 @@ Output: out/target/product/d2vzw/recovery.img. Verify its byte count against
 10,485,760 before installation. Hardware test instructions are in RECOVERY-TEST.txt.
 No cosmetic theme changes precede the owner's basic recovery validation.
 
+The agreed visual direction is a simple built-in replacement for the default
+theme: pastel blue/pink/lavender, compact Konata artwork and Izumi branding.
+Use TW_CUSTOM_THEME to select Izumi's ui.xml, splash and image assets instead
+of the stock portrait theme. Retain recovery actions, readable controls and
+upstream attribution. Shared fonts/language resources can be retained. Package
+only the selected theme; remove stale generated stock resources when switching.
+The 426 KiB remaining is extra partition headroom, not the entire theme budget:
+replacement artwork also reuses the space occupied by the stock theme assets.
+Do not depend on a /data theme ZIP, so factory resets cannot remove the theme.
+
 The recovery ramdisk uses XZ with CRC32, ARM-Thumb filtering and a 32 MiB
 dictionary. The selected d2 kernel enables CONFIG_RD_XZ and the ARM-Thumb
 decoder. Plain XZ gave no useful size saving over the earlier LZMA ramdisk;
