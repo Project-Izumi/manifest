@@ -1,0 +1,434 @@
+{
+  "target": "d2vzw",
+  "integrated_patches": [
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "570aa968a6a8c5817f1385f2b2e9e3b58ffd88df",
+      "izumi_commit": "024c8e6b020716bb553145f63a49b67a1e0529f7",
+      "description": "Serialize ASHMEM_SET_SIZE against mmap to prevent memory corruption",
+      "validation": "ARM kernel zImage build passed; no hardware validation"
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "5a57aba37eafa34bec7ff67e7254ace5d675951b",
+      "izumi_commit": "b83262ec14842ccd7ec2c5e4644f5c8bec5dc9a1",
+      "description": "Reject ashmem mappings larger than the backing object",
+      "validation": "ARM kernel zImage build passed; no hardware validation"
+    },
+    {
+      "repository": "android/external/giflib",
+      "upstream_repository": "https://github.com/LineageOS/android_external_giflib",
+      "upstream_commit": "529b42ce81e5ec1537ef40e91758e82af3cc935e",
+      "izumi_commit": "529b42ce81e5ec1537ef40e91758e82af3cc935e",
+      "description": "Reject invalid GIF dimensions before image-size multiplication; Android bug 355461643",
+      "validation": "Changed C translation unit compiles with host compiler; Android build/runtime tests pending",
+      "integration": "fast-forward; baseline verified as ancestor; no customization delta"
+    },
+    {
+      "repository": "android/external/avb",
+      "upstream_repository": "https://github.com/LineageOS/android_external_avb",
+      "upstream_commit": "1d60cc7d977947a515f445039d2da7f17e1dff51",
+      "izumi_commit": "1d60cc7d977947a515f445039d2da7f17e1dff51",
+      "description": "Fail RSA verification on allocation failure",
+      "validation": "Changed C translation unit compiles with host compiler; Android build/runtime tests pending",
+      "integration": "fast-forward; baseline verified as ancestor; no customization delta"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "23253f956396229b387501e2b9c70d5f50b19735",
+      "izumi_commit": "23253f956396229b387501e2b9c70d5f50b19735",
+      "description": "Catch null HuffmanTables when decoding jpeg",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "b21b6e30316460e50670351bd91264e9b7352752",
+      "izumi_commit": "b21b6e30316460e50670351bd91264e9b7352752",
+      "description": "Fail fast in dng sdk if an invalid tag count is seen",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "fa5dc92bc06618b0f6f01c83ade91169f3f69e0b",
+      "izumi_commit": "fa5dc92bc06618b0f6f01c83ade91169f3f69e0b",
+      "description": "Crude DNG SDK 1.7.1 upgrade",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "6cf37cbb7a6759c410d372a5195f8d06efb06652",
+      "izumi_commit": "6cf37cbb7a6759c410d372a5195f8d06efb06652",
+      "description": "dng_area_task: Provide backwards compatibility with legacy blobs",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "9a92bdbec6416ce04ff358c938a24f0b4a5128c8",
+      "izumi_commit": "9a92bdbec6416ce04ff358c938a24f0b4a5128c8",
+      "description": "libbng_sdk: Make it available to vendor again",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "274d69ab4baf3ba442da3128c50eb5c6b72bc0ea",
+      "izumi_commit": "274d69ab4baf3ba442da3128c50eb5c6b72bc0ea",
+      "description": "Update to DNG SDK 1.7.1 2410",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "c9ea3bc598159574bb01ebb2559627e4cacbf2e6",
+      "izumi_commit": "c9ea3bc598159574bb01ebb2559627e4cacbf2e6",
+      "description": "Handle underflows in dng_opcode_MapTable",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "ef47f82f8436e0aa5c4ad3d9d68a4b0e9955e25f",
+      "izumi_commit": "ef47f82f8436e0aa5c4ad3d9d68a4b0e9955e25f",
+      "description": "Replace ubsan-minimal with throw",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "6afab7a5cc7244b6c461e7d0edc0996a4e0358e5",
+      "izumi_commit": "6afab7a5cc7244b6c461e7d0edc0996a4e0358e5",
+      "description": "Update dng_sdk to 1.7.1 2471",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/dng_sdk",
+      "upstream_repository": "https://github.com/LineageOS/android_external_dng_sdk",
+      "upstream_commit": "fe73a7026ef8b7bb9c06605eb4b5404f518edb07",
+      "izumi_commit": "fe73a7026ef8b7bb9c06605eb4b5404f518edb07",
+      "description": "Update to DNG SDK 1.7.1 2502",
+      "validation": "69/69 host C++ translation units compiled; Android link and runtime tests pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/libhevc",
+      "upstream_repository": "https://github.com/LineageOS/android_external_libhevc",
+      "upstream_commit": "6545b8916d5369c5a503525b47115f5f62f2a5a0",
+      "izumi_commit": "6545b8916d5369c5a503525b47115f5f62f2a5a0",
+      "description": "libhevcdec: Fix heap buffer overflow in ihevcd_get_tu_data_size",
+      "validation": "Android compilation and runtime validation pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/external/sonivox",
+      "upstream_repository": "https://github.com/LineageOS/android_external_sonivox",
+      "upstream_commit": "83082a72582da67e80dc23220d7e98d5494644dc",
+      "izumi_commit": "83082a72582da67e80dc23220d7e98d5494644dc",
+      "description": "fix buffer overrun in eas_wtengine",
+      "validation": "Android compilation and runtime validation pending",
+      "integration": "fast-forward from verified uncustomized AOSP ancestor"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "61a559858a814ab217e8a43f05e72c96b106ce15",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "MPEG4Extractor: Fix sample size boundary check in fragmentedRead",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "fd3b3b9441dd67a9304a30b2e93e73027d2cfe36",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix unbounded recursion in MPEG4Source::parseChunk",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "f0287b97bcbbec496154aee0918b595f6ab412c9",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "FrameDecoder: Add checks for parameters from format.",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "e9ce40c9372a16d4577fac0467fe6abc61e52ba8",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix stack buffer overflow in LWOmxNode::getParameter and getConfig",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "18a2e6ed435d8f0a90e1bf752b877384f3c57b9f",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix stack-buffer-overflow in StagefrightMetadataRetriever",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "7db8eb3de32436269109f8168d24f19d90cb24ce",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Camera: Fix heap OOB read/write in camera mappers",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "c58fdc4bcdb3880b636c4401444b0f5247283bd8",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "RESTRICT AUTOMERGE Camera3StreamSplitter: Add bounds check for slot index",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "ee776d0a5c760e5cfb04fd4a45db4b4f2b14d15b",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix MediaBuffer size-inflation off-by-32 bug",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "503b9ad86b6f06e2146fc7161cb13345a1dc174a",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix OOB in DynamicsProcessing MBC band processing",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "5e31af2cc6506b204adec846ff565d4c6b786950",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix heap-buffer-overflow in AudioAttributes unmarshalling",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "48da22cb7b4aec1c1270c327e3f71cacee9d292d",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "[media] Fix heap out-of-bounds write in MatroskaSource::read",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "18186d8f9b4dcaff242ae9ea9b74e6827f14a1cc",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix vulnerability in drmserver",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "dd564ba02f68bc0d06b2bac8530da3d2f5a894dd",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "mediandk: clean up AMediaCodec_getInput/OutputBuffer semantics",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "175ce9900d282d018e2175a4cc1727a35c2d21c6",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "omx: check HDR10+ info param size",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "c68f62f62fc3ffe077098e45f26ffa2fb3300d6c",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "StagefrightRecoder: Disabling B-frame support",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "2ce4fb76a2730e4eb8425f697ac7ec12f46d2a57",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Fix out of bounds read and write in onQueueFilled in outQueue",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "851ec53f482ec91fdcf9e5bbf709cdad3a338dc1",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "SoftVideoDecodeOMXComponent: validate OMX params for dynamic HDR",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/av",
+      "baseline": "84f1af22c9c6cee00ead9e8717484ce4fcaa07a5",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_av",
+      "upstream_commit": "83f0087cc9f4e6a9d3b0b5a1dbca0b2a0533ffe8",
+      "izumi_commit": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+      "description": "Validate OMX Params for VPx encoders",
+      "validation": "Clean merge and git diff --check; Android build and runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "af2023f0bd5690feac6cfc8bcc08179a8021ce60",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "Fix touch occlusion bypass via closed input channels",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "103c04dc9ff92585765f9076959be684351064c3",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "Check mDataPos to see if the Parcel needs to grow",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "7435f9b016cd239ae943f20d1469a72fe81e1019",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "BACKPORT: Ensure objects remain valid after calling policy",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "3ef7238b5f5a913995cb37316b145b789dc3212f",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "Set mDataSize properly in appendFrom",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "dcdb887085c570a0a7e6794d1f4ca3d9fb3b0785",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "Protect objects in Parcel::appendFrom",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "9f06421405423e993a22c4188144a3742f7aded0",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "[DO NOT MERGE] Send dim layer in input list",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "c257bb7ffa26ebd8aee5054659924ba74287d41f",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "servicemanager: set consistent flags for self-reg",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "540cf0436637c837867d48b65c8bafbf1fe5f720",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "libbinder: Parcel: validate read data before write",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "afe091e8cba76bf91e79b136b1d9f80c7c36eebd",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "libbinder: Parcel: grow rejects large data pos",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "android/frameworks/native",
+      "baseline": "3efd43531471960827265253039d25dd0ec9284f",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_native",
+      "upstream_commit": "72ed4a53bb2655826214f219c8e36d9d0de66550",
+      "izumi_commit": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+      "description": "binder: fix FD handling in continueWrite",
+      "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
+      "integration": "merge preserving Kasumi history"
+    }
+  ],
+  "reported_spl_changed": false,
+  "status": "partial-security-integration-source-sync-in-progress",
+  "limitations": [
+    "Most Android userspace security merges remain pending source synchronization",
+    "Kernel 3.4.112 security comparison is pending",
+    "Proprietary GPU, radio and firmware coverage is unverified"
+  ]
+}

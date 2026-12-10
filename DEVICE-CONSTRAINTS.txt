@@ -1,0 +1,21 @@
+Project Izumi hardware contract
+
+Target: Samsung SCH-I535, d2vzw only. SCH-S968C deferred.
+Owner requests microG enabled, with bundled su excluded. Root integration is
+deferred for the owner to handle later. WITH_SU must remain false. Google Play
+Services remain excluded; microG packaging and runtime still require validation.
+Owner reports currently locked bootloader, deliberately retained LG1-era firmware.
+Owner permits firmware no newer than MF1: MF1 IS A HARD UPPER LIMIT.
+Do not prescribe or package later Samsung firmware, bootloaders or stock OTAs.
+Do not upgrade firmware automatically. Continue source work against LG1 first.
+
+Izumi ROM installation must not write bootloader, modem, EFS, modemst, fsg,
+radio/NV, provisioning, or unrelated firmware partitions. Preserve their contents.
+Recovery flashing and ROM flashing remain separate, explicitly documented actions.
+Do not infer unlocked state from root access. Verify it before any image flashing.
+Do not use S4 partition sizes or Adreno 320 blobs for d2vzw.
+
+Legacy d2-common source declares boot/recovery 10485760 bytes each and system
+1572864000 bytes. These are SOURCE DECLARATIONS, not measured device capacities.
+Before installation, compare images against the device PIT and blockdev sizes.
+No physical-device validation or installation has taken place.

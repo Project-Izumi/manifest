@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Development source pins; full platform compatibility is not yet complete. -->
+<manifest>
+  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="46121ba6a274195da9b3ffc32fcdff5bb7614b17" />
+  <project name="LineageOS/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="e16e7463af1968700faac62c5d8ef3b47fc3e12b" />
+  <project name="LineageOS/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="a7b3e04537f963699db80392bad6c4137bfaa952" />
+  <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
+  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="6dfc2a4a669413d8a3758ce660fcd18b9c9568b4" />
+  <project name="lineageos4microg/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="b9107137de7b3afad5ca3234ddca71d86eb609c1" />
+  <remove-project name="frameworks_av" />
+  <project name="Project-Izumi/frameworks_av" path="frameworks/av" remote="github" revision="0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9" />
+  <remove-project name="frameworks_native" />
+  <project name="Project-Izumi/frameworks_native" path="frameworks/native" remote="github" revision="0ab1665f879b527ee87ef3521a3007e5c7c83bf2" />
+  <remove-project name="platform/external/giflib" />
+  <project name="LineageOS/android_external_giflib" path="external/giflib" remote="github" revision="529b42ce81e5ec1537ef40e91758e82af3cc935e" />
+  <remove-project name="platform/external/avb" />
+  <project name="LineageOS/android_external_avb" path="external/avb" remote="github" revision="1d60cc7d977947a515f445039d2da7f17e1dff51" />
+  <remove-project name="platform/external/dng_sdk" />
+  <project name="LineageOS/android_external_dng_sdk" path="external/dng_sdk" remote="github" revision="fe73a7026ef8b7bb9c06605eb4b5404f518edb07" />
+  <remove-project name="platform/external/libhevc" />
+  <project name="LineageOS/android_external_libhevc" path="external/libhevc" remote="github" revision="6545b8916d5369c5a503525b47115f5f62f2a5a0" />
+  <remove-project name="platform/external/sonivox" />
+  <project name="LineageOS/android_external_sonivox" path="external/sonivox" remote="github" revision="83082a72582da67e80dc23220d7e98d5494644dc" />
+  <project name="TheMuppets/proprietary_vendor_samsung" path="vendor/samsung" remote="github" revision="a421a47fc343e0ee56a26fa5be996feb7b3f28a8" />
+  <project name="LineageOS/android_hardware_samsung" path="hardware/samsung" remote="github" revision="lineage-18.1" />
+</manifest>

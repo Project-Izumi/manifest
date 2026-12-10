@@ -2,7 +2,6 @@
 <manifest>
 
   <!-- LineageOS additions -->
-  <project path="android" name="manifest" remote="kasumi" upstream="https://github.com/LineageOS/android|lineage-18.1" mirror="https://github.com/ProjectKasumi/manifest" />
   <project path="device/lineage/atv" name="LineageOS/android_device_lineage_atv" />
   <project path="device/lineage/car" name="LineageOS/android_device_lineage_car" />
   <project path="device/lineage/sepolicy" name="device_lineage_sepolicy" remote="kasumi" upstream="https://github.com/LineageOS/android_device_lineage_sepolicy|lineage-18.1" mirror="https://github.com/ProjectKasumi/device_lineage_sepolicy" />

@@ -1,140 +1,48 @@
-<div align="center">
-<img src="https://dl.ayokaacr.net/5:/Not%20ROM/KasumiBanner.png" />
-<h1>Project Kasumi</h1>
-</br>
-<strong><i> Another weebified custom ROM aiming to be a home for weebs. </i></strong>
-</br>
-<i> Based on Project Materium - Optimized LineageOS-based Android aftermarket firmware with extra features, developed by people all over the world. </i>
-</br>
+# Project Izumi — d2vzw Android 11 bring-up
 
------
+Project Izumi is an independent Lucky Star-themed distribution based on Project
+Kasumi and LineageOS 18.1. The initial and current target is SCH-I535 (`d2vzw`).
+Original upstream licenses, contributors and Kasumi attribution are retained.
+See README.kasumi.mkdn for the original foundation documentation.
 
-Getting started
----------------
-To get started with Android/Project Kasumi, you'll need to get
-familiar with [Repo](https://source.android.com/source/using-repo.html) and [Version Control with Git](https://source.android.com/source/version-control.html).
+**Development source: no complete Android 11 ROM or TWRP has been built or
+hardware-validated yet. Do not flash the raw kernel as a boot image.**
 
------
+The source-level security integration ledger is in security-integration.json.
+It distinguishes imported commits from build/runtime validation. The reported
+SPL has not been raised. Kernel and proprietary-component coverage is incomplete.
 
-Credits
--------
-- [**Project Materium**](https://github.com/ProjectMaterium)
-- [**LineageOS**](https://github.com/LineageOS)
-- [**LineageOSMod**](https://github.com/LineageOSMod)
-- [**ForkLineageOS**](https://github.com/ForkLineageOS)
-- [**los-modded**](https://github.com/los-modded)
-- [**Mint-OS**](https://github.com/Mint-OS)
-- [**PixelExperience**](https://github.com/PixelExperience)
-- [**halogenOS**](https://github.com/halogenOS)
-- [**AOSiP**](https://github.com/AOSiP)
-- [**OmniROM**](https://github.com/OmniROM)
-- [**ProtonAOSP**](https://github.com/ProtonAOSP)
-- [**hentaiOS**](https://github.com/hentaiOS)
-- [**NezukoOS**](https://github.com/NezukoOS)
-- [**crDroid**](https://github.com/crDroidAndroid)
-- [**Syberia Project**](https://github.com/syberia-project)
-- [**Project Sakura**](https://github.com/ProjectSakura)
-- [**Weeb Projekt**](https://github.com/WeebProject)
-- [**Wave Project**](https://github.com/Wave-Project)
-- [**PixelBoot**](https://github.com/PixelBoot)
-*********
-<a href="https://twitter.com/ProjectKasumi_">
-<img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=FFFFFF">
-</a>
-<a href="https://discord.gg/FRYUFtWDc6">
-<img src="https://img.shields.io/badge/Discord_Server-5865F2?style=for-the-badge&logo=discord&logoColor=FFFFFF">
-</a>
+## Acquire development sources
 
------
+Install Google's repo tool and Git LFS, then in an empty directory:
 
-To initialize your local repository using your trees, use a command like this:  
-```
-repo init --depth=1 -u https://github.com/ProjectKasumi/manifest.git -b kasumi-v1 --git-lfs --depth=1 --no-tags --no-clone-bundle
-```
-Now we need to sync just enough repos to get "Kasumi's Tools" up:
-```
-repo sync build/make external/tuuru vendor/kasumi
-```
-Then, to sync full source up:
-```
-. build/envsetup.sh
-reposync auto
-```
-And to start build:
-```
-play live kasumi_<devicecodename>-userdebug
+```sh
+repo init -u https://github.com/Project-Izumi/manifest -b izumi-11 --depth=1 --git-lfs --no-clone-bundle
+repo sync -c --no-clone-bundle --no-tags -j6
 ```
 
-Also remember to check [build flags](https://github.com/ProjectKasumi/build_flags) for customizing your build further (E.g. shipping with Lawnchair instead of Trebuchet).
+The modified device/kernel/framework repositories and imported library updates
+are pinned. Other baseline repositories still track upstream branches: this is
+NOT yet a complete release lockfile. A fully resolved manifest must be exported
+and audited after synchronization and integration finish.
 
------
+The intended lunch target is `izumi_d2vzw-userdebug`. Remaining compatibility
+work prevents treating that target as a supported build. Missing or obsolete
+repositories are still being audited; full synchronization is not yet verified.
 
-Submitting Patches
-------------------
+Kasumi's `reposync auto` and `play live` helpers were inspected. The former uses
+force-sync and disables repo verification; the latter cleans by default and
+uses twice the CPU count. Use explicit commands during development instead.
 
-Patches are always welcome! To submit one, email the lead developer
-at windowz414[at]projectkasumi[dot]xyz with your patch in this format;
+## Device constraints and defaults
 
-</div>
+- Firmware is deliberately LG1-era. MF1 is the owner's HARD upper limit.
+- Never bundle bootloader, modem, EFS/NV or provisioning writes.
+- microG included; Google Play Services and bundled su excluded.
+- Native bootanimation audio and persistent sound toggle are required, default
+  on. An original test cue is used until music is supplied locally.
+- Existing online Lucky Star artwork only; no generated artwork.
+- No archived WSL disk was accessed. This is independent of Project Kousaka.
 
-Subject: `{<relevant repo name>} [PATCH] <commit subject>`
-
-```
-<commit description>
-
-Signed-off-by: Your Name <user@example.com>
-
----
-<diff of your patch>
-```
-
-Here's an example for you;
-
-Subject: `{frameworks_base} [PATCH] PixelPropsUtils: Make CTS/Play Integrity pass again`
-
-```
-The logic behind CTS and Play Integrity has been updated today it now
-checks the product and model names against the fingerprint and if
-they do not match the CTS profile will fail.
-
-Test: Boot, check for CTS and Play Integrity
-
-Change-Id: I089d5ef935bba40338e10c795ea7d181103ffd15
-Signed-off-by: Dyneteve <dyneteve@hentaios.com>
-Signed-off-by: Beru Hinode <windowz414@1337.lgbt>
----
- .../android/internal/util/custom/PixelPropsUtils.java | 11 +++--------
- 1 file changed, 3 insertions(+), 8 deletions(-)
-
-diff --git a/core/java/com/android/internal/util/custom/PixelPropsUtils.java b/core/java/com/android/internal/util/custom/PixelPropsUtils.java
-index 18aa51998e536..2ad7eccdcb192 100644
---- a/core/java/com/android/internal/util/custom/PixelPropsUtils.java
-+++ b/core/java/com/android/internal/util/custom/PixelPropsUtils.java
-@@ -179,18 +179,13 @@ private static void setPropValue(String key, Object value){
-     }
- 
-     private static boolean isCallerSafetyNet() {
--        return Arrays.stream(Thread.currentThread().getStackTrace())
-+        return sIsGms && Arrays.stream(Thread.currentThread().getStackTrace())
-                 .anyMatch(elem -> elem.getClassName().contains("DroidGuard"));
-     }
- 
-     public static void onEngineGetCertificateChain() {
--        // Check stack for SafetyNet
--        if (sIsGms && isCallerSafetyNet()) {
--            throw new UnsupportedOperationException();
--        }
--
--        // Check stack for Play Integrity
--        if (sIsFinsky) {
-+        if (isCallerSafetyNet() || sIsFinsky) {
-+            Log.i(TAG, "Blocked key attestation sIsGms=" + sIsGms + " sIsFinsky=" + sIsFinsky);
-             throw new UnsupportedOperationException();
-         }
-     }
-```
-
-Not necessary but you might as well want to attach the patch file in
-the email just in case. :)
-
-Example patch: https://github.com/ProjectKasumi/frameworks_base/commit/7dac8b45642e9db401cfdadabc16ebd95aa01cd8.patch
+Read DEVICE-CONSTRAINTS.txt before any hardware work. Unlocking and installation
+instructions will be provided only with a validated recovery/ROM test package.
