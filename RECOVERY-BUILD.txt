@@ -24,24 +24,24 @@ is replaced. The old prebuilts/python/linux-x86/2.7.5 tree is missing zlib.
 Newer host distributions also need the old ncurses/tinfo compatibility libraries.
 
 Output: out/target/product/d2vzw/recovery.img. Verify its byte count against
-10,485,760 before installation. Hardware test instructions are in RECOVERY-TEST.txt.
-No cosmetic theme changes precede the owner's basic recovery validation.
+10,485,760 before installation. Combined test instructions are in HARDWARE-TEST.txt.
+The previous unthemed candidate is retained; neither candidate is hardware-tested.
 
-The agreed visual direction is a simple built-in replacement for the default
-theme: pastel blue/pink/lavender, compact Konata artwork and Izumi branding.
-Use TW_CUSTOM_THEME to select Izumi's ui.xml, splash and image assets instead
-of the stock portrait theme. Retain recovery actions, readable controls and
-upstream attribution. Shared fonts/language resources can be retained. Package
-only the selected theme; remove stale generated stock resources when switching.
-The 426 KiB remaining is extra partition headroom, not the entire theme budget:
-replacement artwork also reuses the space occupied by the stock theme assets.
-Do not depend on a /data theme ZIP, so factory resets cannot remove the theme.
+The selected TW_CUSTOM_THEME implements the owner's minimalist design: pastel
+blue headers, pink geometric stars, charcoal/slate backgrounds and off-white
+labels. It replaces the stock theme, preserves recovery actions and touch
+placements, and retains TeamWin attribution. No character artwork or animations
+are included. Stock logo/splash/animation images are removed from the ramdisk.
+Shared fonts/languages remain, with a 6,348-byte Japanese header font subset.
+The theme is built in and does not depend on a /data theme ZIP.
 
 The recovery ramdisk uses XZ with CRC32, ARM-Thumb filtering and a 32 MiB
 dictionary. The selected d2 kernel enables CONFIG_RD_XZ and the ARM-Thumb
 decoder. Plain XZ gave no useful size saving over the earlier LZMA ramdisk;
 the filter reduces the complete candidate by 90,112 bytes to 10,049,536 bytes,
-leaving 436,224 bytes of partition headroom. See twrp-compression-comparison.json.
+leaving 436,224 bytes of partition headroom for that unthemed reference. The final
+themed image is 10,051,584 bytes, only 2,048 bytes larger, leaving 434,176 bytes
+(424 KiB). See RECOVERY-THEME.txt and recovery-themed-image-audit.json.
 
 Host stream-compatibility check (requires a C compiler with ASan/UBSan):
   python3 .repo/manifests/tools/test_kernel_xz.py kernel/samsung/d2 out/target/product/d2vzw/ramdisk-recovery.img out/target/product/d2vzw/ramdisk-recovery.cpio

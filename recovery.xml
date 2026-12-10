@@ -9,7 +9,7 @@
   <project name="android" remote="omnirom" revision="1746d4b67b11c5565226fd277ad6e0ef2e55b0b4" />
   <project name="android_art" path="art" remote="omnirom" revision="3d61eee2ef65bcbdd818f3ceeae813980bb7779a" groups="pdk" />
   <project name="android_bionic" path="bionic" remote="omnirom" revision="37066b65aaefc64c7c1efceaedac7350daa918f6" groups="pdk" />
-  <project name="twrp_bootable_recovery" path="bootable/recovery" remote="izumi" revision="b11efc4585c4856d469d9d0d9867d15b58b67db3" />
+  <project name="twrp_bootable_recovery" path="bootable/recovery" remote="izumi" revision="c0f4fc0d4dd9092724c4c8470c45dce43e21ddf5" />
   <project name="twrp_build_make" path="build/make" remote="izumi" revision="18354666c5e41a20de7fdf242aa835be73aae7ce" groups="pdk">
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -247,6 +247,6 @@
   <project name="toolchain/binutils" revision="15d7fe529a4fc80dcbb21306e55cb55f7ec1cf4a" groups="pdk" />
   <project name="toolchain/pgo-profiles" revision="24bd8873cfbddd16a8fb4c485c6ffa3406a33489" groups="pdk" />
   <remote name="izumi" fetch="https://github.com/Project-Izumi" />
-  <project path="device/samsung/d2vzw" remote="izumi" name="twrp_device_samsung_d2vzw" revision="0bdb97cf8d95f8bbb0a8feb1334ba48d34d3c31a" />
+  <project path="device/samsung/d2vzw" remote="izumi" name="twrp_device_samsung_d2vzw" revision="9b885123692faad2fc8e9d03628068aa4e72b7de" />
   <project path="kernel/samsung/d2" remote="izumi" name="android_kernel_samsung_d2" revision="f9ad55885ff1f0c81f3b779372ed8058281ebf71" />
 </manifest>

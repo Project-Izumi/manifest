@@ -1,0 +1,2 @@
+PASS: kernel XZ_DYNALLOC/ARM-Thumb decoder reproduced 26805504 bytes
+CPIO SHA256: 4e6544ca98c820e54eb5730bbb8257ce2973dc63c62f5a52de1276d4b0bf51ad

@@ -1,0 +1,56 @@
+Project Izumi minimalist TWRP theme — build 2026-12-10
+
+Image: Izumi-TWRP-d2vzw-themed-untested-20261210.img
+SHA256: d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2
+Final image size:                 10,051,584 bytes
+Physical recovery capacity:       10,485,760 bytes
+Remaining capacity:                 434,176 bytes (424 KiB)
+Unthemed XZ reference size:       10,049,536 bytes
+Difference from unthemed XZ:          +2,048 bytes
+Requested minimum headroom:          131,072 bytes (128 KiB) — PASS
+
+These are the final committed-source build figures, superseding the intermediate
+10,055,680-byte themed build. Kernel/build metadata and compression can change
+slightly between builds; the reported difference compares the complete images.
+
+The built-in theme uses the requested blue/pink/charcoal/slate palette, the
+"Project Izumi • イズミ" header, smaller Team Win identification, and the existing
+two-column menu with pink stars beside off-white labels. Colors extend through
+headers, dialogs, navigation, selection controls, keyboard and progress bars.
+It is included in the recovery ramdisk, independent of /data and factory resets.
+
+Resources:
+- One original geometric transparent star PNG, 923 bytes, reused throughout.
+- Header-only IzumiHeaderSubset font, 6,348 bytes, derived from Noto Sans CJK
+  under the SIL Open Font License. Normal TWRP fonts and languages remain.
+- Existing UI images are recolored in place, with their dimensions preserved.
+- Removed logo.png, splashlogo.png and splashteamwin.png.
+- Removed indeterminate001.png through indeterminate012.png.
+- Replaced ui.xml, portrait.xml and splash.xml; no second stock theme is bundled.
+- The packaging rule clears stale generated resources before copying this theme.
+- TeamWin's GPL notice and the subset font's OFL notice are included.
+
+Validation:
+- Recovery compilation and the existing hard 10,485,760-byte image limit passed.
+- Final image header/addresses and 128 KiB reserve check passed.
+- The original Linux 3.4 XZ decoder reproduced the final CPIO under ASan/UBSan.
+- All 1,135 action nodes, 313 conditions and 104 touch definitions match upstream.
+- Interactive placements and image dimensions match; resources and glyphs resolve.
+- Header/button/body text contrast: 7.11:1 / 10.94:1 / 15.56:1.
+- The packaged ramdisk has theme version 5 and none of the superseded images.
+- No recovery executable, library or functional component was removed for theming.
+
+Functional changes and limits:
+The stock indeterminate animation is removed as requested; the determinate
+progress bar, operation text and numeric progress remain. The font subset covers
+the fixed branding header, not an entire Japanese translation. Recovery actions,
+partition mappings, backup/restore, ADB and sideload code are unchanged by the
+theme. The recovery binary is rebuilt to record its new source revision.
+
+Hardware rendering, touch, storage, backup/restore and ROM installation have not
+been tested on the phone. Izumi-TWRP-theme-preview.png is a 720x1280 host rendering
+of the actual theme resources, not a device screenshot. The unthemed XZ image and
+known-good TeamWin recovery-only fallback remain available.
+
+Sources: Project-Izumi/twrp_device_samsung_d2vzw commit 9b88512;
+Project-Izumi/twrp_bootable_recovery commit c0f4fc0; pinned in recovery.xml.

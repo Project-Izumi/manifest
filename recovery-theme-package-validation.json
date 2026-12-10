@@ -1,0 +1,35 @@
+{
+  "unmodified_elf_count": 135,
+  "changed_elfs": [
+    "sbin/recovery"
+  ],
+  "removed_files": [
+    "twres/images/indeterminate001.png",
+    "twres/images/indeterminate002.png",
+    "twres/images/indeterminate003.png",
+    "twres/images/indeterminate004.png",
+    "twres/images/indeterminate005.png",
+    "twres/images/indeterminate006.png",
+    "twres/images/indeterminate007.png",
+    "twres/images/indeterminate008.png",
+    "twres/images/indeterminate009.png",
+    "twres/images/indeterminate010.png",
+    "twres/images/indeterminate011.png",
+    "twres/images/indeterminate012.png",
+    "twres/images/logo.png",
+    "twres/images/splashlogo.png",
+    "twres/images/splashteamwin.png"
+  ],
+  "added_files": [
+    "twres/NOTICE-TeamWin.txt",
+    "twres/fonts/IzumiHeaderSubset-OFL.txt",
+    "twres/fonts/IzumiHeaderSubset.ttf",
+    "twres/images/izumi_star.png"
+  ],
+  "all_recovery_components_retained": true,
+  "theme_version": 5,
+  "hardware_validated": false,
+  "image_sha256": "d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2",
+  "packaged_assets_match_committed_theme": true,
+  "stock_fonts_byte_identical": true
+}

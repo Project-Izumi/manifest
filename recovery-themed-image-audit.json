@@ -1,0 +1,16 @@
+{
+  "image": "out/releases/Izumi-TWRP-d2vzw-themed-untested-20261210.img",
+  "image_bytes": 10051584,
+  "physical_partition_bytes": 10485760,
+  "remaining_bytes": 434176,
+  "minimum_reserved_bytes": 131072,
+  "headroom_check_passed": true,
+  "unthemed_xz_bytes": 10049536,
+  "difference_from_unthemed_xz_bytes": 2048,
+  "kernel_bytes": 3172144,
+  "ramdisk_bytes": 6876828,
+  "sha256": "d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2",
+  "ramdisk_compression": "XZ/ARM-Thumb/CRC32/32MiB",
+  "hardware_validated": false,
+  "build_log": "records/recovery-build-21.log"
+}
