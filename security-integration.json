@@ -422,6 +422,1816 @@
       "description": "binder: fix FD handling in continueWrite",
       "validation": "Clean merge and git diff --check; Android build/runtime tests pending",
       "integration": "merge preserving Kasumi history"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d237a6cb5e162a6d945d2e09dbe6b2f0cdf0325d",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disallow static shared library with different declaring package name",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "07ed66c5e454fd0850784e54fda72e9ff1e35a96",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RollbackManager: clamp rollbackLifetimeMillis to max 365 days",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "db59708c11e94f31e81e7c538839a44dc5745844",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix RollbackManager vulnerability letting INSTALL_PACKAGES holders commit Mainline rollbacks",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "bcfb000417038c781e95d7c781c852571903a09f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "SystemUI: Avoid lazy AssistManager init on AsyncTask",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "98fbee6ee9405c52f654d4f1d42cce976e539c15",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Sanitize alternate intents.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "dbc937cfccad88e41d0e8e01f6d86822e9bd840e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check cross user permissions for a given UID",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f41b2fcc9a741000db49a07b847ae30c17d550f8",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Clean up ownership transfer metadata on user removal",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "10f415aad8e6962a51fc79428911b0d5df0bbbe8",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[MTP] Fix lock-screen bypass via default USB functions on timeout",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0f58380ebde0266f34d077a02d543b71f8d2623c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Revoke SYSTEM_ALERT_WINDOW visibility when AppOp reverts to MODE_DEFAULT",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "93e7c796c4455b86787f8fbd446bc5526dc8d1f1",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Allow device admin install only in internal storage.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "90c787191e72339d3ae716e46beab0f94a7e886e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Cap oversized icons loaded via PackageManager to prevent crashes",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "1aa4eaa25efe8cb01196a8df0a246a649b0ed682",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Redact sensitive task info when caller lacks getTasksAllowed",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c824356d819c74046f95bec4865fcbbf692349d4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix integer overflow in ZipFileRO::getEntryFileName",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "825912a5b50df9795e82e208d54a773aff5026f8",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[WM] Limit task XML file size and persistable bundle size",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f027eee520013e8efcf063b6a91391500d2a4566",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Verify permissions for all activities in the Task",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "cd0f736b7b39ba946fa66f933a5c046fb7d2e349",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Restrict FLAG_TURN_SCREEN_ON for untrusted virtual displays",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "56c3402d1b8a2f56235710302c81a811aca4bb37",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Relocate PipInputConsumer activation logic in InputMonitor",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0f0df9f9694dceed526d8571658af1612785c62e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[udc-staging] Mitigate BAL bypass via Companion Device Manager",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2020e6bffc1fa86086fa448e8edf4bcb1d610947",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE: Fix integer underflow vulnerability in PduParser",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c11160d6ad9e32cf18e085efc6d0afff968dfb7f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "SystemUi UsbDialog: fix label vulnerability",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b602d2333414ce08f1ae642f51a2169aef0108bf",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add rowBytes=0 handling",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c5a4bfbd0aefc6d7e764f301a289747b22ae2d48",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Autofill SaveUi URL validation and FLAG_IMMUTABLE",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "23b12aed9a76962c99187fe7c9e2477a9299ec81",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Checking userId in com.android.server.pm.ComputerEngine#resolveContentProvider",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "403c5e6df062743eec5834a30888cc8a141d7291",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Parse authority to separate userId and non-user parts of it",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "60ca0ec028fc2b91f87581929fd2583adc367c00",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix shell command vulnerability in WindowManagerService",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2168a9eed0d9811889b10b579000cf83d37a7a1b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE: Sanitize MusicFx broadcast intents and restrict receivers",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "30cb4afefbd5269ec1ae526b3f664895ead9f018",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Preserve calling UID for HeavyWeightSwitcherActivity",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2f5cf1e4fc1e8b1480d3c27a855f95d6d45429f4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix potential OOM in PduParser by using stream skip",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "47dd03cf50409f40b777519af8cc23c1074736c4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix security vulnerabilities in PduParser.java",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "8d14a16b5d75cd471925b45b96a05ee417248673",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Fix boot-loop vulnerability in setPermissionGrantState",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "81e3ec4fe9da23c2638d6fb2c256f08f9279e506",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Sanitize labels in GrantCredentialsPermissionActivity",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b298f336f66784d9d85f0de81b7605e597dd6920",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Truncate long device admin descriptions",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "65ff5fc59c72d48cdbcb1bbfda9755272197e37b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Use byte count rather than string length for NMS component name check",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4995e401e85473ef0355a646a0a5aca6f4d73172",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Add size validation and trimming for ShortcutInfo objects.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f3904f8bd1f1201cfc0d3b9aab09f356d9ad8edf",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "CVE-2025-22442: set profile user restrictions earlier",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9966d66f55d6e075a7e2fd28c3e3ce4fec4b962f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE [ExternalStorageProvider] Revoke URI permissions by path",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "163cb4ef97bd38f7ea7f6541fcb3869f97bf16b4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix URI grant persistence bypass",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "048697f2bd3a780269efcb0d06df2d1d13446f44",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Filter ignorable Unicode codepoints in ExternalStorageProvider",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "6432e2cf6632de03b8ba48d1d18825f1c9b5350c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix potential NPEs in PduParser.parsePartHeaders",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "be29b9d8fd4fab4805fe164eaf0c33685877c538",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE: Fix vulnerabilities in PduParser",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "df6216609acdee3dad013f933e4b98570b97ed8a",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "ResStringPool: Validate styleCount and offsets",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "efefdac72742c9902a8ceb0c3272be41351df722",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate caller UID in openProxyFileDescriptor",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4bb4c97dd3a2fca4352823c806409c19268b7af1",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add bracket checking support to SQLiteTokenizer",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "650fdae837c8a25394cd217c177b7afbeba27c90",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix using the base type for checking",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2e4df0f79d7cb067a8a646bb8fe3e594d2488c24",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Properly parse meta_key in AccountsDb.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "bb674a8b7524ef308f5e52d5e505a5b5d5e5d47f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Harden startNextMatchingActivity() caller identity propagation.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "6d02bca250bbcb731e3ec23ada8baba0cb69be6b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate caller in SlicePermissionActivity to prevent spoofing.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2be6e27b4f726549874e728b9bfc375fc76cf57c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Sanitize intent selector in IntentForwarderActivity",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "beebd9f8be8e806e739a5832b5e7c352069d82f5",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix & speed up IntentForwarderActivityTest",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "557ec5dffbd8464d054931f890c1b51a0b76039b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Enforce suspend restrictions in startOp and noteOp paths",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "63b0f4f19b9028dc4003e9f47f034b802308a522",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Block adding toast windows to non-empty tokens.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0e7b7632f35749c54dc460a27f6624d2605856f9",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[res] Validate package ID range in LoadedArsc",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4ae4681bef1ea1289da7caf95f8ae2b4013ecb49",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate max proxy string length for proxySpec and exclusionList using PolicySizeVerifier.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "798d90ee081bcbb8021f20d7d675c181cbfe228f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Make sure we properly validate the XML attr size",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "505512626c156ed343d067b46e45981c48929f41",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add StorageManager.convert() check earlier in the stack so the command fails early instead of crashing system later.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "e49a68017dcbc469bc56840f0170de643b33d778",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate ResStringPool_header.styleCount",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "1df0ba8cd1a2053dfd7e8be3cd29c325a03fa5d3",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Allow default per-thread and per-process OnHeaderDecodedListeners",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "cbba20ddc169d0ca36bb49c1fd2b730da7af0d38",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Hide non system overlay window immediately if it is animating exit",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "388c248fab417c9c0c06f60be42549578fa3848b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Apply visibility policy to window state surface",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "838e8374935d75385a071cabade4b772dab62dcd",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Avoid NullPointer access when using the default icon",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "ecab6dd5ee987c8bd0116df0848bb01aa24c5192",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "NotificationHistory validate position value",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c858b5788fd8999405c2afc6bc3e55a6b9e8c1c6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Limit the number of services (NLSes, etc) that can be approved per user",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f69eddc3ba33aa94e75331deaab71f01a8ee3320",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE: Validate the position value for UsageEvent",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "ccf52acaa411103e47954c7f3cd1297c407badd7",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Be more strict about content types for message array",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "a49eb79248b904b22677776f9409aa662f096adb",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Prevent long press on profile notifs when locked",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "280890ff65d91fe81ed9518f8ff817a8ed5576ea",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Apps clearing self data shouldn't get permissions restored",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "551df1dbd2dd885eb60c45ae7d2b6fbcc0426e78",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Throw SecurityException as if no CLEAR_APP_USER_DATA permission",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "06e6b898444f9d6fe9c1afe9059b916d971eb844",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Prevent launchedFromPackage spoofing via FLAG_ACTIVITY_FORWARD_RESULT.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "ca6a17c5a906e02c3a125c8e01e98f330871a7a7",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Handle loadDescription OutOfMemoryError in DeviceAdminInfo",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "457def630828dfee977003a4bdd043028dcab8e6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Introduce InputMethodSubtypeSafeList",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "7572177febb67c586a1ed14362c1bce7a8591ddb",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Harden InputMethodInfo parsing against large metadata",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "a771d2e643c0af2cbb416c5753885df49f484f6b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Introduce InputMethodInfoSafeList",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d9be701a5486242049227756414446b91b66bb51",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Trim permission, permission group names",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9eca1d2f9153a18107d5b53895af145c067e224b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Only skip hide sensitive anim for showing public",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f3b3ddb8015312b3bdb80be655897833e905466a",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Adds property indicating presence of power button fingerprint sensor",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "229d877142c9258d154acb65ea9032b8afa88a52",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Keyguard: Allow user configurable fingerprint wake-and-unlock",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "611d42e45a7a166a30b10d0d822615466097b63c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Prevent accidental creation of PackagePreferences for non-existing packages",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f9d2665ef6ede23947234428a981fa1a8dcd142c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Don't allow 3p apps to become voice recognizer automatically",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "a0309acef0ee9bf2ddb0934d8bc228b005a28471",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Do not allow to set device owner while accounts present",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "5dc124cb8901077134d43d4c482c4d764d3b2068",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Allow an activity to start a new task via startNextMatchingActivity",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d6c80db0cae3227e63394d1ae169b77f1d8b7ee6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Sanitize window private flags based on caller permissions.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3500ece0f670200006a9b6077311403ca5c06f3f",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "print: Prevent cross-user icon access",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "e28ee49c82def7c16afec9b294232805630d348b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Don't allow read truncation or appending for file operations.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "86f5cf14fae7ba43be51d1b8ebf80625cebfc829",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Allow resetting the voice recognition service if its package uninstalled",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "dc74a2be72686bbf4b6be0ca10b79fb04a4463c0",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disallow factory reset while in DSU mode",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "e0d1546409beace36a1bad04d9484cb231651196",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Protect shell overriding the carrier config",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d750a478be62df6b2018327af2106938c622ddb0",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate IME metadata before parsing",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "062ba60b008043bd084abee11449589e214ae112",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add check to prevent resetting VPN always-on setting in safe mode",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "bce3af5598d7e143a718b443962cf6424d5ea445",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Delete updateNotificationChannelGroupFromPrivilegedListener",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "76c7e1fca7da21314f27cec9ecce989c3708e7f2",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add flag to exclude capability propagation when connecting MediaBrowser",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "442a305dbe2123a8b7919775bff0d2f0705cde09",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add WIU/BFSL allowlisting to MediaButtonReceiverHolder.send",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b459e3c36896e33a47f8e9d53fef2d5e27747efb",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[RESTRICT AUTOMERGE] Fix Autofill Inflating as User 0",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "00dfe18a23e3b79f21cedb581c54201bf0fbc940",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Systemservice change to propagate userId to MMSService",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f552fdbb3f57568757fe337c5e5b077d33247c5e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Implement onNullBinding() in autofill service connection",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4def25c557cbf8b0e9531458d9a0a203403cfb20",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "PrintSpooler: Require empty output for PDF",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "80968ddb38ee1ba0b9a0400ec588ce023519032b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check DPC package validity during package updates",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9bf153a6b4441a3f9436906a24e54b87a8fd2783",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "DevicePolicyManager: ignore invalid proxy settings",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "833112aacc4ce7b60a15b5f1e1e531643cb66763",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Ensuring valid packageName when granting slice permission",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c2498fa22db5d4cf3b6f3a3b220fd611f5785007",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix recording config mic indicator suppression",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4a8a4033c3cc0c75f3a48717435eccba92d1dace",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disallow PINNED in setLaunchWindowingMode",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "810aefc3d72e941b9251d96ee4a331d800432324",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check sound Uri permission when creating a notification channel",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3e8701119165f98b409b0d27ac39030ae7fb1699",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Prevent non-system ShutdownActivity from being launched by BatteryService",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d37a144e0a9decd5b273912734b6b40b86fe9836",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Calculate how much memory is used per account.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "364f00503f23749ea8cf6cfa46090a0a66cd5365",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Don't allow hiding SysUi",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "296d073b05385883e4f25a6c8dff2b0b09c150d9",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Avoid mixups between different CPSes in ZenModeConditions",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "32c321fcb046f8dc33758f2fef2b57448888ee89",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Sanitize cross-profile intents.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "63df02855ad5ff7302ee74ef7cc8396d2867df3b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Do not allow custom animation of untrusted Toast",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2f3e90e8b45362e26dbfa21f0dd0f7fd65909bee",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Use consistent animation when forcibly hiding non system overlay",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3c9e85d8fab86aef08cbeb894a235697fa4ddd6b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Revert \"[BACKPORT] Check sound Uri permission when creating a notification channel\"",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "81a9a97535bdcd381f26fd49d6e511f3b1ea1f0a",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "PM: Restrict subclass construction.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "1a00377c2e9ff9709c338519ca4e4dd7176c521b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Guard against excessively long package names and certificates.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "41afbc05becc24059792931cd20b422d3082b44b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "fix: Unbind an A11yService from onNullBinding",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c010b05391e4cf13c1e4127884323de1f6490fe4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Use ParceledListSlice for ZenModeConfig and AutomaticZenRules",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "6e51088cc83e2916cc4c0b7823ee7ecb6be5c8bc",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "DO NOT MERGE: Verify KeyEvents in IME",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "41d2263f4c481e9913cf0bcec4a18f0296f7d1e0",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "better handle assistant force stop",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "7c47e45f3728baf10f14fc75198809d258d4d1c8",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Remove invalid null check for callingPackage",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "7fe6bf1b5ef32d51dfec5392a9e46ed861ba5945",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Normalize home intent",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2a1e965bf2ea40df97115f875effa4df94e2046b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Allow core uids to register receiver as \"android\".",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d6dfa3624e0d2a47c5aa50355bb8b4fa9402d5de",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Impose a threshold on the number of attributed op entries returned in a binder call",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d592e393db5a29246db9747601c25827db9ebbfb",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add a list of Biometric protected packages",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0952fb2f5718f436d088dd02733fb22780f05a29",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Don't allow non-system uids to use \"android\" as calling package.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0e83e98f96b76cf9f3a3e4a1498b518ab0652dd7",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Avoid app pinning requests if the Task is already locked",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "6c04a0bc55cb504cd07321be55abb2a8a29b911e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disable \"Developer options\" by default for managed profiles.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3290c3bd2e4ba97c823c5af8a60f93a7b44be8c2",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Prevent media button receivers targeting activities",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "536272ae448a49db08781a77027a657b0af4fe74",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check underlying intent as well as intent selector",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b4fe4593d3771b72632ae1d525e99b2c8bda6fe0",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Remove notification content from icon a11y",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0fd56986d03c82d907fe40e19597f206b7578f67",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Get calling package name using a reliable API",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "6bce0d99dba411e88ccb5227d969c30d8e7620ab",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Fix settings activity showing background bp when createConfirmDeviceCredentialIntent() API is used.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "afa2e287c6960a9a80971861ecbdfa0a55e9cd75",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Check sound Uri permission when creating a notification channel",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "e9650287d9eff34dad0b4a139c003f15400d49f0",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Verify that the caller has permissions for the icons it provided.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9717cc835506b5b2c442294d481b9545075ec3ac",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE [PM] Fix the profile issue in UninstallerActivity",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4c910b7eef04a9c5e48d912db9cb24ce13ed82c5",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check account type returned by AbstractAccountAuthenticator.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "fe8571585eaa57e11b0c1516f35b788a22020e74",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Resolve cross account user icon validation.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "32699335ead48a0074f5191f1a09fab4fe9c3bdb",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] RESTRICT AUTOMERGE Use getLaunchedFromPackage instead of getCallingPackage",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "e4e2315218ad33c2d82ec89575ee065ee75fdb59",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "InputMethodSubtypeArray: prevent negative count injection",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "0b37f4a5dd19c1dde8087b320093514ad1ec7d1b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Always show all approved apps",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "d36c9e8b13808b0f8d9ba6b43ba89cdc81e89e89",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Update checkKeyIntent",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "631e7824e98f3f71e60e0c243a8e0f21e0432410",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "BACKPORT: Fix allowlist token issues",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9b177aac6c9792af1d79743d7d76e2025cd6d068",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Enforce hard limits on hosts per package and widgets per host.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3df494015ab7b97d2874596d2bb8abd9c75f9c4a",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "enforce limits for VisualVoicemailSmsFilterSettings properties",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b430aa5cfdea0b671f95425868f46f17349e5fa4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Properly handle onNullBinding() in appwidget service.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "54bd5738133843e51f5030e3fccd34558060cb5c",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Restrict access to directories",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "86d0a30c9d1279042b5c92ba18cd66e2dfb7a1dd",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Clear app-provided shortcut icons",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4ff0f7cc643add20f54ebd1f4605bb84686d29c4",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disallow device admin package and protected packages to be reinstalled as instant.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "840993d2dfa6e6a2a71e583425c4836b652e3dba",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Set no data transfer on function switch timeout for accessory mode",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "c183a5659396a0c701da012f847713ed6741f1d3",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RingtoneManager: allow video ringtone URI",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "1bfa66e01fb58c887faacd70af4ee5885a719d82",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Remove authenticator data if it was disabled.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "21fe827363afbea88f55d5616b26824cfc75fe85",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[RESTRICT AUTOMERGE] Check whether installerPackageName contains only valid characters",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "b5baa57a092edceb21da40e2c551e2e3c2cc7a4b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Prevent Sharing when FRP enforcement is in effect",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f3f6f35a6a9dff254aaf8b0fdf846fa54a2633d2",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fail parseUri if end is missing",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "ee2a93393c508140021efd4224c56c0e18793ba6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Update AccountManagerService checkKeyIntent.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "621a1b01770f019509e5c3cb52b8e82a32e0c687",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "DO NOT MERGE Ignore - Sanitized uri scheme by removing scheme delimiter",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "35460f50621823ddce6b8047ab84ef2f21616ff9",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Hide SAW subwindows",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2f3a331071d464dacb2560578f19eeb0f03e9013",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Restrict USB poups while setup is in progress",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "be90ae8f1c8a006fe3bf4f77e75c9b7ec6b3a89e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "RESTRICT AUTOMERGE Backport preventing BAL bypass via bound service",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2f2733bf7d954fc7aa5dbcda4b7db36d9c65e1cd",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix security vulnerability of non-dynamic permission removal",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "17a67f51161d760283756010386b763aaa56d37e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Verify UID of incoming Zygote connections.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9c35c911b6c230d55fac943d09c3e2a9d27fb218",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[RESTRICT AUTOMERGE][PM] Send ACTION_PACKAGE_CHANGED when mimeGroups are changed",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "64813dc5f303f62179a1f2da4f759cb4927705f5",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Added throttle when reporting shortcut usage",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f20f10fa933c1b461e7bc9e76afcab37d967e932",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check permissions for CDM shell commands",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "364678624e79c3fffb5d450c67b529bf74b4afc8",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "AccessibilityManagerService: remove uninstalled services from enabled list after service update.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "365e0df54f2d6b2b754715740b62ffe958f65bb7",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check hidden API exemptions",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "5027ca40a3fd82b56364ac9a09e39c47ae937995",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add in check for intent filter when setting/updating service",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "9cc7544466d0d8d2d28500c1fb734b514faa5346",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Add more checkKeyIntent checks to AccountManagerService.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "42dba439bb10f23293d921c661119abb53f56a6e",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix error handling for non-dynamic permissions",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "1ed5fe5a8891959e134859eb527e6836cb1da5ad",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Hide window immediately if itself doesn't run hide animation",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "fc78db0c3d8b9d7a0783b98303ed9b106ad2df4d",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Check for NLS bind permission when rebinding services",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "50933fc7aa384e67e7cb41d77e25163debf4e10b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Verify URI permission for channel sound update from NotificationListenerService",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "940a382e45277fd65120f086d30adeb9048ab83b",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "DO NOT MERGE: Fix ActivityManager#killBackgroundProcesses permissions",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "03b6379fc8edcdc4e6f3bfe0c26ae6c705268039",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "DO NOT MERGE: ActivityManager#killBackgroundProcesses can kill caller's own app only",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "f5cfeb7e9cf9cee222c9807a325be8b2e20b2151",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "[BACKPORT] Prioritize system toasts",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "4c99731a114f90a2e09acb365d98de57659c01cc",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Don't try to show the current toast again while it's showing.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "5d571dcd5c4388e4ce0559c9229b7bc1fad62975",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Fix security vulnerability that creates user with no restrictions when accountOptions are too long.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "49a1c1718dc77568184ecf20fe39a09c9bdbaa1a",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "isUserInLockDown can be true when there are other strong auth requirements",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "87cf1290d395e87a374c1f27844c7c69be1b3523",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "BACKPORT: Added limitations for attributions to handle invalid cases",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2ecd6454bdc56d600341e3a3de5833b582003622",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Close AccountManagerService.session after timeout.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "2858369096a82506e3821a19e29c3061b4550aed",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Disallow system apps to be installed/updated as instant.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "150445d690cc29c6c939136d83737ce0f5edd127",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Validate package names passed to the installer.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "3b73c1ca0aa3a205ceb010f010d9a2818b6bf6f6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Resolve custom printer icon boundary exploit.",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "ecb003c33be4655c3e40a074d44265b1c0e77081",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "Allow spoofing signingInfo for microG Companion/Services",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
+    },
+    {
+      "repository": "sources/frameworks-base-integration",
+      "baseline": "b1ccea09477dd3b222e3453283bfa956957ff7a8",
+      "upstream_repository": "https://github.com/LineageOS/android_frameworks_base",
+      "upstream_commit": "216a82f8590110c717b73ff8ebd74c578344f3a6",
+      "izumi_commit": "ff5bb40e0935658ceba0c9a0d70cae9dc1ff9992",
+      "description": "keylayouts: Nintendo ProCon: Map it like stock does",
+      "validation": "Three conflicting files individually resolved; git diff --check passed; Android compilation and runtime tests pending",
+      "integration": "Merge preserving Kasumi history; imported upstream range includes maintenance changes as well as security fixes"
     }
   ],
   "reported_spl_changed": false,

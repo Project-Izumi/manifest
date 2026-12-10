@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Development source pins; full platform compatibility is not yet complete. -->
 <manifest>
+  <remove-project name="frameworks_base" />
+  <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="3aa3099a4deef0d2a49dc30978208048401ae289" />
+  <remove-project name="vendor_kasumi" />
+  <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="96a59e7750832a603c73e58d943611034d06e4ae" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="46121ba6a274195da9b3ffc32fcdff5bb7614b17" />
   <project name="LineageOS/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="e16e7463af1968700faac62c5d8ef3b47fc3e12b" />
   <project name="LineageOS/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="a7b3e04537f963699db80392bad6c4137bfaa952" />
