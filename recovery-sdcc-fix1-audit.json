@@ -1,0 +1,30 @@
+{
+  "image": "out/releases/Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210.img",
+  "sha256": "6b2e1d13f8ec18e2ae825fbd46b1536f0488eed8c761bf0a48fb1a2b44c8f58e",
+  "image_bytes": 10051584,
+  "partition_capacity_bytes": 10485760,
+  "headroom_bytes": 434176,
+  "difference_from_failed_themed_bytes": 0,
+  "difference_from_unthemed_xz_bytes": 2048,
+  "ramdisk_byte_identical_to_failed_themed": true,
+  "only_payload_change": "kernel",
+  "header": {
+    "kernel_bytes": 3171080,
+    "kernel_address": "0x80208000",
+    "ramdisk_bytes": 6876828,
+    "ramdisk_address": "0x81700000",
+    "tags_address": "0x80200100",
+    "page_bytes": 2048
+  },
+  "kernel_source_commit": "14188fda3",
+  "source_driver_sha256": "ec29ea29e3c50ad5e7379f039b4c6e70b00bf612045b2ce77cb6717889869df0",
+  "regression": "ASan/UBSan pass; original source fails",
+  "hardware_result": "NOT TESTED",
+  "build_log": "records/recovery-build-22.log",
+  "odin_tar": "out/releases/Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar",
+  "odin_tar_bytes": 10055680,
+  "odin_tar_sha256": "9b3b4d90c409d227899831721c6ab47a21977551e931a057aa8d8ef009060fdc",
+  "odin_members": [
+    "recovery.img"
+  ]
+}

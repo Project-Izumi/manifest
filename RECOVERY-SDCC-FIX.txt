@@ -1,0 +1,54 @@
+Project Izumi d2vzw — first hardware failure and SDCC correction
+2026-12-10
+
+Owner result:
+The themed recovery powers off before USB enumeration. The rollback TAR boots,
+but it contains official TeamWin 3.6.2_9-0, NOT Izumi's unthemed build. Izumi's
+unthemed XZ and LZMA candidates therefore remain untested.
+
+Selected verbatim excerpts from the owner's pasted /proc/last_kmsg:
+[    6.150038] msmsdcc_vreg_init_reg: regulator_get(sdc_vdd) failed. rc=-517
+[    6.160842] msmsdcc_probe: msmsdcc_vreg_init() failed (-517)
+[    6.378055] Unable to handle kernel paging request at virtual address fffffe2b
+[    6.399450] CPU: 0    Not tainted  (3.4.112-Lineage-gf94e6424-dirty #13)
+[    6.406012] PC is at regulator_set_optimum_mode+0x8/0x1b4
+[    6.411536] LR is at msmsdcc_setup_vreg+0x6c/0x314
+[    6.432962] r7 : 000927c0  r6 : 00000001  r5 : c089dbb0  r4 : fffffdfb
+[    6.439340] r3 : 00000001  r2 : c089dbb0  r1 : 000927c0  r0 : fffffdfb
+
+This is a kernel error-pointer dereference: 0xfffffdfb represents -517,
+-EPROBE_DEFER. msmsdcc_vreg_init_reg stores regulator_get's result in persistent
+board platform data. On failure it returned the error but left the pointer
+there. The next probe saw non-NULL, reported success without reacquiring the
+regulator, then passed that error pointer into regulator_set_optimum_mode.
+Its first field access at offset 0x30 gives precisely 0xfffffe2b.
+
+The same driver source was byte-identical in the ROM and recovery before the
+fix (SHA256 32a4fee07ffe1c94ae6faa8f7e9e4f5c345c6c1719acff27102e4d0840f78412).
+ROM timing could differ, but the fault is shared; both are rebuilt. No claim
+is made that the ROM has already failed on hardware.
+
+Correction: kernel commit 14188fda3 (full revision in the manifests).
+- Clear failed acquisitions while preserving the original error return.
+- Clear released handles so an unwound probe cannot reuse freed storage.
+- Release a handle rejected by invalid platform voltage constraints.
+No voltage values, regulator mappings, probe dependencies, firmware, theme,
+compression settings or security policy were changed to address this fault.
+
+Host regression extracts the actual two acquisition/cleanup functions and
+injects -EPROBE_DEFER, -ENODEV and -ENOMEM. It covers repeated retries, successful
+cached handles, second-supply failure and unwind, repeated cleanup and invalid
+constraints. Original source fails; patched source passes ASan/UBSan with
+20 lookups / 10 releases. This does not substitute for hardware validation.
+Run: python3 tools/izumi/test_sdcc_regulators.py (from the kernel checkout).
+
+The locally pinned jf Android 11 driver has the same stale-handle logic.
+An inspected Qualcomm upstream copy also retains it:
+https://android.googlesource.com/kernel/msm/+/e20f037b4c0e78cdac1c66e2605748bdfcbacb10/drivers/mmc/host/msm_sdcc.c
+This correction is an Izumi platform fix, not an asserted upstream CVE backport.
+
+Absent /sys/fs/pstore is expected with this kernel's CONFIG_PSTORE disabled.
+/proc/last_kmsg is the useful persistent crash record. The secondary kthread
+fault follows the first Oops; it is not used to infer another root cause here.
+Hardware retest must establish whether regulators eventually become available
+and whether storage, USB and the recovery interface start successfully.

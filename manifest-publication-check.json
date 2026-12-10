@@ -1,0 +1,371 @@
+[
+  {
+    "manifest": "baseline.xml",
+    "path": "frameworks/base",
+    "repository": "Project-Izumi/frameworks_base",
+    "pin": "c8b8bf7f2791e9eb74395fdee78e684b56635330",
+    "branch_head": "c8b8bf7f2791e9eb74395fdee78e684b56635330",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "vendor/kasumi",
+    "repository": "Project-Izumi/vendor_kasumi",
+    "pin": "be711fb4242b624e29f0f8c2c20d3c692f9908af",
+    "branch_head": "be711fb4242b624e29f0f8c2c20d3c692f9908af",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "device/samsung/d2vzw",
+    "repository": "Project-Izumi/android_device_samsung_d2vzw",
+    "pin": "72ac5e44c64268dbff7e7d992e529e3c1e80afed",
+    "branch_head": "72ac5e44c64268dbff7e7d992e529e3c1e80afed",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "device/samsung/msm8960-common",
+    "repository": "Project-Izumi/android_device_samsung_msm8960-common",
+    "pin": "0ffc7706c94a44578f9f8c401185863c51cb0e9d",
+    "branch_head": "0ffc7706c94a44578f9f8c401185863c51cb0e9d",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "kernel/samsung/d2",
+    "repository": "Project-Izumi/android_kernel_samsung_d2",
+    "pin": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+    "branch_head": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "vendor/partner_gms",
+    "repository": "Project-Izumi/android_vendor_partner_gms",
+    "pin": "434297f8334a00e529b1b7087dfc294cc15970d9",
+    "branch_head": "434297f8334a00e529b1b7087dfc294cc15970d9",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "frameworks/av",
+    "repository": "Project-Izumi/frameworks_av",
+    "pin": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+    "branch_head": "0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "frameworks/native",
+    "repository": "Project-Izumi/frameworks_native",
+    "pin": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+    "branch_head": "0ab1665f879b527ee87ef3521a3007e5c7c83bf2",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "vendor/samsung",
+    "repository": "Project-Izumi/proprietary_vendor_samsung",
+    "pin": "129d51d9c05b4ec418393a343f1d1fb378dcbad6",
+    "branch_head": "129d51d9c05b4ec418393a343f1d1fb378dcbad6",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "bionic",
+    "repository": "Project-Izumi/bionic",
+    "pin": "ac0530290b5e79102255c15870f2d6b14c6e98f3",
+    "branch_head": "ac0530290b5e79102255c15870f2d6b14c6e98f3",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/core",
+    "repository": "Project-Izumi/system_core",
+    "pin": "ef3803acd66896794462817ee7517cd3657f2c3d",
+    "branch_head": "ef3803acd66896794462817ee7517cd3657f2c3d",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/netd",
+    "repository": "Project-Izumi/android_system_netd",
+    "pin": "b3f363deb5287dc3492bbc217ba25930530bb675",
+    "branch_head": "b3f363deb5287dc3492bbc217ba25930530bb675",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "packages/apps/Settings",
+    "repository": "Project-Izumi/packages_apps_Settings",
+    "pin": "62ad7c38c96908d07280a3c4fdb9ae471e041ef2",
+    "branch_head": "62ad7c38c96908d07280a3c4fdb9ae471e041ef2",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "packages/apps/PermissionController",
+    "repository": "Project-Izumi/packages_apps_PermissionController",
+    "pin": "ccbfd9cfffce62cdaefd76b477f06a18b09f177f",
+    "branch_head": "ccbfd9cfffce62cdaefd76b477f06a18b09f177f",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "libcore",
+    "repository": "Project-Izumi/libcore",
+    "pin": "bf503c806a9bdd9c25b216ae5d1b1117aee5f481",
+    "branch_head": "bf503c806a9bdd9c25b216ae5d1b1117aee5f481",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/bt",
+    "repository": "Project-Izumi/system_bt",
+    "pin": "5db24ca7576db98fc5dd40a6b89c2a8236e20c89",
+    "branch_head": "5db24ca7576db98fc5dd40a6b89c2a8236e20c89",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/vold",
+    "repository": "Project-Izumi/android_system_vold",
+    "pin": "3fa5d8e5358a5e507a23740cc4e0d09f156b5532",
+    "branch_head": "3fa5d8e5358a5e507a23740cc4e0d09f156b5532",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "packages/services/Telecomm",
+    "repository": "Project-Izumi/packages_services_Telecomm",
+    "pin": "c8bb38596d9860a775ff9411983ebddf63579218",
+    "branch_head": "c8bb38596d9860a775ff9411983ebddf63579218",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "external/sqlite",
+    "repository": "Project-Izumi/android_external_sqlite",
+    "pin": "18c54740001984b0c6f91eac29b0ea78dcd3516c",
+    "branch_head": "18c54740001984b0c6f91eac29b0ea78dcd3516c",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "external/libpng",
+    "repository": "Project-Izumi/android_external_libpng",
+    "pin": "21994b27cfd8d5cc2c940fd4cd76a3f17a90ed5e",
+    "branch_head": "21994b27cfd8d5cc2c940fd4cd76a3f17a90ed5e",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "external/libjpeg-turbo",
+    "repository": "Project-Izumi/android_external_libjpeg-turbo",
+    "pin": "372f6eea69e6dbb3db39558e35155e34995661c0",
+    "branch_head": "372f6eea69e6dbb3db39558e35155e34995661c0",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "frameworks/opt/telephony",
+    "repository": "Project-Izumi/frameworks_opt_telephony",
+    "pin": "2b23c775719c6c57e0ee9905c41f99a714797a7d",
+    "branch_head": "2b23c775719c6c57e0ee9905c41f99a714797a7d",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "lineage-sdk",
+    "repository": "Project-Izumi/lineage-sdk",
+    "pin": "9c59adc800f715e117b6958b5449bef99499f410",
+    "branch_head": "9c59adc800f715e117b6958b5449bef99499f410",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "packages/apps/Trebuchet",
+    "repository": "Project-Izumi/packages_apps_Trebuchet",
+    "pin": "0bc6778890f912234ad36cb350e6bcb37a253d09",
+    "branch_head": "0bc6778890f912234ad36cb350e6bcb37a253d09",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "build/make",
+    "repository": "Project-Izumi/build_make",
+    "pin": "36e5f7df7fcafd8a422991e29f6b74f3f1f249df",
+    "branch_head": "36e5f7df7fcafd8a422991e29f6b74f3f1f249df",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "build/soong",
+    "repository": "Project-Izumi/build_soong",
+    "pin": "a3eb7d96d093ffc1b0c1c5c1c21804b561b25cf1",
+    "branch_head": "a3eb7d96d093ffc1b0c1c5c1c21804b561b25cf1",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "frameworks/ml",
+    "repository": "Project-Izumi/frameworks_ml",
+    "pin": "09f40e480df472a47df83616aeebe5304919dfa5",
+    "branch_head": "09f40e480df472a47df83616aeebe5304919dfa5",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "vendor/izumi",
+    "repository": "Project-Izumi/vendor_izumi",
+    "pin": "1cdd830d2b5792d1c79587aeac956fc9aba45eaa",
+    "branch_head": "1cdd830d2b5792d1c79587aeac956fc9aba45eaa",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "external/stlport",
+    "repository": "Project-Izumi/android_external_stlport",
+    "pin": "8e04bea41600bba48a47fbbfb6b0f14db69e153b",
+    "branch_head": "8e04bea41600bba48a47fbbfb6b0f14db69e153b",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "hardware/ril",
+    "repository": "Project-Izumi/android_hardware_ril",
+    "pin": "7cff2ad5a096e952fb64fef56065185f8e298068",
+    "branch_head": "7cff2ad5a096e952fb64fef56065185f8e298068",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "prebuilts/abi-dumps/vndk",
+    "repository": "Project-Izumi/android_prebuilts_abi-dumps_vndk",
+    "pin": "06f27cc83c32268cb4d27a6e9ba11c1e61f7ceac",
+    "branch_head": "06f27cc83c32268cb4d27a6e9ba11c1e61f7ceac",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "device/qcom/sepolicy-legacy",
+    "repository": "Project-Izumi/android_device_qcom_sepolicy-legacy",
+    "pin": "6b9b1d6defe3b78528dd9d1efe065e7f62262b4d",
+    "branch_head": "6b9b1d6defe3b78528dd9d1efe065e7f62262b4d",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/sepolicy",
+    "repository": "Project-Izumi/system_sepolicy",
+    "pin": "e6dc3013ab91a2beea0355ae301bfd64f5a65a26",
+    "branch_head": "e6dc3013ab91a2beea0355ae301bfd64f5a65a26",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "device/lineage/sepolicy",
+    "repository": "Project-Izumi/device_lineage_sepolicy",
+    "pin": "779ab9430a47c81995482c654370041f2bbc121b",
+    "branch_head": "779ab9430a47c81995482c654370041f2bbc121b",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "recovery.xml",
+    "path": "build/soong",
+    "repository": "Project-Izumi/twrp_build_soong",
+    "pin": "caeb0cb7a745fb920b6df9a72507af9d1658e0b8",
+    "branch_head": "caeb0cb7a745fb920b6df9a72507af9d1658e0b8",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "recovery.xml",
+    "path": "build/make",
+    "repository": "Project-Izumi/twrp_build_make",
+    "pin": "18354666c5e41a20de7fdf242aa835be73aae7ce",
+    "branch_head": "18354666c5e41a20de7fdf242aa835be73aae7ce",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "recovery.xml",
+    "path": "kernel/samsung/d2",
+    "repository": "Project-Izumi/android_kernel_samsung_d2",
+    "pin": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+    "branch_head": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "device/samsung/d2-common",
+    "repository": "Project-Izumi/android_device_samsung_d2-common",
+    "pin": "01ebbd95e85bdcb151b4d9b27299caa174db4d71",
+    "branch_head": "01ebbd95e85bdcb151b4d9b27299caa174db4d71",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "baseline.xml",
+    "path": "system/apex",
+    "repository": "Project-Izumi/system_apex",
+    "pin": "311a6733050bf8588555ae1e123e0ecf63e19c95",
+    "branch_head": "311a6733050bf8588555ae1e123e0ecf63e19c95",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "recovery.xml",
+    "path": "bootable/recovery",
+    "repository": "Project-Izumi/twrp_bootable_recovery",
+    "pin": "c0f4fc0d4dd9092724c4c8470c45dce43e21ddf5",
+    "branch_head": "c0f4fc0d4dd9092724c4c8470c45dce43e21ddf5",
+    "exact_match": true,
+    "returncode": 0
+  },
+  {
+    "manifest": "recovery.xml",
+    "path": "device/samsung/d2vzw",
+    "repository": "Project-Izumi/twrp_device_samsung_d2vzw",
+    "pin": "c6eb79ec2f632fbfde3207d859496affa6d66908",
+    "branch_head": "c6eb79ec2f632fbfde3207d859496affa6d66908",
+    "exact_match": true,
+    "returncode": 0
+  }
+]

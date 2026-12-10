@@ -12,5 +12,6 @@
   "sha256": "d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2",
   "ramdisk_compression": "XZ/ARM-Thumb/CRC32/32MiB",
   "hardware_validated": false,
-  "build_log": "records/recovery-build-21.log"
+  "build_log": "records/recovery-build-21.log",
+  "hardware_result": "FAIL: SDCC regulator error-pointer kernel oops before USB"
 }

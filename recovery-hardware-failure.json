@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "source": "Owner reports and pasted last_kmsg in conversation",
+  "official_twrp": "Owner reports recovery-only TAR boots; contains official TeamWin 3.6.2_9-0, not Izumi unthemed",
+  "izumi_unthemed": "NOT TESTED; earlier apparent success corrected by owner",
+  "izumi_themed": "FAIL: powers off before USB enumeration",
+  "pstore": "Absent; CONFIG_PSTORE disabled",
+  "kernel": "3.4.112-Lineage-gf94e6424-dirty #13",
+  "first_fault": {
+    "time_seconds": 6.378055,
+    "address": "0xfffffe2b",
+    "pc": "regulator_set_optimum_mode+0x8/0x1b4",
+    "caller": "msmsdcc_setup_vreg+0x6c/0x314",
+    "regulator_pointer": "0xfffffdfb = ERR_PTR(-517 / -EPROBE_DEFER)",
+    "preceding_error": "msmsdcc_vreg_init_reg: regulator_get(sdc_vdd) failed. rc=-517"
+  },
+  "source_diagnosis": "Failed regulator_get stores error pointer in persistent platform data. Deferred reprobe sees non-NULL pointer and skips acquisition, later dereferencing it. Deinit also leaves stale pointer after regulator_put. Driver shared with ROM.",
+  "rom": "NOT TESTED; hold original package pending shared driver correction",
+  "hardware_fix_status": "Not yet validated",
+  "fix_commit": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+  "regression_test": "Original source fails error-pointer assertion; patched acquisition/cleanup passes ASan/UBSan with 20 lookups and 10 releases.",
+  "upstream_comparison": "Locally pinned jf 18.1 driver and inspected Qualcomm upstream e20f037b4c0e78cdac1c66e2605748bdfcbacb10 contain the same stale-handle logic; this is a narrow Izumi fix, not a claimed upstream security backport.",
+  "replacement_recovery": "Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar",
+  "replacement_recovery_status": "Build passed; only kernel payload changed; pending hardware retest"
+}

@@ -1,7 +1,14 @@
+SDCC-FIX1 HARDWARE RETEST — 2026-12-10
+The first themed build failed in the kernel SDCC regulator path. This candidate
+changes only the kernel payload; its ramdisk/theme is byte-identical. The fix
+passes fault-injection host checks but still needs a phone boot test.
+
 Project Izumi minimalist TWRP theme — build 2026-12-10
 
-Image: Izumi-TWRP-d2vzw-themed-untested-20261210.img
-SHA256: d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2
+Odin TAR: Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar
+TAR SHA256: 9b3b4d90c409d227899831721c6ab47a21977551e931a057aa8d8ef009060fdc
+Image: Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210.img
+SHA256: 6b2e1d13f8ec18e2ae825fbd46b1536f0488eed8c761bf0a48fb1a2b44c8f58e
 Final image size:                 10,051,584 bytes
 Physical recovery capacity:       10,485,760 bytes
 Remaining capacity:                 434,176 bytes (424 KiB)
@@ -52,5 +59,6 @@ been tested on the phone. Izumi-TWRP-theme-preview.png is a 720x1280 host render
 of the actual theme resources, not a device screenshot. The unthemed XZ image and
 known-good TeamWin recovery-only fallback remain available.
 
-Sources: Project-Izumi/twrp_device_samsung_d2vzw commit 9b88512;
+Sources: Project-Izumi/twrp_device_samsung_d2vzw commit c6eb79e;
+Project-Izumi/android_kernel_samsung_d2 commit 14188fda3;
 Project-Izumi/twrp_bootable_recovery commit c0f4fc0; pinned in recovery.xml.

@@ -1,0 +1,26 @@
+{
+  "image": "out/releases/Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip",
+  "bytes": 629041572,
+  "sha256": "13a0687092d311db8076115b9c75783a982440c35c0b5a343966f692597b2e26",
+  "zip_crc_verified": true,
+  "whole_file_signature_verified_against_android_development_testkey": true,
+  "changed_zip_entries": [
+    "boot.img"
+  ],
+  "boot_ramdisk_unchanged": true,
+  "all_other_payloads_byte_identical": true,
+  "partition_references": [
+    "boot",
+    "system"
+  ],
+  "automatic_recovery_install": false,
+  "firmware_payloads": false,
+  "kernel_fix_commit": "14188fda3",
+  "hardware_validated": false,
+  "kernel_bytes": 4222416,
+  "ramdisk_bytes": 762004,
+  "boot_bytes": 4988928,
+  "boot_sha256": "35cca6113302112aa429e986719c8769cff493cbfec3dde884d13ebc1c2ce817",
+  "kernel_address": "0x80208000",
+  "ramdisk_address": "0x81700000"
+}

@@ -9,6 +9,7 @@ Create a separate checkout (do not reuse the Android 11 output directory):
   source build/envsetup.sh
   lunch omni_d2vzw-eng
   m -j4 recoveryimage
+  python3 device/samsung/d2vzw/tools/package_odin.py out/target/product/d2vzw/recovery.img Izumi-TWRP-d2vzw-recovery-only.tar
 
 The minimal TWRP manifest omits full-OS modules; ALLOW_MISSING_DEPENDENCIES is
 required by that upstream manifest. All dependencies of recoveryimage must
@@ -25,7 +26,16 @@ Newer host distributions also need the old ncurses/tinfo compatibility libraries
 
 Output: out/target/product/d2vzw/recovery.img. Verify its byte count against
 10,485,760 before installation. Combined test instructions are in HARDWARE-TEST.txt.
-The previous unthemed candidate is retained; neither candidate is hardware-tested.
+The first themed candidate failed in the kernel SDCC regulator path. The Izumi
+unthemed candidate remains untested; the official TeamWin rollback image boots.
+See recovery-hardware-failure.json for the owner report and exact fault.
+The updated kernel clears failed/released regulator handles across probe retries.
+Hardware validation of the fix is required.
+
+Deliver recovery in an Odin AP TAR containing exactly recovery.img. The packaging
+script enforces the physical image limit, verifies the archived bytes and writes
+a SHA-256 sidecar. TAR overhead does not count against the recovery partition.
+Use AP/PDA, Re-Partition OFF, Auto Reboot OFF; no PIT or firmware slots.
 
 The selected TW_CUSTOM_THEME implements the owner's minimalist design: pastel
 blue headers, pink geometric stars, charcoal/slate backgrounds and off-white

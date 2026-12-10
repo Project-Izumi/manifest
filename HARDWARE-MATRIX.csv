@@ -1,5 +1,5 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED
+Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED; sdcc-fix1 rebuilt and package checks passed
 Binder / IPC,MSM8960 kernel backport compiled; policy version 30 supported,Service startup and Binder stress,NOT TESTED
 SELinux,Neverallow and file-context checks enabled; hardware services enforcing,getenforce and AVC review,NOT TESTED
 Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",NOT TESTED
@@ -21,4 +21,4 @@ Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, b
 ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
-TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,NOT TESTED
+TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 awaiting retest; official fallback boots; Izumi unthemed untested

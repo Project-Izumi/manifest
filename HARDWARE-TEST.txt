@@ -1,24 +1,24 @@
 Project Izumi d2vzw — first ROM and recovery hardware checkpoint
 
 This is an UNTESTED Android 11 bring-up build for SCH-I535/d2vzw only.
-Compilation and host checks passed; no phone functionality is claimed yet.
+Compilation and host checks passed; the corrected candidates need phone tests.
+The original themed recovery failed in SDCC regulator initialization. Official
+TeamWin rollback boots; the Izumi unthemed candidate remains untested. Both ROM
+and recovery now include kernel fix 14188fda3. See RECOVERY-SDCC-FIX.txt.
 The known firmware baseline remains unlocked I535VRALE6 and modem I535VRBMF1.
 No firmware or bootloader upgrade is required or included. MF1 is the hard ceiling.
 
 Files and SHA256
 
-Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip
-629,040,985 bytes
-618917691e1dccb47326d61763cb2a2621379ba15a6a136f9f0f8da3bafb068c
+Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
+629,041,572 bytes
+13a0687092d311db8076115b9c75783a982440c35c0b5a343966f692597b2e26
 
-Izumi-TWRP-d2vzw-themed-untested-20261210.img
-10,051,584 bytes
-d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2
-
-The previous unthemed XZ candidate remains available for comparison:
-Izumi-TWRP-d2vzw-untested-20261210.img
-10,049,536 bytes
-d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c
+Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar
+TAR: 10,055,680 bytes; contains only recovery.img
+9b3b4d90c409d227899831721c6ab47a21977551e931a057aa8d8ef009060fdc
+Image: 10,051,584 bytes; 434,176 bytes partition headroom
+Image SHA256: 6b2e1d13f8ec18e2ae825fbd46b1536f0488eed8c761bf0a48fb1a2b44c8f58e
 
 The ROM ZIP passed CRC and whole-file signature verification against Android's
 development test certificate. It directly updates only system and boot, plus
@@ -54,22 +54,29 @@ In Windows Command Prompt, save the current recovery and radio state read-only:
 Keep these backups private. These commands read block devices; they do not
 write firmware, EFS or NV partitions. Confirm the files copied successfully.
 
-2. Verify and stage both candidates
+2. Verify the corrected packages
 
 From the folder containing the downloads:
-  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip SHA256
-  certutil -hashfile Izumi-TWRP-d2vzw-themed-untested-20261210.img SHA256
-Compare with the hashes above, then:
-  adb push Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip /external_sd/
-  adb push Izumi-TWRP-d2vzw-themed-untested-20261210.img /external_sd/
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip SHA256
+  certutil -hashfile Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar SHA256
+Compare with the hashes above. Use these sdcc-fix1 files, not the original build.
+Stage the ROM from a working recovery:
+  adb push Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip /external_sd/
 
-3. Test recovery first, during the same test session
+3. Test corrected recovery through Odin
 
-In current TWRP: Install -> Install Image/Images -> select the themed .img ->
-select RECOVERY, then swipe. Do not select Boot or System. Reboot -> Recovery.
-Check the Izumi header, Japanese glyphs, star icons, readability and touch at
-all screen edges. Check ADB, internal storage and external SD before any wipe.
-If recovery is unusable, use the fallback below and stop this candidate test.
+The TAR contains exactly recovery.img. In Download Mode, select it in Odin's
+AP/PDA slot. Re-Partition OFF, Auto Reboot OFF. Do not select a PIT or anything
+in BL, CP or CSC. After PASS, boot directly into recovery.
+
+This fixes the SDCC regulator error-pointer crash seen in the first themed
+build. The ramdisk and theme are byte-for-byte unchanged. Confirm boot, display,
+Japanese header, touch, ADB and internal/external storage before any wipe.
+If recovery fails, restore official TeamWin with the recovery-only fallback
+below. Save /proc/last_kmsg immediately after recovery returns:
+  adb shell cat /proc/last_kmsg > izumi-recovery-sdcc-fix1-last_kmsg.txt
+/sys/fs/pstore is not enabled in this kernel; its absence is expected.
+If ADB works during the failed attempt, also save /tmp/recovery.log and dmesg.
 
 Check MTP and enter/cancel ADB Sideload without sending a ZIP. Make a Boot backup
 on external SD and restore that exact backup to test the backup/restore path
@@ -85,7 +92,7 @@ Do not use Format Data simply to work around an unexplained mount error.
 
 Install the Izumi ZIP from external SD and save the install log. Alternatively,
 enter ADB Sideload and run:
-  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
 Use one installation method. Install no GApps, root package or extra kernel for
 the first test; microG is already included. Reboot System after successful install.
 
