@@ -1,0 +1,65 @@
+Project Izumi d2vzw — ROM test using official TWRP
+2026-12-10
+
+Recovery development is deferred at the owner's request. Use the known-working
+official TWRP 3.6.2_9-0. No Izumi recovery test is required to install this ROM.
+
+ROM: Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
+Size: 629,041,572 bytes
+SHA256: 13a0687092d311db8076115b9c75783a982440c35c0b5a343966f692597b2e26
+
+This build includes the SDCC regulator retry fix in the full ROM kernel. The
+later recovery reboot has not been diagnosed and does not establish whether
+this ROM will boot. Android functionality remains untested.
+
+The ZIP directly writes only system and boot, contains no recovery or firmware
+payload, and does not replace TWRP. Keep unlocked I535VRALE6 and I535VRBMF1 modem.
+No bootloader/modem update is needed. MF1 remains the firmware ceiling.
+
+1. Prepare
+Keep a matching Boot/System/Data backup and important files on external SD/PC.
+Preserve existing EFS/NV backups; this test does not require restoring them.
+Confirm official TWRP mounts internal storage and external SD and has working ADB.
+In Windows Command Prompt, verify the downloaded ZIP:
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip SHA256
+
+2. Install from official TWRP
+Use Advanced Wipe: System, Data, Cache and Dalvik/ART Cache ONLY. This removes
+the old OS and application data. Keep Internal Storage, Micro SDcard and all
+firmware/EFS/NV partitions untouched. Do not Format Data to bypass a mount error.
+
+Install the ZIP from external SD, or select ADB Sideload and run:
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
+Save the installation log before reboot:
+  adb pull /tmp/recovery.log izumi-rom-install.log
+If installation fails, stop and keep the log; do not reboot into an incomplete OS.
+Do not add GApps, root or another kernel during this first test; microG is included.
+After a successful install, select Reboot System.
+
+3. First boot
+Report the furthest visible stage: Samsung logo, Izumi animation, Android setup,
+or a reboot/black screen. Note whether startup audio plays and whether ADB appears.
+Allow up to about ten minutes for first-boot observation if it remains running.
+This is a diagnostic window, not an intentional delay in the ROM.
+
+If ADB becomes available during boot, save:
+  adb logcat -b all -v threadtime > izumi-firstboot-logcat.txt
+Press Ctrl+C after the failure or once setup appears. If it requests authorization,
+authorize the PC when the UI permits; do not disable ADB authentication.
+
+If Android boots, enable USB debugging and run collect-izumi-logs.cmd. The initial
+checkpoint is boot/setup, display, touch, storage, ADB and SELinux state. Remaining
+hardware, radio and startup sound behavior will follow after basic boot works.
+
+If it reboots or stalls without usable ADB, return directly to official TWRP and
+capture the previous kernel log before booting another Android system:
+  adb shell cat /proc/last_kmsg > izumi-rom-last_kmsg.txt
+  adb pull /tmp/recovery.log izumi-fallback-recovery.log
+The latter is the fallback recovery's log, not the failed ROM's userspace log.
+Missing last_kmsg is useful information. Pstore is disabled in the current kernel.
+collect-izumi-logs.cmd may also be run from recovery, but its live dmesg/logcat then
+belong to recovery; last_kmsg is the potentially retained previous-boot evidence.
+
+4. Rollback if needed
+After saving logs, restore the matching Boot/System/Data backup in official TWRP.
+Do not change firmware or modem provisioning to troubleshoot this ROM test.

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "artifact": "Izumi-TWRP-d2vzw-themed-sdcc-fix1-20261210-recovery-only.tar",
+  "owner_observations": [
+    "Recovery header bar became visible",
+    "Windows reported an unrecognized USB device",
+    "Phone vibrated three times then rebooted"
+  ],
+  "status": "FAIL: reaches initial recovery rendering, then reboots",
+  "logs": "Owner attempting last_kmsg retrieval from existing ICS installation; not received yet",
+  "interpretation": "Progress beyond first SDCC probe crash, but new fault not identified. Header alone does not validate full theme, touch, mounts, USB or recovery operations.",
+  "rom_status": "No hardware result for corrected ROM yet",
+  "work_status": "Deferred at owner request; focus on ROM tests with official TWRP"
+}

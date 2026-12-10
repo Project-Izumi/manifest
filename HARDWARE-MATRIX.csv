@@ -21,4 +21,4 @@ Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, b
 ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
-TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 awaiting retest; official fallback boots; Izumi unthemed untested
+TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 header visible then reboots; USB unrecognized; official fallback boots

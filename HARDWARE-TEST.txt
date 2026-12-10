@@ -1,3 +1,12 @@
+CURRENT PLAN: use official TWRP and follow ROM-TEST.txt. Izumi recovery work
+is deferred at the owner's request; recovery experiments below are historical.
+
+RECOVERY TEST UPDATE — 2026-12-10
+SDCC-fix1 reaches the header, then vibrates three times and reboots. USB did
+not enumerate successfully. Further recovery flashing is pending crash logs
+and diagnosis. Original procedure retained below for reference. The corrected
+ROM has no reported hardware result; this does not establish its behavior.
+
 Project Izumi d2vzw — first ROM and recovery hardware checkpoint
 
 This is an UNTESTED Android 11 bring-up build for SCH-I535/d2vzw only.
