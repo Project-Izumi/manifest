@@ -5,8 +5,9 @@ Kasumi and LineageOS 18.1. The initial and current target is SCH-I535 (`d2vzw`).
 Original upstream licenses, contributors and Kasumi attribution are retained.
 See README.kasumi.mkdn for the original foundation documentation.
 
-**Development source: no complete Android 11 ROM or TWRP has been built or
-hardware-validated yet. Do not flash the raw kernel as a boot image.**
+**Development source: the complete Android 11 ROM is still building. An unthemed
+TWRP candidate has built and fits the measured recovery partition; neither build
+is hardware-validated. Do not flash a raw kernel as a boot image.**
 
 The source-level security integration ledger is in security-integration.json.
 It distinguishes imported commits from build/runtime validation. The reported
@@ -21,14 +22,17 @@ repo init -u https://github.com/Project-Izumi/manifest -b izumi-11 --depth=1 --g
 repo sync -c --no-clone-bundle --no-tags -j6
 ```
 
-The modified device/kernel/framework repositories and imported library updates
-are pinned. Other baseline repositories still track upstream branches: this is
-NOT yet a complete release lockfile. A fully resolved manifest must be exported
-and audited after synchronization and integration finish.
+All 873 source projects in the default manifest are pinned to exact commits in
+baseline.xml. The original include structure is retained as foundation.xml for
+maintenance, with Izumi overrides in snippets/izumi.xml. This
+is a source snapshot, not a validated release: compilation and hardware testing
+remain in progress.
 
-The intended lunch target is `izumi_d2vzw-userdebug`. Remaining compatibility
-work prevents treating that target as a supported build. Missing or obsolete
-repositories are still being audited; full synchronization is not yet verified.
+The lunch target is `izumi_d2vzw-userdebug`. The platform tree has synchronized,
+and full compilation is in progress after focused kernel and native module
+builds. Run `source build/envsetup.sh`, `lunch izumi_d2vzw-userdebug`, then
+`m -j8 izumi`. Remaining compatibility work prevents treating this as a
+supported build.
 
 Kasumi's `reposync auto` and `play live` helpers were inspected. The former uses
 force-sync and disables repo verification; the latter cleans by default and
@@ -36,13 +40,27 @@ uses twice the CPU count. Use explicit commands during development instead.
 
 ## Device constraints and defaults
 
-- Firmware is deliberately LG1-era. MF1 is the owner's HARD upper limit.
+- Confirmed hardware: unlocked I535VRALE6 bootloader and I535VRBMF1 modem.
+  MF1 remains the HARD bootloader/full-stock firmware ceiling.
 - Never bundle bootloader, modem, EFS/NV or provisioning writes.
 - microG included; Google Play Services and bundled su excluded.
 - Native bootanimation audio and persistent sound toggle are required, default
-  on. An original test cue is used until music is supplied locally.
+  on. The owner-supplied startup.wav is bundled in vendor/izumi. Native playback
+  integration is present; hardware speaker routing remains unverified.
 - Existing online Lucky Star artwork only; no generated artwork.
 - No archived WSL disk was accessed. This is independent of Project Kousaka.
 
 Read DEVICE-CONSTRAINTS.txt before any hardware work. Unlocking and installation
-instructions will be provided only with a validated recovery/ROM test package.
+instructions will be provided with a concrete recovery/ROM testing checkpoint.
+Recovery installation is separate: the ROM opts out of automatic recovery
+replacement and rejects stale recovery installer payloads.
+
+See SECURITY-MAINTENANCE.txt and tools/ for repeatable upstream integration.
+Run maintenance tools from the workspace root, or pass `--workspace`.
+
+The resolved snapshot excludes unneeded Android Studio/IDE checkouts and the
+nested Kasumi manifest checkout. Platform build copyfiles/linkfiles are retained.
+`tools/lock_manifest.py` combines a saved `repo manifest -r` export with the
+canonical Izumi source commits; publish those commits before publishing the lock.
+The build host here is Ubuntu 26.04/WSL2 with older ncurses compatibility libraries
+and the Android-provided Python runtimes. Host adaptations are separate commits.

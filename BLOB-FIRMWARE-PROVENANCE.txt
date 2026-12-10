@@ -1,0 +1,87 @@
+Project Izumi d2vzw blob provenance -- 2026-12-10
+
+Pinned vendor source: TheMuppets/proprietary_vendor_samsung cm-14.1
+Revision: a421a47fc343e0ee56a26fa5be996feb7b3f28a8
+This is a mixed-source vendor set, not a single LG1/MF1 or NE1 system dump.
+
+Verified by current Git object identity against upstream import commits:
+
+* Adreno 225 and camera: I535VRUDNE1. Commit
+  714323b48cc7df0aa82c29edbbccbd0741319c75 explicitly names that firmware.
+  29 current objects match that import, including libEGL_adreno.so and
+  camera.vendor.msm8960.so. These are S3 A225 libraries, not S4 A320 blobs.
+* Verizon radio: KitKat-era import f558ba853cecb24da3c1502539620d357a6761ad.
+  Current libril.so is exactly its Verizon object a28ccf32...; rild and multiple
+  QMI support libraries also match this import. The commit itself does NOT
+  identify an exact Samsung firmware build. Subsequent inspection of the
+  owner's NE1 archive confirms libril.so and rild are exact stock NE1 matches.
+  libsec-ril.so descends from that import's object 0b6c9e68... and differs only
+  in six bytes: NUL-delimited media -> audio and /system/bin/mediaserver ->
+  /system/bin/audioserver, applied by e7cfb37405f0692e418837e2a8bf6b81c242b718.
+  Its unmodified donor is now verified byte-for-byte against stock NE1 too.
+  Do not generalize this to the entire radio cohort: current libqmi.so and
+  libconfigdb.so differ from the supplied NE1 stock files.
+  The temporary Galaxy A5 RIL replacement was reverted in 7b8be407... .
+* The MF1-era snapshot 72e4ccf620906eefe8ef5faedf014af982ba5d43 instead contains
+  libril-qc-qmi-1.so (b56038af...) and libril.so (b8d96e9c...). It is a different
+  radio stack. Merely renaming the current vendor directory would not restore it.
+  Subsequent inspection of the owner's MF1 factory archive confirmed both
+  objects are byte-identical to its stock /system libraries. The archive's
+  embedded MD5 passed and build.prop identifies I535VRBMF1/d2vzw/Android 4.1.2.
+  See records/firmware-audit/MF1-package.json and MF1-userspace.json.
+* Wi-Fi: current objects match both I535 ML1 import a1e941a7... and Sprint NB8
+  import 5df2068d... (three *_b2 images). Driver/runtime compatibility remains
+  to be tested; these files are not bootloaders.
+* Bluetooth BCM4334: kltemini import 64e2f0ed..., package version
+  BT_FW_VER_BCM4334B0_002.001.013.1792.1803_K_Mini.
+* GPS: KitKat import 16bf9b30...; exact Samsung stock build unspecified.
+* rmt_storage: Nexus 7 LTE deb MOB30X, import 5e518461... . This daemon is
+  security/compatibility-sensitive because it services modem storage requests.
+* Widevine: N920C system dump via gts2-common, import 26fcd0a9...; exact build
+  unspecified. Sensor and later camera-firmware updates likewise lack an exact
+  stock build identifier in their commit descriptions.
+
+records/vendor-blob-provenance.json contains paths, exact Git object IDs, SHA256,
+source commit URLs and unresolved entries for all 114 currently checked-out
+proprietary files. 80 match the selected import commits; 34 remain unresolved
+by this method. Counts overlap where two import commits include identical data.
+records/ril-blob-lineage.json records the exact verified RIL transformation.
+Regenerate with: python3 tools/audit_vendor_provenance.py
+Full upstream commit history was fetched; no archived WSL disk was accessed.
+
+Decision for LG1/MF1 device
+
+Do not upgrade the bootloader or modem merely to match a blob donor label. MF1
+remains the bootloader/full-stock-firmware ceiling. The owner has requested
+investigation of NE1 modem-only use with the older, unlockable bootloader;
+compatibility and the exact package's partition writes remain unverified.
+The source's old NE1 fingerprint is not proof of a modem
+requirement; Izumi's product does not inherit that fingerprint override.
+An NE1 userspace library does not itself install an NE1 bootloader. Conversely,
+its successful compilation does not prove compatibility with LG1/MF1 modem,
+TrustZone, provisioning or kernel interfaces.
+
+Keep the current vendor snapshot as a comparison candidate, and retain an
+LG1/MF1 stock radio cohort before changing the phone's installed system.
+The MF1-era upstream radio cohort is available in history. If replacement is
+needed, import matching RIL/daemon/QMI dependencies and adapt their integration
+as a unit, retaining upstream attribution and recording binary modifications.
+There is no evidence yet requiring a wholesale device/kernel tree restart.
+There is also no evidence yet establishing that the current radio stack works
+with the owner's LG1/MF1 baseband. Hardware testing must resolve that.
+
+Before replacing stock /system, a read-only capture on the owner's computer:
+  adb shell getprop ro.build.fingerprint
+  adb shell getprop ro.bootloader
+  adb shell getprop gsm.version.baseband
+  adb pull /system stock-d2vzw-lg1/system
+Record those three property values with the dump. The directory name should
+match the actual installed firmware. This captures userspace donor files; it
+is not an EFS/NV backup and does not substitute for preserving those separately.
+No need to send device identifiers, EFS contents or modem NV to GitHub.
+
+No package has been flashed. No bootloader/baseband upgrade is prescribed.
+
+Full stock-system comparison now covers all 114 blobs against LG1, MF1 and NE1,
+including every possible same-size regular-file match under any stock path.
+See ALL-BLOB-COMPARISON.txt and records/firmware-audit/all-firmware-blob-comparison.csv.

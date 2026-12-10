@@ -1,0 +1,101 @@
+{
+  "source": "Owner-provided adb shell by-name listing and /proc/partitions, 2026-12-10",
+  "block_count_unit_bytes": 1024,
+  "bootloader": "I535VRALE6",
+  "baseband": "I535VRBMF1",
+  "known_good_recovery": "TWRP 3.6.2_9-0",
+  "partitions": {
+    "modem": {
+      "block_device": "/dev/block/mmcblk0p1",
+      "bytes": 62914560
+    },
+    "sbl1": {
+      "block_device": "/dev/block/mmcblk0p2",
+      "bytes": 131072
+    },
+    "sbl2": {
+      "block_device": "/dev/block/mmcblk0p3",
+      "bytes": 262144
+    },
+    "sbl3": {
+      "block_device": "/dev/block/mmcblk0p4",
+      "bytes": 524288
+    },
+    "aboot": {
+      "block_device": "/dev/block/mmcblk0p5",
+      "bytes": 2097152
+    },
+    "rpm": {
+      "block_device": "/dev/block/mmcblk0p6",
+      "bytes": 524288
+    },
+    "boot": {
+      "block_device": "/dev/block/mmcblk0p7",
+      "bytes": 10485760
+    },
+    "tz": {
+      "block_device": "/dev/block/mmcblk0p8",
+      "bytes": 524288
+    },
+    "pad": {
+      "block_device": "/dev/block/mmcblk0p9",
+      "bytes": 524288
+    },
+    "param": {
+      "block_device": "/dev/block/mmcblk0p10",
+      "bytes": 10485760
+    },
+    "efs": {
+      "block_device": "/dev/block/mmcblk0p11",
+      "bytes": 14286848
+    },
+    "modemst1": {
+      "block_device": "/dev/block/mmcblk0p12",
+      "bytes": 3145728
+    },
+    "modemst2": {
+      "block_device": "/dev/block/mmcblk0p13",
+      "bytes": 3145728
+    },
+    "system": {
+      "block_device": "/dev/block/mmcblk0p14",
+      "bytes": 1572864000
+    },
+    "userdata": {
+      "block_device": "/dev/block/mmcblk0p15",
+      "bytes": 13140754432
+    },
+    "persist": {
+      "block_device": "/dev/block/mmcblk0p16",
+      "bytes": 8388608
+    },
+    "cache": {
+      "block_device": "/dev/block/mmcblk0p17",
+      "bytes": 880803840
+    },
+    "recovery": {
+      "block_device": "/dev/block/mmcblk0p18",
+      "bytes": 10485760
+    },
+    "fota": {
+      "block_device": "/dev/block/mmcblk0p19",
+      "bytes": 10485760
+    },
+    "backup": {
+      "block_device": "/dev/block/mmcblk0p20",
+      "bytes": 6291456
+    },
+    "fsg": {
+      "block_device": "/dev/block/mmcblk0p21",
+      "bytes": 3145728
+    },
+    "ssd": {
+      "block_device": "/dev/block/mmcblk0p22",
+      "bytes": 8192
+    },
+    "grow": {
+      "block_device": "/dev/block/mmcblk0p23",
+      "bytes": 5242880
+    }
+  }
+}

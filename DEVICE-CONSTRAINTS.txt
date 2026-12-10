@@ -4,10 +4,22 @@ Target: Samsung SCH-I535, d2vzw only. SCH-S968C deferred.
 Owner requests microG enabled, with bundled su excluded. Root integration is
 deferred for the owner to handle later. WITH_SU must remain false. Google Play
 Services remain excluded; microG packaging and runtime still require validation.
-Owner reports currently locked bootloader, deliberately retained LG1-era firmware.
-Owner permits firmware no newer than MF1: MF1 IS A HARD UPPER LIMIT.
-Do not prescribe or package later Samsung firmware, bootloaders or stock OTAs.
-Do not upgrade firmware automatically. Continue source work against LG1 first.
+Owner has now unlocked the bootloader and verified it by booting another project
+ROM. After the owner's firmware-only update using invisiblek's work, ADB reports:
+  ro.bootloader=I535VRALE6
+  gsm.version.baseband=I535VRBMF1
+These supersede the tentative MA2 identification. Other boot-chain component
+versions have not been measured. MF1 modem is now installed, not just planned.
+Assess and integrate the MF1 radio userspace
+cohort if its Android 11 ABI compatibility is practical. Preserve the currently
+unlocked bootloader; no bootloader upgrade is part of the Izumi bring-up plan.
+MF1 IS A HARD UPPER LIMIT for the bootloader and complete stock firmware.
+NE1 modem-only compatibility was investigated, but the owner subsequently chose
+the MF1 modem baseline. NE1 is retained for source comparison, not selected for
+installation and not a verified compatibility claim.
+Inspect the exact supplied archive and partition writes before recommending it.
+Do not prescribe or package later bootloaders or complete stock OTAs.
+Do not upgrade firmware automatically. Build against the selected MF1 modem.
 
 Izumi ROM installation must not write bootloader, modem, EFS, modemst, fsg,
 radio/NV, provisioning, or unrelated firmware partitions. Preserve their contents.
@@ -15,7 +27,8 @@ Recovery flashing and ROM flashing remain separate, explicitly documented action
 Do not infer unlocked state from root access. Verify it before any image flashing.
 Do not use S4 partition sizes or Adreno 320 blobs for d2vzw.
 
-Legacy d2-common source declares boot/recovery 10485760 bytes each and system
-1572864000 bytes. These are SOURCE DECLARATIONS, not measured device capacities.
-Before installation, compare images against the device PIT and blockdev sizes.
-No physical-device validation or installation has taken place.
+The owner's /proc/partitions and by-name mapping confirm boot/recovery at
+10485760 bytes each and system at 1572864000 bytes, matching the d2 source.
+The complete measured mapping is recorded in d2vzw-partitions.json. Verify each
+finished image against those capacities before installation. Izumi images have
+not yet been booted or otherwise validated on the physical device.

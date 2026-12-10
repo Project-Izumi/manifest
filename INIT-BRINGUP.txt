@@ -1,0 +1,28 @@
+Android 11 first-stage mount adaptation
+
+The old d2 tree only installs its general fstab into TARGET_ROOT_OUT. Android
+11 first-stage init instead needs an fstab in the boot ramdisk with an explicit
+first_stage_mount entry. Without it, /system/bin/init is unavailable when
+first-stage init attempts to execute the SELinux setup stage.
+
+The jf lineage-18.1 reference uses a separate rootdir/fstab.ramdisk. Izumi
+adopts this layout for d2's existing system partition, retaining its own mount
+options. The d2 kernel command line identifies msm_sdcc.1 as the boot device.
+The general recovery/data/EFS/modem fstab remains separate. The new first-stage
+fstab only mounts system read-only and does not format anything.
+
+Verified source prerequisite: build/make/tools/releasetools/build_image.py
+SetUpInDir combines root_dir and /system for all system images. Thus the image
+layout matches init's SwitchRoot("/system") behavior. Do not enable the old
+BOARD_BUILD_SYSTEM_ROOT_IMAGE setting: it suppresses the required ramdisk init.
+
+This adaptation is committed in sources/d2-common. It is synchronized to the Android worktree. The built boot.img was inspected: its XZ ramdisk contains an ELF first-stage
+init and fstab.qcom with the read-only system first_stage_mount entry. The image
+is 4,986,880 bytes, within the measured 10,485,760-byte boot partition.
+Physical boot validation remains pending. No boot success is claimed.
+
+Android 11 init no longer defines net_bt_stack, location, qcom_oncrpc or
+qcom_diag. Bluetooth nodes now use the existing bluetooth identity; the wiper
+directory uses gps:gps. Radio services omit qcom_diag: this device tree already
+owns /dev/diag as radio:radio. No device-node mode is broadened. Both the common
+init.qcom.rc and MF1 service definitions pass Android 11 host_init_verifier.

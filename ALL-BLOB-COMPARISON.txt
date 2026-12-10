@@ -1,0 +1,78 @@
+All current d2vzw vendor blobs versus owner-supplied stock systems
+
+Scope: all 114 regular proprietary files in the pinned d2vzw, d2-common and
+msm8960-common vendor snapshot. No stock file was executed. No phone was flashed.
+
+                            LG1    MF1    NE1
+Exact, same path              9     18     86
+Exact, renamed/moved          0      0      1
+Audioserver adaptation only   0      0      1
+Build timestamps only         0      0      2
+Different counterpart        72     70     11
+No counterpart identified    33     26     13
+Total                       114    114    114
+
+NE1's renamed exact match is camera.vendor.msm8960.so, shipped in stock as
+/system/lib/hw/camera.msm8960.so. libsec-ril.so matches exactly after the known
+six-byte mediaserver/audioserver transformation. efsks and qcks each differ in
+six bytes confined to their embedded May 20 versus May 27 2014 build timestamps;
+the remainder of each complete file is identical.
+
+The 11 different NE1 counterparts are:
+  bin/mpdecision
+  bin/rmt_storage
+  etc/sec_config
+  lib/hw/sensors.msm8960.so
+  lib/libaudcal.so
+  lib/libinvensense_hal.so
+  vendor/firmware/bcm4334.hcd
+  vendor/firmware/bcm4334_murata.hcd
+  vendor/lib/libconfigdb.so
+  vendor/lib/libqmi.so
+  vendor/lib/mediadrm/libwvdrmengine.so
+
+The 13 files with no identified NE1 counterpart are:
+  cameradata/SlimISP_{BH,GH,GK,JH,PH,WH,ZH,ZK,ZM}.bin (nine files)
+  etc/wifi/nvram_mfg.txt_semcosh
+  etc/wifi/nvram_net.txt_semcosh
+  vendor/firmware/bcm4334_semcosh.hcd
+  vendor/lib/libuiblur.so
+
+Already traced non-NE1 donors include rmt_storage from Nexus 7 LTE MOB30X,
+Bluetooth firmware from kltemini, and Widevine from an N920C-derived dump.
+The sec_config change adds IPC service/group permissions beyond NE1's GPS rule;
+it is not just a whitespace difference. The two QMI/config library mismatches
+are real binary differences, not the six-byte build-timestamp cases above.
+Extra camera/Wi-Fi/Bluetooth variants may support different hardware revisions;
+absence from this stock image alone is not a reason to delete them.
+
+MF1's 18 exact matches comprise six camera firmware files, two camera patterns,
+six Wi-Fi calibration text files, libmmcamera_faceproc.so, libmplmpu.so,
+libvdis.so and libyamaha.so. LG1 matches a subset of nine. The major current
+Adreno and radio components are not exact MF1/LG1 matches.
+
+Separate finding: the older upstream MF1 radio snapshot's libril.so and
+libril-qc-qmi-1.so exactly match the supplied MF1 factory image. Those are a
+potential fallback cohort, not the radio libraries currently selected by Izumi.
+
+Interpretation: 87 exact NE1 matches plus three completely explained variants
+make NE1 the main stock userspace donor. The remaining 24 files need their
+existing adaptations/donor rationale reviewed. This does not establish that
+NE1 modem firmware is required, that a modem-only update preserves every
+bootloader/TrustZone interaction, or that any hardware feature works on Izumi.
+Changing modem firmware cannot itself resolve Android 11 HAL/ABI differences.
+
+Method and reproducibility:
+  tools/audit_stock_tar.py verifies Odin MD5 and hashes all archive members.
+  Sparse system images are converted with simg2img and inspected read-only.
+  tools/compare_stock_blobs.py walks all directories: 1947 LG1, 1957 MF1 and
+  2531 NE1 regular files. It hashes every file with any candidate blob size,
+  irrespective of filename (89, 96 and 145 files respectively), and also checks
+  same-name/known-rename candidates even when sizes differ. Thus a byte-identical
+  regular file cannot be missed merely because its path changed.
+  No counterpart means no name/known-alias/hash match, not proof that a renamed
+  AND modified equivalent does not exist. Hardware validation remains required.
+
+The complete 114-row matrix, exact hashes, stock paths and per-file statuses:
+  records/firmware-audit/all-firmware-blob-comparison.csv
+  records/firmware-audit/{LG1,MF1,NE1}-all-blobs.json

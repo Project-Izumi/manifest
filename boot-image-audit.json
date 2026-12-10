@@ -1,0 +1,13 @@
+{
+  "bytes": 4986880,
+  "sha256": "28cc7f76e8994a1d4f6bfd79bdc257166af641f86bb82d725aebf8347a17598b",
+  "ramdisk_compression": "XZ",
+  "first_stage_init_elf": true,
+  "fstabs": {
+    "fstab.qcom": "# Android 11 first-stage mount. Keep recovery/data/radio mounts in fstab.qcom.\n# Android's image builder places root and /system together in system.img.\n/dev/block/platform/msm_sdcc.1/by-name/system /system ext4 ro,errors=panic wait,first_stage_mount\n"
+  },
+  "kernel_size": 4219128,
+  "page_size": 2048,
+  "within_measured_partition": true,
+  "hardware_validated": false
+}

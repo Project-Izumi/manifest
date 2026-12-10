@@ -1,0 +1,24 @@
+Component,Source or host evidence,Required hardware validation,Izumi hardware status
+Boot,Kernel and first-stage mount adaptations compile,Cold boot to Android; boot loop and recovery fallback,NOT TESTED
+Binder / IPC,MSM8960 kernel backport compiled; policy version 30 supported,Service startup and Binder stress,NOT TESTED
+SELinux,Neverallow and file-context checks enabled; hardware services enforcing,getenforce and AVC review,NOT TESTED
+Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",NOT TESTED
+Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",NOT TESTED
+Storage,Partition capacities measured from owner device,System/data/cache and external SD mounting; encryption,NOT TESTED
+ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",NOT TESTED
+Audio,Legacy d2 policy XML validates; source HAL builds,"Speaker, wired headset, microphone and call routing",NOT TESTED
+Startup music,Native bootanimation compiled; supplied PCM and parser verified,"Cold boot, sync, early exit, toggle persistence, charging exclusion",NOT TESTED
+Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, suspend and reconnect",NOT TESTED
+Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",NOT TESTED
+GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,NOT TESTED
+Camera,Private socket directory and narrow string relocation prepared,"Front/rear capture, autofocus, video and crashes",NOT TESTED
+Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",NOT TESTED
+Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",NOT TESTED
+Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,NOT TESTED
+LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
+EFS / NV preservation,No firmware/provisioning images selected for installation,Confirm package write list and unchanged provisioning,NOT TESTED
+Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",NOT TESTED
+ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pressure behavior and app retention",NOT TESTED
+microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
+Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
+TWRP,"10,049,536-byte unthemed candidate fits measured partition",Display/touch/ADB/storage/backup/restore/install; theme follows validation,NOT TESTED

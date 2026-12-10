@@ -1,0 +1,68 @@
+Baseline compiled: LineageOS/android_kernel_samsung_d2 cm-14.1
+716f00ee2e86adfd507842c5f193a738b57d3c49, Linux 3.4.112.
+Compiler: sources/gcc-arm-4.9; exact revision in records/acquired-sources.json.
+
+Commands (from workspace root):
+mkdir -p out/kernel-d2
+make -C sources/kernel-d2 O="$PWD/out/kernel-d2" ARCH=arm CROSS_COMPILE="$PWD/sources/gcc-arm-4.9/bin/arm-linux-androideabi-" lineageos_d2_defconfig
+make -C sources/kernel-d2 O="$PWD/out/kernel-d2" ARCH=arm CROSS_COMPILE="$PWD/sources/gcc-arm-4.9/bin/arm-linux-androideabi-" -j6 zImage
+
+This produces a raw kernel, NOT an installable boot image. The original raw
+zImage was 4201824 bytes; ramdisk and boot header still consume partition space.
+Hardware validation and Android 11 bootability are untested.
+
+Reference: LineageOS/android_kernel_samsung_jf lineage-18.1
+5db762d02710cb2661ea3bb0cd004855212f8138, Linux 3.4.113.
+1500 commits of reference history were fetched to identify attributed backports.
+Do not transplant the S4 defconfig, device drivers, graphics blobs or partitions.
+
+Two existing ashmem fixes were cherry-picked with -x into izumi/android11 and
+exported to patches/kernel. See records/security-integration.json for source
+and destination SHAs. They do not establish a current kernel security level.
+
+Memfd/sealing dependency investigation:
+36ecd36293dcb42084a0c7951c6ddeb54076617e (shm: add sealing API) conflicts in
+mm/shmem.c: the S3 lacks the reference's shmem_seek_hole_data, llseek and
+fallocate implementation. The attempted cherry-pick was aborted cleanly.
+Port the underlying tmpfs/radix-tree work first, then sealing, syscall wiring,
+pin synchronization and F_SEAL_FUTURE_WRITE. Do not enable
+TARGET_HAS_MEMFD_BACKPORT before this works.
+
+Binder now uses the jf drivers/android snapshot and its android-4.19-q import
+plus explicit 3.4 adaptations. The descriptor helpers, scheduling macros,
+list LRU, memory barriers, async mmput and ARM 8-byte user access prerequisites
+have been imported/adapted with source attribution. A full zImage build passed
+(4209984 bytes); see records/kernel-binder-build-04.log. This supports selecting
+TARGET_USES_64_BIT_BINDER at build time, but no runtime IPC result is claimed.
+The baseline already contains seccomp BPF/filter synchronization backports,
+but its defconfig disables them. Commit 858cda105ffaf2690084ec5356aafdc6e30b97e2
+enables CONFIG_SECCOMP and CONFIG_SECCOMP_FILTER. A full zImage build passed
+with both enabled; see records/kernel-seccomp-build-02.log. Its SHA256 is
+5823e0e5a407b3ab09c0f786c55841eb204537918aefd0ce2d30bb12423f6c8e.
+Runtime syscall filtering still needs device validation. SELinux remains
+enabled; no permissive override has been added.
+
+The Android 11 audio build exposed missing O_TMPFILE UAPI constants in the
+generated kernel headers. Imported the existing jf compatibility patch
+b4266fa8c446f2862874136c02151acedcfabe24, preserving author attribution, as
+f94e642407a324edba6a13eac5c7d4663a816bce. This only supplies constants;
+it does NOT implement O_TMPFILE kernel/filesystem functionality.
+
+Host note: these legacy kernel build scripts require the Android prebuilts
+Python 2.7 directory first in PATH. In this environment, legacy 32-bit tools
+also require execution outside the restrictive syscall sandbox. Neither
+requirement is a device-side security exception.
+
+Other S3 branch candidates inspected:
+lineage-15.0 5a5129fe8e44015a9c225e3518f1f49a8e1f56ce still uses 3.4.112.
+upstream-wip 77b5ff6032100210b0757976877c272bcfa018ed is older (3.4.53).
+
+Android image size adaptation: f9ad55885 enables existing CONFIG_RD_XZ and
+CONFIG_XZ_DEC. The built configuration also retains SECCOMP_FILTER, SELinux
+policy version 30, and UIO_MSM_SHAREDMEM. Android's existing XZ ramdisk tooling
+now produces boot/recovery images within the measured 10 MiB limits. This adds
+no kernel version migration. The separately built TWRP candidate now uses the
+same kernel revision with its recovery-only configuration fragment. Its XZ
+ramdisk additionally uses ARM-Thumb filtering; the enabled kernel decoder
+passed a byte-for-byte host decoding check. The 10,049,536-byte TWRP image
+fits the measured recovery partition; hardware validation remains pending.
