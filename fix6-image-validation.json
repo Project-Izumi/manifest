@@ -1,0 +1,19 @@
+{
+  "hardware_validated": false,
+  "mountpoints": {
+    "efs": "efs_file",
+    "persist": "persist_file",
+    "firmware-mdm": "firmware_file"
+  },
+  "vndservicemanager_packaged": true,
+  "sensor_labels_verified": true,
+  "qservice_context_verified": true,
+  "fullscreen_canvas": true,
+  "original_audio": true,
+  "rebuilt_art_in_image": true,
+  "blur_opt_out": true,
+  "adb_authenticated": true,
+  "adb_debug_default": true,
+  "functionfs_init": true,
+  "functionfs_kernel_symbols": true
+}

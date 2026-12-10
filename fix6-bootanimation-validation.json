@@ -1,0 +1,14 @@
+{
+  "canvas": [
+    720,
+    1280
+  ],
+  "texture_size": [
+    360,
+    640
+  ],
+  "frames": 12,
+  "audio_unchanged": true,
+  "all_entries_stored": true,
+  "hardware_validated": false
+}

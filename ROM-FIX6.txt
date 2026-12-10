@@ -1,0 +1,46 @@
+Project Izumi d2vzw fix6 — JIT and startup presentation
+
+Fix5 device evidence
+EFS mounts and composer registers. The phone displays the boot animation;
+Windows ADB remains authenticated. Android's app runtime starts, but repeated
+system_server JIT aborts prevent boot completion (Cache +W denied execmem).
+Animation appears centered at 360x640; native OpenSL ES audio encounters denied
+AudioService lookup and audioserver-to-bootanim callbacks. Sound not heard.
+The earlier InvenSense null dereference is replaced by the sensor HIDL wrapper
+rejecting the blob's older HAL version; sensors still require adaptation.
+
+Fix6
+- ART: when non-zygote memfd allocation returns ENOSYS on Bionic, allocate a
+  sized Palette ashmem region using the same API already used for zygote JIT.
+  Keep ART's existing dual RX and writable non-executable mappings, cache flushes
+  and lifetime handling. Do not ftruncate the already-sized ashmem descriptor.
+  Allocation failures fail cleanly. Other memfd errors are not bypassed.
+  No system_server execmem permission, fake memfd syscall or JIT disabling.
+- Boot animation: 720x1280 descriptor with unchanged 360x640 texture storage.
+  This renderer uses descriptor dimensions for untrimmed frame draw size.
+  Keep 12 frames, 12 fps, interruptible loop, and exact supplied PCM WAV bytes.
+- Boot audio policy: permit audio_service lookup, calls to system_server and
+  callbacks from audioserver. Permit reading the userspace-reboot state already
+  checked by the native boot-audio gate. Existing authentication/SELinux remain.
+  No post-launch notification substitute, repetition or artificial boot delay.
+
+Validation
+Extracted actual ART allocation branch tested with ASan/UBSan: normal memfd,
+ENOSYS-only ashmem fallback, no ashmem ftruncate, allocation failure, permission
+failure and ENOSPC paths. Host stubs are not Android runtime validation.
+Archive check verifies canvas, compact PNG dimensions, frame count, stored ZIP
+entries and byte-identical audio. Runtime fullscreen/audio still need testing.
+
+Next checkpoint / pause
+Owner requested a break after this iteration. Finish packaging and stop for
+hardware testing; do not start another iteration or recovery work while waiting.
+Known follow-up: sensor HAL ABI adaptation, camera text relocations, radio
+library resolution, remaining specific permissions and real audio routing.
+Keep LE6 unlocked bootloader / MF1 modem / official TWRP. No firmware changes.
+
+Build27 passed. ZIP CRC, development signature and installer checks passed.
+ZIP: 628904754 bytes; SHA256 99f5c865924c000b17b3b6e797fae8d426102f4d833f5614b50f23e43865f3a3.
+Boot: 4993024 / 10485760 bytes.
+System expanded: 1572864000 / 1572864000 bytes;
+58683392 bytes free inside ext4.
+Image extraction confirms rebuilt ART and expected animation/audio.

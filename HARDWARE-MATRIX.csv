@@ -1,8 +1,8 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL fix4: Zygote not started; EFS denial causes mount_all failure; fix5 pending test
+Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL fix5: Zygote starts but system_server JIT aborts; ashmem dual-mapping adaptation in fix6 pending test
 Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,NOT TESTED
 SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,NOT TESTED
-Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix4: EGL initializes and blur crash resolved; composer waits on missing vndservicemanager; display remains black
+Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix5: composer registers and boot animation visible; half-size canvas corrected in fix6; full UI not reached
 Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",NOT TESTED
 Storage,Partition capacities measured from owner device,System/data/cache and external SD mounting; encryption,NOT TESTED
 ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",PARTIAL fix4: USB enumeration and authenticated adb logcat confirmed; MTP not tested
@@ -12,7 +12,7 @@ Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, s
 Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",NOT TESTED
 GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,NOT TESTED
 Camera,Private socket directory and narrow string relocation prepared,"Front/rear capture, autofocus, video and crashes",NOT TESTED
-Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",FAIL fix4: read/write denied on InvenSense nodes before inv_mpu_open failure; labels corrected in fix5; retest pending
+Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",FAIL fix5: HIDL wrapper rejects legacy HAL version; adaptation pending
 Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",NOT TESTED
 Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,NOT TESTED
 LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED

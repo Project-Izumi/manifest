@@ -1,0 +1,13 @@
+{
+  "candidate": "fix5",
+  "boot_success": false,
+  "adb": "authorized capture confirmed",
+  "display": "boot animation visible, centered half-size",
+  "efs_mount": "success in log",
+  "composer_registration": "success in log",
+  "zygote": "starts; system_server repeatedly aborts on JIT Cache +W execmem denial",
+  "audio": "not heard; native player reaches AudioService lookup and callback denials",
+  "sensors": "legacy HIDL version check abort replaces earlier MPU access/null-dereference failure",
+  "next_candidate": "fix6",
+  "owner_plan": "pause after this iteration"
+}

@@ -1,0 +1,1 @@
+PASS: memfd success, ENOSYS-only ashmem, no ashmem ftruncate, allocation/permission/space failures

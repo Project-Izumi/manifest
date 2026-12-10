@@ -1,4 +1,4 @@
-Project Izumi d2vzw — fix5 hardware checkpoint
+Project Izumi d2vzw — fix6 hardware checkpoint
 
 Use official TWRP 3.6.2_9-0. Keep the LE6 unlocked bootloader and MF1 modem.
 This is a full ROM update, not a boot-only TAR. It changes boot and system only.
@@ -6,16 +6,16 @@ Recovery development remains deferred. Hardware success is not yet established.
 
 Before installation
 Keep a known-good Boot/System/Data backup and important files on external SD/PC.
-ZIP: 628,946,878 bytes
-SHA256: 311e187b45143661b6b9dd5f14895dcd8a1e76bd724d8a347b23092b537d7757
+ZIP: 628,904,754 bytes
+SHA256: 99f5c865924c000b17b3b6e797fae8d426102f4d833f5614b50f23e43865f3a3
 Use the accompanying .sha256sum to verify the downloaded ZIP:
-  certutil -hashfile "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix5.zip" SHA256
+  certutil -hashfile "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix6.zip" SHA256
 Compare with the supplied checksum before sideloading.
 
 Update the existing Izumi installation
 Do not wipe Data, System, EFS or firmware partitions for this update.
 In official TWRP choose Advanced -> ADB Sideload, then run:
-  adb sideload "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix5.zip"
+  adb sideload "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix6.zip"
 After successful installation, reboot System. Do not install the Izumi recovery.
 If the phone is no longer running Izumi, restore the matching Izumi backup first
 or follow the fresh-install instructions; this checkpoint assumes the existing
@@ -29,32 +29,38 @@ ADB remains authenticated. An unauthorized entry is useful evidence of working
 USB; authorize this PC when the screen permits. Debug builds default to adb,
 but persisted USB preferences can override that default.
   adb devices -l
-  adb logcat -b all -v threadtime > izumi-fix5-logcat.txt
+  adb logcat -b all -v threadtime > izumi-fix6-logcat.txt
 Stop capture with Ctrl+C after failure or setup. Once authorized:
   adb shell getprop sys.boot_completed
   adb shell getenforce
   adb shell "getprop ro.bootloader; getprop gsm.version.baseband"
-  adb shell "cat /proc/mounts; ls -lZ /dev/mpu /dev/mpuirq /dev/timerirq" > izumi-fix5-mounts-sensors.txt
+  adb shell "cat /proc/mounts; ls -lZ /dev/mpu /dev/mpuirq /dev/timerirq" > izumi-fix6-mounts-sensors.txt
 
 If the screen remains black or ADB cannot be authorized
 Return directly to official TWRP using a warm/button restart if possible.
 Avoid a battery pull: last_kmsg is retained in RAM and can disappear after loss
 of power. Do not boot another Android ROM before capturing the failed boot.
-  adb shell cat /proc/last_kmsg > izumi-fix5-last_kmsg.txt
+  adb shell cat /proc/last_kmsg > izumi-fix6-last_kmsg.txt
 Mount Data in official TWRP, then:
-  adb pull /data/tombstones izumi-fix5-tombstones
-  adb pull /tmp/recovery.log izumi-fix5-fallback-recovery.log
+  adb pull /data/tombstones izumi-fix6-tombstones
+  adb pull /tmp/recovery.log izumi-fix6-fallback-recovery.log
 Pstore is not enabled. If last_kmsg is missing, report that and keep tombstones.
 Restore the matching known-good Boot/System/Data backup if needed.
 
-Fix5 changes (not yet hardware validated):
-- include the vendor Binder service manager needed by the composer;
-- allow init to mount the labeled EFS directory, matching jf policy;
-- label InvenSense MPU/IRQ/timer nodes for existing sensor HAL permissions.
-The blur and FunctionFS fixes are retained. Do not repeat key authorization
-unless adb reports unauthorized; the existing /data key should survive this update.
+Fix6 changes (not yet hardware validated):
+- ART uses ashmem dual mappings when memfd is unavailable, avoiding the
+  system_server JIT RWX request without adding executable-memory permissions;
+- the boot animation canvas fills 720x1280 while keeping compact textures;
+- native startup audio receives specific service/callback permissions.
+The original WAV and its fades are unchanged. Audio is still part of the boot
+animation, with no duration padding and no post-launch notification substitute.
 
-Please capture all-buffer logcat again, even if setup now appears. Also run:
-  adb shell "getprop ro.crypto.state; getprop init.svc.zygote; getprop init.svc.vndservicemanager; getenforce; cat /proc/mounts"
-Confirm whether animation, startup sound and touch work. Camera/radio and other
-hardware still have unresolved issues. No firmware, recovery or SPL changes.
+Existing ADB authorization should persist. Capture all-buffer logcat again and
+report animation size, audible music, whether playback repeats, and whether
+Android reaches setup. Do not wipe Data for this update.
+
+No hardware success is claimed yet. Sensor HAL ABI, camera, radio and other
+functionality still need work. Recovery remains deferred. No firmware changes.
+
+Pause checkpoint: testing can wait until you return from your break. The next
+iteration should use your fix6 runtime result rather than assume these fixes work.
