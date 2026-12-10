@@ -5,9 +5,13 @@ Kasumi and LineageOS 18.1. The initial and current target is SCH-I535 (`d2vzw`).
 Original upstream licenses, contributors and Kasumi attribution are retained.
 See README.kasumi.mkdn for the original foundation documentation.
 
-**The initial Android 11 ROM and minimalist Izumi TWRP have built successfully
-and fit the owner's measured partitions. Both are untested on hardware. Follow
-HARDWARE-TEST.txt for the first combined test and fallback.**
+**boot-fix3 is the current ROM hardware-test candidate. The previous ROM reached
+Android first-stage init but failed to find the system block-device link. The
+new kernel fixes O_PATH/fstat discovery and integrates 39 further generic
+compatibility/security commits after comparison with the S4 Android 11 kernel.
+Use BOOT-FIX3-TEST.txt for the already-installed install-fix2 ROM, or ROM-TEST.txt
+for a fresh installation. Izumi recovery failed hardware testing and is deferred;
+retain the working official TWRP 3.6.2_9-0.**
 
 The source-level security integration ledger is in security-integration.json.
 It distinguishes imported commits from build/runtime validation. The reported
@@ -49,15 +53,23 @@ uses twice the CPU count. Use explicit commands during development instead.
   no ImageGen artwork.
 - No archived WSL disk was accessed. This is independent of Project Kousaka.
 
-Read DEVICE-CONSTRAINTS.txt and HARDWARE-TEST.txt before hardware work.
+Read DEVICE-CONSTRAINTS.txt and BOOT-FIX3-TEST.txt before hardware work.
 Recovery installation is separate: the ROM opts out of automatic recovery
 replacement and rejects stale recovery installer payloads.
 
-The ROM ZIP is 629,040,985 bytes. Its CRC and whole-file development signature
-were verified, and its partition references are limited to system and boot.
-The themed recovery is 10,051,584 bytes, leaving 434,176 bytes of headroom.
-See RECOVERY-THEME.txt, rom-package-audit.json and rom-image-audit.json for details.
-Hardware status is tracked separately in HARDWARE-MATRIX.csv.
+The boot-fix3 ROM ZIP is 629,044,871 bytes. CRC and whole-file development
+signature checks passed. Only boot.img differs from install-fix2; all other ZIP
+payloads, including the installer and system image data, are byte-identical.
+The boot-only Odin TAR contains exactly boot.img (4,984,832 bytes), with
+5,500,928 bytes of boot partition headroom. No recovery or firmware payload.
+See rom-boot-fix3-audit.json and boot-fix3-odin-audit.json for checksums/evidence.
+
+JF-ANDROID11-COMPATIBILITY.txt and jf-android11-compat-audit.json classify the
+reviewed upstream changes, record exact attribution, and explain larger deferred
+features such as memfd. Host regressions and static policy/ABI checks passed;
+boot-fix3 has not yet been validated on the phone. HARDWARE-MATRIX.csv records
+actual results separately. TWRP-SHIPPING-BASELINE.txt records the official
+recovery's embedded configuration and source revisions for later investigation.
 
 See SECURITY-MAINTENANCE.txt and tools/ for repeatable upstream integration.
 Run maintenance tools from the workspace root, or pass `--workspace`.

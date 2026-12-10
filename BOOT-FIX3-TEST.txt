@@ -1,0 +1,70 @@
+Project Izumi d2vzw — boot-fix3 hardware checkpoint
+2026-12-10
+
+For the already-installed install-fix2 ROM, use this BOOT-ONLY Odin TAR:
+  Izumi-d2vzw-boot-fix3-20261210.tar
+  TAR size: 4,986,880 bytes
+  SHA256: 68a01ae091240c051cdc0f20c8b79de4aebdbb8b69f669e268f9db7756dd9137
+  Exactly one member: boot.img
+  boot.img size: 4,984,832 bytes; 5,500,928 bytes below the 10 MiB boot limit.
+
+No repeat sideload or wipe is needed if install-fix2 is still installed.
+The full rebuilt ZIP differs from install-fix2 ONLY in boot.img. Its boot
+ramdisk is identical; the changed payload is the S3 kernel. This TAR's boot.img
+is byte-for-byte identical to the one in the full boot-fix3 ZIP.
+Do not use this boot image with a different Android ROM.
+
+Keep official TWRP 3.6.2_9-0. Recovery remains deferred.
+Keep I535VRALE6 unlocked bootloader and I535VRBMF1 modem. This archive contains
+no recovery, bootloader, modem, EFS, NV or other firmware payload.
+
+1. Verify in Windows Command Prompt:
+   certutil -hashfile Izumi-d2vzw-boot-fix3-20261210.tar SHA256
+   Compare the complete hash above. Keep your existing matching ROM backup.
+2. Enter Samsung Download Mode and connect to Odin.
+3. Load ONLY this TAR in AP (called PDA in older Odin).
+   Leave Re-Partition OFF and Auto Reboot OFF. Do not supply a PIT or anything
+   in the BL/CP/CSC slots. This test writes the boot partition only.
+4. After Odin reports PASS, disconnect and power-cycle into normal System boot.
+   If needed, remove/reinsert the battery after PASS, then press Power normally.
+   Do not wipe System/Data/Cache or flash another recovery for this boot-only test.
+
+Expected purpose, not a hardware-pass claim
+The previous log reached Android first-stage init, then failed to open the
+system by-name link and explicitly restarted to bootloader. O_PATH/fstat
+compatibility fixes init's sysfs platform discovery. This build also includes
+reviewed jf ambient-capability, SELinux, seccomp, memory, synchronization and
+network interface fixes. Source and host validation are documented in
+JF-ANDROID11-COMPATIBILITY.txt and jf-android11-compat-audit.json.
+
+Observe Samsung logo -> Izumi animation -> Android setup. Record the furthest
+stage, startup audio, USB enumeration and any repeated vibration/reboot. If it
+remains running, allow up to about ten minutes for first-boot observation.
+There is no intentional boot delay to play the music.
+
+If ADB becomes available:
+   adb logcat -b all -v threadtime > izumi-boot-fix3-logcat.txt
+Stop capture with Ctrl+C after failure or setup. Authorize the PC when the UI
+permits; do not disable ADB authentication. Once Android is usable:
+   adb shell getprop sys.boot_completed
+   adb shell getenforce
+   adb shell "getprop ro.bootloader; getprop gsm.version.baseband"
+   adb shell "ls -l /dev/block/platform/msm_sdcc.1/by-name/system; cat /proc/swaps"
+   adb shell "cat /proc/version; cat /proc/self/status" > izumi-boot-fix3-status.txt
+Run collect-izumi-logs.cmd for the broader diagnostics. Basic display, touch,
+storage, ADB and enforcing state are the first checkpoint, before radio tests.
+
+If it fails without usable ADB, boot directly into official TWRP and capture:
+   adb shell cat /proc/last_kmsg > izumi-boot-fix3-last_kmsg.txt
+   adb pull /tmp/recovery.log izumi-boot-fix3-fallback-recovery.log
+Capture last_kmsg before booting another Android system. The recovery log is
+from the fallback recovery, not the failed ROM. Pstore is not enabled.
+Then restore the matching Boot/System/Data backup if you need the previous ROM.
+No firmware or provisioning change is needed for this test.
+
+Full-ROM alternative (fresh installation or install-fix2 no longer present)
+  Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-boot-fix3.zip
+  629,044,871 bytes
+  SHA256: 018ead6fc9d4ddf5a8c50db1a4b64180536d6a838c8659a65b713f4bb372d8d1
+Use ROM-TEST.txt for the full installation route. Do not wipe simply to apply
+the boot-only fix to an existing Izumi install.

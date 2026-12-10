@@ -1,0 +1,124 @@
+Project Izumi: generic jf Android 11 kernel compatibility audit
+2026-12-10 — d2vzw / Linux 3.4 / LE6 unlocked bootloader / MF1 modem
+
+The S3 kernel remains the foundation. This audit integrates 39 additional
+code/configuration commits after the O_PATH/fstat boot fix. Author identities
+and upstream commit trailers are retained for cherry-picks; the UID routing
+adaptation and selective configuration commit explicitly credit their sources.
+Exact decisions and upstream/Izumi SHAs: jf-android11-compat-audit.json.
+
+Comparison method
+Reference: LineageOS/android_kernel_samsung_jf lineage-18.1
+  5db762d02710cb2661ea3bb0cd004855212f8138
+Earlier Android branch snapshots:
+  lineage-17.1 d0c93256fc0afce848cbf1c6a5424a4b587bae3c (2021-04-20)
+  cm-14.1 9471a13fc39d70b4a56b274a3097f5e98d793f6b
+The cm-14.1 branch includes a 2026 compiler repair; it is an older Android
+platform snapshot, not a claim that this tip predates all Android 11 changes.
+A historical pre-Binder-import tree was also examined:
+  ff3d7a4e8edc9b8acc9382de1f194a9799f6f54f (2020-11-04).
+
+Pinned tree-to-tree diffs and the available 2,694-entry jf history were used.
+These repositories have shallow boundaries, so a complete merge-base range
+is not claimed. Commit subjects screened potential interfaces; source diffs,
+actual d2 implementations, build configuration and Android consumers determined
+applicability. Mechanical forward/reverse patch checks are supporting evidence,
+not proof that every candidate is safe or that every history entry was audited.
+No commit range was blindly transplanted. This is a targeted compatibility
+and adjacent correctness audit, not an exhaustive kernel CVE certification.
+
+Integrated groups
+- VFS: O_PATH fstat support (current first-stage fix), plus safe empty-path
+  lookup rather than RCU lookup of an unprotected descriptor dentry.
+- Service credentials: ambient capabilities, the accompanying credential
+  allocation repair, defined capability masks and BLOCK_SUSPEND naming.
+  Android init otherwise rejects service capability declarations.
+- SELinux: current netlink class names; removal of unused historical
+  permissions; bounded-transition, context termination, socket-address length,
+  setprocattr, xattr and malformed-policy checks. The obsolete ip_queue
+  dependency is removed (it was disabled in d2); active NFQUEUE remains.
+  kmemdup_nul is imported as the context-termination fix's allocator prerequisite.
+- Seccomp: errno bounds and NO_NEW_PRIVS propagation to already-filtered
+  sibling threads during TSYNC. No syscall filter or policy bypass.
+- Memory: ashmem llseek dispatch, seek mode and lock ordering; vmpressure
+  locking/work scheduling corrections. Existing ashmem bounds fixes retained.
+- Synchronization: futex requeue validation, robust-list address alignment,
+  early initialization and single-read lock pointer; rtmutex dequeue/unlock
+  race and owner read; RCU offline-CPU handling; timerfd cancellation locking.
+- Networking: socket clone protocol ownership, recvmmsg error propagation,
+  socket shutdown diagnostics, UDP socket destruction, netlink bind length and
+  kernel-socket publication ordering. INET_UDP_DIAG and INET_DIAG_DESTROY enabled.
+  CAP_NET_ADMIN and SELinux nlmsg_write checks remain required.
+- UID routing: adapt jf 003d9b476's modern attribute ABI to the existing d2
+  global UID flow/cache implementation. Attribute 20 is an 8-byte range, matching
+  Bionic/netd. Legacy start/end inputs remain accepted; dumps use the modern
+  range attribute. Invalid, truncated, inverted and conflicting encodings fail.
+  No user-namespace conversion or modem driver replacement.
+
+Already present
+Binder from android-4.19-q through jf, old-shrinker adaptation, fd helpers,
+READ_ONCE/WRITE_ONCE, async mmput and ARM 8-byte get_user support were integrated
+before this audit. The getrandom implementation, wake-all fix and ARM syscall
+384 are already present. TCP socket destruction was present but disabled by
+configuration. BOOTTIME/alarm timer support and sysfs/pstore genfscon labeling
+are present. Existing S3 board, SDCC fixes, Adreno 225, audio, radio and MF1
+interfaces remain intact; no changes to their source paths were introduced.
+
+Deferred and excluded changes
+- Memfd/sealing: applicable optional feature, requiring the S4 tmpfs seek,
+  fallocate, radix-tree and pin-accounting prerequisites. Earlier trial identified
+  these blockers. Do not enable TARGET_HAS_MEMFD_BACKPORT or advertise a stub.
+  libcutils retains its vendor/property/syscall checks and supported ashmem path.
+- finit_module: jf's backport uses an older two-argument ABI and changes the
+  module loader. A complete flags/validation adaptation is still required.
+  No .ko files are shipped in this ROM; existing drivers stay built in.
+- FUSE 7.22, readdirplus, fallocate and async I/O: negotiated optional features
+  require a coherent filesystem series. Existing FUSE 7.18 and sdcardfs remain;
+  successful storage operation still needs device testing.
+- O_TMPFILE: only the UAPI constant is present. Bionic tmpfile explicitly falls
+  back to legacy creation; this is not a claim of O_TMPFILE filesystem support.
+- Page-lock elision, broad scheduler topology changes, user namespaces,
+  wholesale kuid/kgid conversion, firmware caching and unrelated filesystem
+  replacement are not prerequisites for this boot path. Their rationale and
+  technical dependencies are recorded individually in the JSON audit.
+- eBPF, PSI and membarrier are not fabricated. Lineage's kernel-version checks,
+  legacy netd path, in-kernel LMK detection and ART fallback remain in use.
+- S4 GPU/ION/PMEM/fmem changes, board configurations, firmware and recovery
+  trimming are excluded. Recovery remains deferred; its kernel pin is unchanged.
+
+Validation
+Host ASan/UBSan tests exercise actual capability and UID parser functions,
+including negative inputs, allocation failure and setuid privilege dropping.
+The actual kernel/Bionic UID headers agree on attribute 20 and size 8.
+The updated SELinux class map has zero missing names against the built version
+30 ROM policy; the previous map had 72 missing class/permission names.
+The O_PATH failure model reproduces init's platform-discovery failure and
+passes with fstat(O_PATH) behavior restored.
+
+A full ROM build passed after resolving the SELinux dependencies; the final
+build and package results are recorded in rom-boot-fix3-audit.json and
+rom-build-22.log. Kernel code tests on the host and compilation do not establish
+ARM runtime behavior, race freedom under hardware load, radio functionality,
+or successful policy loading. boot-fix3 is a hardware test candidate.
+No SPL increase, permissive workaround or additional SELinux grants were made.
+
+Repeatable maintenance
+1. Fetch/pin new jf and maintained Lineage source revisions; retain old pins.
+2. Compare trees and focused path histories. Check the Android consumer and
+   current S3 implementation, not just whether a patch applies cleanly.
+3. Classify each relevant change and its dependencies before integrating it.
+   Keep feature groups independently reviewable; use -x for clean backports.
+4. Record manual adaptations and protected driver/config paths. Never replace
+   the S3 defconfig with jf or copy graphics/modem binaries across platforms.
+5. Run kernel tests and policy/ABI checks, build the ROM, audit image sizes and
+   installer partition writes, then request hardware evidence at the checkpoint.
+6. Update baseline.xml, the security ledger and hardware matrix only with the
+   actual integrated SHA and validation state. Keep the reported SPL unchanged
+   unless separately justified by complete security integration evidence.
+
+Workspace commands:
+  python3 sources/kernel-d2/tools/izumi/test_android11_interfaces.py
+  python3 tools/test_first_stage_realpath.py
+  python3 tools/check_kernel_policy_map.py
+  python3 tools/record_jf_compat_audit.py
+  python3 tools/lock_manifest.py

@@ -1,0 +1,3 @@
+PASS: ambient capability bounds, denied escalation, allocation failure, query/lower/clear and setuid privilege drop
+PASS: modern/legacy UID ranges, unset wildcard, truncated/oversized/conflicting/invalid input rejection
+Host models only: ARM kernel execution, concurrency and radio functionality remain device tests.

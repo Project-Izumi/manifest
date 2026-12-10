@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "artifact": "Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip",
+  "installer_progress": "Owner observed patching system image unconditionally; final install success log not yet provided",
+  "boot_result": "FAIL: Samsung logo, blank screen, power-button press caused vibration and entry to Download Mode; no Izumi animation reported",
+  "diagnosis": "Android first-stage init could not open the named system block device, then InitFatalReboot(SIGABRT) explicitly restarted to bootloader. No kernel panic in this log.",
+  "recovery_work": "Deferred; shipping source/config research recorded separately",
+  "last_kmsg_received": true,
+  "failure_time_seconds": 23.34,
+  "root_cause": "Legacy vfs_fstat rejects O_PATH descriptors. Bionic realpath cannot resolve sysfs subsystem links; init FindPlatformDevice cannot create the platform by-name link.",
+  "owner_uevent": {
+    "MAJOR": "179",
+    "MINOR": "14",
+    "DEVNAME": "mmcblk0p14",
+    "DEVTYPE": "partition",
+    "PARTN": "14",
+    "PARTNAME": "system",
+    "sysfs_path": "/sys/devices/platform/msm_sdcc.1/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0p14",
+    "subsystem_link": "../../../bus/platform",
+    "system_link": "/dev/block/mmcblk0p14"
+  },
+  "fix": "8fa77c289e86ada4d0a38f2fa90a913b83c437b9",
+  "next_candidate": "boot-fix3 with additional reviewed generic compatibility backports",
+  "candidate_hardware_test_pending": true
+}

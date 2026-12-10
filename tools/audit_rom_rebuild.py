@@ -50,6 +50,6 @@ with a.rebuilt.open('rb') as f:
         assert proc.returncode==0,stderr.decode()
         print(stderr.decode().strip())
 with a.rebuilt.open('rb') as f: digest=hashlib.file_digest(f,'sha256').hexdigest()
-report={'image':str(a.rebuilt),'bytes':a.rebuilt.stat().st_size,'sha256':digest,'zip_crc_verified':True,'whole_file_signature_verified_against_android_development_testkey':True,'changed_zip_entries':changed,'boot_ramdisk_unchanged':True,'all_other_payloads_byte_identical':True,'partition_references':partitions,'automatic_recovery_install':False,'firmware_payloads':False,'kernel_fix_commit':'14188fda3','hardware_validated':False,**details}
+report={'image':str(a.rebuilt),'bytes':a.rebuilt.stat().st_size,'sha256':digest,'zip_crc_verified':True,'whole_file_signature_verified_against_android_development_testkey':True,'changed_zip_entries':changed,'boot_ramdisk_unchanged':True,'all_other_payloads_byte_identical':True,'partition_references':partitions,'automatic_recovery_install':False,'firmware_payloads':False,'kernel_fix_commit':subprocess.check_output(['git','-C','sources/kernel-d2','rev-parse','HEAD'],text=True).strip(),'hardware_validated':False,**details}
 a.record.write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))

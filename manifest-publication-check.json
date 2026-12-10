@@ -39,10 +39,11 @@
     "manifest": "baseline.xml",
     "path": "kernel/samsung/d2",
     "repository": "Project-Izumi/android_kernel_samsung_d2",
-    "pin": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
-    "branch_head": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
+    "pin": "b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3",
+    "branch_head": "b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3",
     "exact_match": true,
-    "returncode": 0
+    "returncode": 0,
+    "verified": "2026-12-10 boot-fix3 publication"
   },
   {
     "manifest": "baseline.xml",
@@ -328,9 +329,11 @@
     "path": "kernel/samsung/d2",
     "repository": "Project-Izumi/android_kernel_samsung_d2",
     "pin": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
-    "branch_head": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
-    "exact_match": true,
-    "returncode": 0
+    "branch_head": "b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3",
+    "exact_match": false,
+    "returncode": 0,
+    "pin_is_ancestor_of_published_head": true,
+    "note": "Recovery deliberately retains its earlier published kernel pin; not rebuilt for boot-fix3"
   },
   {
     "manifest": "baseline.xml",

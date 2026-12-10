@@ -1,0 +1,2 @@
+REPRODUCED: legacy fstat(O_PATH) -> EBADF -> realpath fails -> platform not found
+PASS: accepting fstat(O_PATH) resolves /devices/platform/msm_sdcc.1

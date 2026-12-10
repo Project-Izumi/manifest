@@ -1,0 +1,35 @@
+{
+  "image": "out/releases/Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-boot-fix3.zip",
+  "bytes": 629044871,
+  "sha256": "018ead6fc9d4ddf5a8c50db1a4b64180536d6a838c8659a65b713f4bb372d8d1",
+  "zip_crc_verified": true,
+  "whole_file_signature_verified_against_android_development_testkey": true,
+  "changed_zip_entries": [
+    "boot.img"
+  ],
+  "boot_ramdisk_unchanged": true,
+  "all_other_payloads_byte_identical": true,
+  "partition_references": [
+    "boot",
+    "system"
+  ],
+  "automatic_recovery_install": false,
+  "firmware_payloads": false,
+  "kernel_fix_commit": "b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3",
+  "hardware_validated": false,
+  "kernel_bytes": 4220728,
+  "ramdisk_bytes": 761804,
+  "boot_bytes": 4984832,
+  "boot_sha256": "888c55f29c36073b3b3e00c14c56bfaf1d75b0558c5cc34bf69d9832d78683c1",
+  "kernel_address": "0x80208000",
+  "ramdisk_address": "0x81700000",
+  "boot_capacity_bytes": 10485760,
+  "boot_headroom_bytes": 5500928,
+  "system_expanded_bytes": 1572864000,
+  "system_capacity_bytes": 1572864000,
+  "system_capacity_evidence": "install-fix2 audit plus byte-identical system payload",
+  "final_build_log": "rom-build-22.log",
+  "generic_compatibility_audit": "jf-android11-compat-audit.json",
+  "boot_only_tar": "out/releases/Izumi-d2vzw-boot-fix3-20261210.tar",
+  "boot_only_tar_sha256": "68a01ae091240c051cdc0f20c8b79de4aebdbb8b69f669e268f9db7756dd9137"
+}

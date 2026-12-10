@@ -1,7 +1,7 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED; install-fix2 packaged; prior updater SIGABRT addressed and awaiting phone retest
-Binder / IPC,MSM8960 kernel backport compiled; policy version 30 supported,Service startup and Binder stress,NOT TESTED
-SELinux,Neverallow and file-context checks enabled; hardware services enforcing,getenforce and AVC review,NOT TESTED
+Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL install-fix2: first-stage system link missing; init requested bootloader reboot. boot-fix3 awaiting device test
+Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,NOT TESTED
+SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,NOT TESTED
 Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",NOT TESTED
 Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",NOT TESTED
 Storage,Partition capacities measured from owner device,System/data/cache and external SD mounting; encryption,NOT TESTED
@@ -18,8 +18,8 @@ Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit pass
 LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
 EFS / NV preservation,Final ZIP write list audited: system and boot; no firmware or recovery payload,Confirm unchanged provisioning after clean install,NOT TESTED
 Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",NOT TESTED
-ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pressure behavior and app retention",NOT TESTED
+ZRAM / memory,Legacy LMK/ZRAM retained; ashmem seek and vmpressure corrections integrated; memfd deferred,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
 TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 header visible then reboots; USB unrecognized; official fallback boots
-ROM installer,ARM updater ENOSYS abort reproduced; corrected binary executes print-only Edify probe under QEMU,Sideload through official TWRP and inspect install log,Prior build FAIL before script; install-fix2 NOT TESTED on device
+ROM installer,ARM updater ENOSYS abort reproduced; corrected binary executes print-only Edify probe under QEMU,Sideload through official TWRP and inspect install log,install-fix2 reached system patching; final installer log pending

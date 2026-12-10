@@ -1,0 +1,12 @@
+{
+  "kernel": {
+    "header": "sources/kernel-d2/include/linux/fib_rules.h",
+    "FRA_UID_RANGE": 20,
+    "range_struct_bytes": 8
+  },
+  "userspace": {
+    "header": "android/bionic/libc/kernel/uapi/linux/fib_rules.h",
+    "FRA_UID_RANGE": 20,
+    "range_struct_bytes": 8
+  }
+}

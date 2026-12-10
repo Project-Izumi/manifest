@@ -1,0 +1,14 @@
+{
+  "odin_tar": "out/releases/Izumi-d2vzw-boot-fix3-20261210.tar",
+  "tar_sha256": "68a01ae091240c051cdc0f20c8b79de4aebdbb8b69f669e268f9db7756dd9137",
+  "tar_bytes": 4986880,
+  "members": [
+    "boot.img"
+  ],
+  "boot_bytes": 4984832,
+  "boot_sha256": "888c55f29c36073b3b3e00c14c56bfaf1d75b0558c5cc34bf69d9832d78683c1",
+  "boot_partition_capacity_bytes": 10485760,
+  "headroom_bytes": 5500928,
+  "hardware_validated": false,
+  "matches_full_rom_boot_image": true
+}

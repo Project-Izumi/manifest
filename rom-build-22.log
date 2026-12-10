@@ -1,0 +1,2960 @@
+including vendor/gcgop/vendorsetup.sh[0K[2Kincluding vendor/kasumi/vendorsetup.sh[0K[0mincluding [1m[38;5;225mカスミ[0m[1mのツール[0m[0Kincluding vendor/partner_gms/vendorsetup.sh[0KTrying dependencies-only mode on a non-existing device tree?
+
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=11
+LINEAGE_VERSION=0.1-Konata-20261210-UNOFFICIAL-d2vzw
+TARGET_PRODUCT=izumi_d2vzw
+TARGET_BUILD_VARIANT=userdebug
+TARGET_BUILD_TYPE=release
+TARGET_ARCH=arm
+TARGET_ARCH_VARIANT=armv7-a-neon
+TARGET_CPU_VARIANT=generic
+HOST_ARCH=x86_64
+HOST_2ND_ARCH=x86
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-Ubuntu-26.04.1-LTS
+HOST_CROSS_OS=windows
+HOST_CROSS_ARCH=x86
+HOST_CROSS_2ND_ARCH=x86_64
+HOST_BUILD_TYPE=release
+BUILD_ID=RQ3A.211001.001
+OUT_DIR=/home/peridot/project_izumi/android/out
+PRODUCT_SOONG_NAMESPACES= hardware/qcom-caf/msm8960 vendor/qcom/opensource/data-ipa-cfg-mgr vendor/qcom/opensource/dataservices packages/apps/Bluetooth
+WITH_SU=false
+============================================
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=11
+LINEAGE_VERSION=0.1-Konata-20261210-UNOFFICIAL-d2vzw
+TARGET_PRODUCT=izumi_d2vzw
+TARGET_BUILD_VARIANT=userdebug
+TARGET_BUILD_TYPE=release
+TARGET_ARCH=arm
+TARGET_ARCH_VARIANT=armv7-a-neon
+TARGET_CPU_VARIANT=generic
+HOST_ARCH=x86_64
+HOST_2ND_ARCH=x86
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-Ubuntu-26.04.1-LTS
+HOST_CROSS_OS=windows
+HOST_CROSS_ARCH=x86
+HOST_CROSS_2ND_ARCH=x86_64
+HOST_BUILD_TYPE=release
+BUILD_ID=RQ3A.211001.001
+OUT_DIR=/home/peridot/project_izumi/android/out
+PRODUCT_SOONG_NAMESPACES= hardware/qcom-caf/msm8960 vendor/qcom/opensource/data-ipa-cfg-mgr vendor/qcom/opensource/dataservices packages/apps/Bluetooth
+WITH_SU=false
+============================================
+ninja: no work to do.
+ninja: no work to do.
+No need to regenerate ninja file
+No need to regenerate ninja file
+No need to regenerate ninja file
+Starting ninja...
+[  4% 1/25] build /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/KERNEL_OBJ/.additional_config
+[  8% 2/25] //external/tinycompress:libtinycompress clang utils.c
+[ 12% 3/25] //external/tinycompress:libtinycompress clang compress.c
+[ 16% 4/25] //external/tinycompress:libtinycompress link libtinycompress.so
+[ 20% 5/25] Copy: /home/peridot/project_izumi/android/out/target/product/d2vzw/symbols/system/vendor/lib/libtinycompress.so
+[ 24% 6/25] //external/tinycompress:libtinycompress strip libtinycompress.so
+[ 28% 7/25] target Prebuilt: libtinycompress (/home/peridot/project_izumi/android/out/target/product/d2vzw/obj/SHARED_LIBRARIES/libtinycompress_intermediates/libtinycompress.so)
+[ 32% 8/25] Install: /home/peridot/project_izumi/android/out/target/product/d2vzw/system/vendor/lib/libtinycompress.so
+[ 36% 9/25] //external/tinycompress:libtinycompress generate toc libtinycompress.so
+[ 40% 10/25] Copy: /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/SHARED_LIBRARIES/libtinycompress_intermediates/libtinycompress.so.toc
+[ 44% 11/25] target SharedLib: audio.primary.msm8960 (/home/peridot/project_izumi/android/out/target/product/d2vzw/obj/SHARED_LIBRARIES/audio.primary.msm8960_intermediates/LINKED/audio.primary.msm8960.so)
+[ 48% 12/25] target Symbolic: audio.primary.msm8960 (/home/peridot/project_izumi/android/out/target/product/d2vzw/symbols/system/vendor/lib/hw/audio.primary.msm8960.so)
+[ 52% 13/25] target Strip: audio.primary.msm8960 (/home/peridot/project_izumi/android/out/target/product/d2vzw/obj/SHARED_LIBRARIES/audio.primary.msm8960_intermediates/audio.primary.msm8960.so)
+[ 56% 14/25] Install: /home/peridot/project_izumi/android/out/target/product/d2vzw/system/vendor/lib/hw/audio.primary.msm8960.so
+[ 60% 15/25] build /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/NOTICE.html
+[ 64% 16/25] build /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/NOTICE.html.gz
+[ 68% 17/25] build /home/peridot/project_izumi/android/out/target/product/d2vzw/system/etc/NOTICE.html.gz
+[ 72% 18/25] Building Kernel Config
+make: Entering directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+  GEN     /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/KERNEL_OBJ/Makefile
+#
+# configuration written to .config
+#
+make: Leaving directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+make: Entering directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+  GEN     /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/KERNEL_OBJ/Makefile
+scripts/kconfig/conf --savedefconfig=defconfig Kconfig
+make: Leaving directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+[ 76% 19/25] Building Kernel Image (zImage)
+make: Entering directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+  GEN     /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/KERNEL_OBJ/Makefile
+scripts/kconfig/conf --silentoldconfig Kconfig
+  GEN     /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/KERNEL_OBJ/Makefile
+  CHK     include/linux/version.h
+  CC      scripts/mod/empty.o
+  Using /home/peridot/project_izumi/android/kernel/samsung/d2 as source for kernel
+  CHK     include/generated/utsrelease.h
+  MKELF   scripts/mod/elfconfig.h
+make[2]: 'include/generated/mach-types.h' is up to date.
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/sumversion.o
+clang-11clang-11: : warningwarning: : argument unused during compilation: '-fuse-ld=lld' [-Wunused-command-line-argument]argument unused during compilation: '-fuse-ld=lld' [-Wunused-command-line-argument]
+
+clang-11: warning: argument unused during compilation: '-fuse-ld=lld' [-Wunused-command-line-argument]
+  CC      kernel/bounds.s
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:351:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("hid", struct hid_device_id, do_hid_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:351:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:376:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("ieee1394", struct ieee1394_device_id, do_ieee1394_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:376:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:420:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("pci", struct pci_device_id, do_pci_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:420:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:444:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("ccw", struct ccw_device_id, do_ccw_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:444:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:453:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("ap", struct ap_device_id, do_ap_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:453:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:462:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("css", struct css_device_id, do_css_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:462:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:482:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("serio", struct serio_device_id, do_serio_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:482:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:491:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("acpi", struct acpi_device_id, do_acpi_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:491:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:614:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("pcmcia", struct pcmcia_device_id, do_pcmcia_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:614:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:637:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("of", struct of_device_id, do_of_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:637:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:655:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("vio", struct vio_device_id, do_vio_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:655:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:711:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("input", struct input_device_id, do_input_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:711:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:722:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("eisa", struct eisa_device_id, do_eisa_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:722:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:742:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("parisc", struct parisc_device_id, do_parisc_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:742:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:759:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("sdio", struct sdio_device_id, do_sdio_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:759:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:776:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("ssb", struct ssb_device_id, do_ssb_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:776:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:795:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("bcma", struct bcma_device_id, do_bcma_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:795:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:811:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("virtio", struct virtio_device_id, do_virtio_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:811:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:833:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("vmbus", struct hv_vmbus_device_id, do_vmbus_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:833:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:843:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("i2c", struct i2c_device_id, do_i2c_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:843:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:853:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("spi", struct spi_device_id, do_spi_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:853:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:908:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("dmi", struct dmi_system_id, do_dmi_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:908:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:916:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("platform", struct platform_device_id, do_platform_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:916:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:939:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("mdio", struct mdio_device_id, do_mdio_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:939:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:950:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("zorro", struct zorro_device_id, do_zorro_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:950:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:964:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("isapnp", struct isapnp_device_id, do_isapnp_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:964:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:1033:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("amba", struct amba_id, do_amba_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:1033:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:1058:1: warning: adding 'unsigned long' to a string does not append to the string [-Wstring-plus-int]
+ADD_TO_DEVTABLE("x86cpu", struct x86_cpu_id, do_x86cpu_entry);
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:1058:1: note: use array indexing to silence this warning
+/home/peridot/project_izumi/android/kernel/samsung/d2/scripts/mod/file2alias.c:90:13: note: expanded from macro 'ADD_TO_DEVTABLE'
+                device_id + 0*sizeof((function)((const char *)NULL,     \
+                          ^
+28 warnings generated.
+  HOSTLD  scripts/mod/modpost
+  GEN     include/generated/bounds.h
+  CC      arch/arm/kernel/asm-offsets.s
+  GEN     include/generated/asm-offsets.h
+  CALL    /home/peridot/project_izumi/android/kernel/samsung/d2/scripts/checksyscalls.sh
+  CC      init/main.o
+  CHK     include/generated/compile.h
+  CC      arch/arm/vfp/vfpmodule.o
+  AS      arch/arm/vfp/entry.o
+  CC      init/do_mounts.o
+  AS      arch/arm/vfp/vfphw.o
+  CC      arch/arm/vfp/vfpsingle.o
+  CC      arch/arm/vfp/vfpdouble.o
+  CC      init/do_mounts_rd.o
+  CC      arch/arm/common/gic.o
+  CC      arch/arm/mm/dma-mapping.o
+  CC      arch/arm/kernel/elf.o
+  CC      arch/arm/common/cpaccess.o
+  CC      arch/arm/mm/extable.o
+  CC      init/do_mounts_initrd.o
+  AS      arch/arm/kernel/entry-armv.o
+  AS      arch/arm/kernel/entry-common.o
+  CC      arch/arm/kernel/irq.o
+  CC      arch/arm/crypto/aesbs-glue.o
+  CC      init/initramfs.o
+  CC      init/calibrate.o
+  LD      arch/arm/vfp/vfp.o
+  LD      arch/arm/vfp/built-in.o
+  CC      arch/arm/mm/fault.o
+  CC      arch/arm/mm/init.o
+  CC      arch/arm/crypto/aes_glue.o
+  CC      arch/arm/perfmon/perf-function-hooks.o
+  LD      arch/arm/common/built-in.o
+  CC      init/version.o
+  CC      arch/arm/mm/iomap.o
+  CC      arch/arm/kernel/opcodes.o
+  CC      kernel/fork.o
+  CC      arch/arm/mm/fault-armv.o
+  CC      kernel/exec_domain.o
+  CC      arch/arm/crypto/sha1_neon_glue.o
+  LD      init/mounts.o
+  LD      arch/arm/perfmon/built-in.o
+  CC      arch/arm/mm/flush.o
+  CC      kernel/panic.o
+  CC      arch/arm/mach-msm/io.o
+  CC      mm/filemap.o
+  LD      init/built-in.o
+  CC      mm/mempool.o
+  CC      arch/arm/kernel/process.o
+  CC      arch/arm/kernel/ptrace.o
+  CC      arch/arm/kernel/return_address.o
+  CC      kernel/printk.o
+  CC      arch/arm/crypto/sha1_glue.o
+  CC      arch/arm/mm/idmap.o
+  CC      arch/arm/mm/ioremap.o
+  CC      arch/arm/mach-msm/dma.o
+  CC      arch/arm/kernel/sched_clock.o
+  CC      fs/open.o
+  CC      fs/read_write.o
+  CC      arch/arm/crypto/sha512_neon_glue.o
+  CC      arch/arm/mm/mmap.o
+  CC      kernel/cpu.o
+  CC      arch/arm/mm/pgd.o
+  CC      fs/file_table.o
+  CC      arch/arm/kernel/setup.o
+  CC      arch/arm/mm/mmu.o
+  CC      arch/arm/mach-msm/memory.o
+  CC      mm/oom_kill.o
+  LD      arch/arm/crypto/aes-arm.o
+  LD      arch/arm/crypto/aes-arm-bs.o
+  LD      arch/arm/crypto/sha1-arm.o
+  LD      arch/arm/crypto/sha1-arm-neon.o
+  LD      arch/arm/crypto/sha512-arm-neon.o
+  CC      fs/super.o
+  LD      arch/arm/crypto/built-in.o
+  CC      kernel/exit.o
+  CC      kernel/itimer.o
+  CC      arch/arm/kernel/signal.o
+  CC      arch/arm/mach-msm/timer.o
+  CC      arch/arm/mm/vmregion.o
+  CC      kernel/time.o
+  CC      security/keys/gc.o
+  CC      arch/arm/mm/alignment.o
+  CC      security/commoncap.o
+  CC      kernel/softirq.o
+  CC      security/selinux/avc.o
+  CC      kernel/resource.o
+  CC      mm/fadvise.o
+  CC      arch/arm/kernel/stacktrace.o
+  CC      arch/arm/mm/highmem.o
+  CC      security/keys/key.o
+  CC      fs/char_dev.o
+  CC      arch/arm/mach-msm/clock.o
+  CC      security/min_addr.o
+  CC      arch/arm/kernel/sys_arm.o
+  CC      mm/maccess.o
+  AS      arch/arm/mm/cache-v7.o
+  CC      arch/arm/mm/copypage-v6.o
+  CC      arch/arm/mm/context.o
+  CC      fs/stat.o
+  CC      crypto/api.o
+  CC      mm/page_alloc.o
+  CC      security/keys/keyring.o
+  CC      crypto/cipher.o
+  CC      kernel/sysctl.o
+  CC      arch/arm/mach-msm/clock-voter.o
+  CC      security/selinux/hooks.o
+  CC      arch/arm/kernel/time.o
+  CC      block/elevator.o
+  CC      kernel/sysctl_binary.o
+  AS      arch/arm/mm/tlb-v7.o
+  CC      arch/arm/mach-msm/clock-dummy.o
+  CC      arch/arm/kernel/traps.o
+  CC      fs/exec.o
+  AS      arch/arm/mm/proc-v7.o
+  CC      arch/arm/mach-msm/modem_notifier.o
+  CC      crypto/compress.o
+  CC      security/keys/keyctl.o
+  CC      kernel/capability.o
+  LD      arch/arm/mm/built-in.o
+  CC      kernel/ptrace.o
+  CC      crypto/memneq.o
+  CC      arch/arm/mach-msm/subsystem_map.o
+  CC      security/security.o
+  CC      block/blk-core.o
+  CC      arch/arm/kernel/cpuidle.o
+  CC      fs/pipe.o
+  CC      security/selinux/selinuxfs.o
+  CC      crypto/algapi.o
+  AS      arch/arm/kernel/sleep.o
+  CC      security/keys/permission.o
+  CC      arch/arm/mach-msm/cpufreq.o
+  CC      kernel/timer.o
+  CC      arch/arm/kernel/suspend.o
+  CC      mm/page-writeback.o
+  CC      kernel/user.o
+  CC      security/keys/process_keys.o
+  CC      drivers/android/binder.o
+  CC      arch/arm/mach-msm/nohlt.o
+  CC      arch/arm/kernel/smp.o
+  CC      fs/namei.o
+  CC      crypto/scatterwalk.o
+  CC      crypto/proc.o
+  CC      kernel/signal.o
+  CC      arch/arm/mach-msm/clock-debug.o
+  CC      security/selinux/netlink.o
+  CC      security/keys/request_key.o
+  CC      arch/arm/kernel/smp_tlb.o
+  CC      arch/arm/kernel/smp_scu.o
+  CC      crypto/ablkcipher.o
+  CC      security/keys/request_key_auth.o
+  CC      security/selinux/nlmsgtab.o
+  CC      arch/arm/mach-msm/msm_kexec.o
+  CC      mm/readahead.o
+  CC      block/blk-tag.o
+  CC      crypto/blkcipher.o
+  CC      arch/arm/kernel/jump_label.o
+  CC      sound/sound_core.o
+  CC      security/keys/user_defined.o
+  CC      arch/arm/mach-msm/acpuclock.o
+  CC      arch/arm/kernel/insn.o
+  CC      security/selinux/netif.o
+  CC      mm/swap.o
+  CC      security/capability.o
+  CC      block/blk-sysfs.o
+  CC      arch/arm/kernel/patch.o
+  CC      arch/arm/mach-msm/perf_trace_counters.o
+  CC      security/keys/proc.o
+  CC      sound/core/compress_offload.o
+  CC      fs/fcntl.o
+  CC      crypto/ahash.o
+  CC      kernel/sys.o
+  CC      security/selinux/netnode.o
+  CC      arch/arm/kernel/machine_kexec.o
+  CC      security/keys/sysctl.o
+  CC      block/blk-flush.o
+  CC      arch/arm/mach-msm/acpuclock-krait.o
+  CC      mm/truncate.o
+  CC      sound/core/hwdep.o
+  CC      fs/ioctl.o
+  CC      security/lsm_audit.o
+  LD      security/keys/built-in.o
+  CC      arch/arm/mach-msm/msm-krait-l2-accessors.o
+  CC      crypto/shash.o
+  CC      arch/arm/kernel/atags.o
+  CC      security/selinux/netport.o
+  CC      block/blk-settings.o
+  CC      kernel/kmod.o
+  CC      mm/vmscan.o
+  CC      arch/arm/kernel/unwind.o
+  CC      arch/arm/mach-msm/pmu.o
+  CC      fs/readdir.o
+  CC      sound/core/memalloc.o
+  CC      drivers/android/binder_alloc.o
+  CC      fs/select.o
+  CC      crypto/algboss.o
+  CC      security/selinux/exports.o
+  CC      block/blk-ioc.o
+  CC      kernel/workqueue.o
+  CC      arch/arm/kernel/swp_emulate.o
+  CC      arch/arm/mach-msm/perf_event_msm_krait_l2.o
+  CC      arch/arm/mach-msm/krait-scm.o
+  CC      security/selinux/ss/ebitmap.o
+  CC      sound/core/pcm.o
+  CC      mm/shmem.o
+  CC      crypto/testmgr.o
+  CC      block/blk-map.o
+  CC      fs/fifo.o
+  CC      net/socket.o
+  CC      arch/arm/kernel/hw_breakpoint.o
+  CC      arch/arm/mach-msm/perf_debug.o
+  LD      drivers/android/built-in.o
+  CC      drivers/base/core.o
+  CC      security/selinux/ss/hashtab.o
+  CC      crypto/crypto_wq.o
+  CC      fs/dcache.o
+  CC      sound/core/pcm_native.o
+  CC      block/blk-exec.o
+  CC      arch/arm/mach-msm/platsmp.o
+  CC      security/selinux/ss/symtab.o
+  CC      arch/arm/kernel/update_vsyscall_arm.o
+  LD      crypto/crypto_algapi.o
+  CC      crypto/aead.o
+  CC      arch/arm/kernel/pmu.o
+  CC      arch/arm/mach-msm/hotplug.o
+  CC      block/blk-merge.o
+  CC      mm/prio_tree.o
+  CC      security/selinux/ss/sidtab.o
+  CC      drivers/base/bus.o
+  CC      net/802/p8022.o
+  CC      kernel/pid.o
+  CC      kernel/rcupdate.o
+  CC      arch/arm/kernel/perf_event.o
+  CC      arch/arm/mach-msm/avs.o
+  CC      mm/util.o
+  LD      crypto/crypto_blkcipher.o
+  CC      crypto/chainiv.o
+  CC      net/802/psnap.o
+  CC      block/blk-softirq.o
+  CC      arch/arm/mach-msm/jtag.o
+  CC      security/selinux/ss/avtab.o
+  CC      fs/inode.o
+  AS      arch/arm/lib/csumpartialcopyuser.o
+  CC      drivers/base/dd.o
+  CC      kernel/extable.o
+  CC      arch/arm/lib/delay.o
+  CC      crypto/eseqiv.o
+  CC      sound/core/pcm_lib.o
+  CC      net/802/stp.o
+  CC      block/blk-timeout.o
+  CC      drivers/base/syscore.o
+  CC      kernel/params.o
+  AR      arch/arm/lib/lib.a
+  CC      arch/arm/mach-msm/scm.o
+  CC      drivers/block/brd.o
+  CC      mm/mmzone.o
+  CC      arch/arm/kernel/topology.o
+  CC      security/selinux/ss/policydb.o
+  LD      crypto/crypto_hash.o
+  CC      crypto/pcompress.o
+  CC      block/blk-iopoll.o
+  CC      drivers/base/driver.o
+  LD      net/802/built-in.o
+  CC      fs/attr.o
+  CC      mm/vmstat.o
+  CC      net/bluetooth/af_bluetooth.o
+  CC      arch/arm/kernel/user_accessible_timer.o
+  CC      arch/arm/mach-msm/scm-boot.o
+  CC      kernel/posix-timers.o
+  CC      drivers/block/loop.o
+  CC      drivers/base/class.o
+  LD      crypto/cryptomgr.o
+  CC      crypto/hmac.o
+  CC      arch/arm/mach-msm/peripheral-loader.o
+  CC      block/blk-lib.o
+  CC      arch/arm/kernel/io.o
+  CC      fs/bad_inode.o
+  CC      sound/core/pcm_timer.o
+  AS      arch/arm/kernel/head.o
+  CC      mm/backing-dev.o
+  CC      drivers/base/platform.o
+  CC      kernel/kthread.o
+  CC      crypto/md4.o
+  CC      net/bluetooth/hci_core.o
+  CC      fs/file.o
+  CC      block/ioctl.o
+  CC      arch/arm/kernel/init_task.o
+  CC      sound/core/pcm_misc.o
+  CC      arch/arm/mach-msm/scm-pas.o
+  CC      crypto/md5.o
+  CC      drivers/block/zram/zcomp_lzo.o
+  CC      kernel/wait.o
+  CC      fs/filesystems.o
+  LD      arch/arm/kernel/built-in.o
+  CC      drivers/base/cpu.o
+  CC      sound/core/pcm_memory.o
+  CC      block/genhd.o
+  CC      mm/page_isolation.o
+  CC      arch/arm/mach-msm/pil-q6v4.o
+  CC      security/selinux/ss/services.o
+  CC      net/bridge/br.o
+  CC      drivers/block/zram/zcomp.o
+  CC      crypto/sha1_generic.o
+  CC      kernel/kfifo.o
+  CC      drivers/base/firmware.o
+  CC      fs/namespace.o
+  CC      mm/mm_init.o
+  CC      arch/arm/mach-msm/pil-q6v5.o
+  CC      sound/core/rawmidi.o
+  CC      drivers/block/zram/zram_drv.o
+  CC      crypto/sha256_generic.o
+  CC      net/bridge/br_device.o
+  CC      drivers/base/init.o
+  CC      mm/mmu_context.o
+  CC      net/bluetooth/hci_conn.o
+  CC      kernel/sys_ni.o
+  CC      arch/arm/mach-msm/pil-q6v5-lpass.o
+  CC      block/scsi_ioctl.o
+  CC      drivers/base/map.o
+  CC      kernel/posix-cpu-timers.o
+  CC      mm/percpu.o
+  CC      arch/arm/mach-msm/pil-riva.o
+  CC      net/bridge/br_fdb.o
+  CC      sound/core/timer.o
+  CC      crypto/sha512_generic.o
+  CC      drivers/base/devres.o
+  CC      security/selinux/ss/conditional.o
+  CC      drivers/block/zram/zcomp_lz4.o
+  CC      block/partition-generic.o
+  CC      fs/seq_file.o
+  CC      arch/arm/mach-msm/pil-tzapps.o
+  CC      net/bluetooth/hci_event.o
+  CC      kernel/mutex.o
+  LD      drivers/block/zram/zram.o
+  LD      drivers/block/zram/built-in.o
+  LD      drivers/block/built-in.o
+  CC      kernel/hrtimer.o
+  CC      arch/arm/mach-msm/pil-vidc.o
+  CC      drivers/base/attribute_container.o
+  CC      crypto/ecb.o
+  CC      net/bridge/br_forward.o
+  CC      fs/xattr.o
+  CC      mm/compaction.o
+  CC      security/selinux/ss/mls.o
+  CC      block/partitions/check.o
+  CC      arch/arm/mach-msm/pil-modem.o
+  CC      crypto/cbc.o
+  CC      drivers/base/transport_class.o
+  CC      sound/core/sound.o
+  CC      drivers/bluetooth/hci_ldisc.o
+  CC      arch/arm/mach-msm/bam_dmux.o
+  CC      crypto/cryptd.o
+  CC      drivers/base/topology.o
+  CC      kernel/rwsem.o
+  CC      net/bridge/br_if.o
+  CC      block/partitions/msdos.o
+  CC      sound/core/init.o
+  CC      security/selinux/ss/status.o
+  CC      mm/fremap.o
+  CC      fs/libfs.o
+  CC      kernel/nsproxy.o
+  CC      drivers/base/sys.o
+  CC      drivers/bluetooth/hci_h4.o
+  CC      crypto/des_generic.o
+  CC      block/partitions/efi.o
+  CC      mm/highmem.o
+  CC      net/bridge/br_input.o
+  LD      security/selinux/selinux.o
+  LD      security/selinux/built-in.o
+  LD      security/built-in.o
+  CC      kernel/srcu.o
+  CC      drivers/base/power/sysfs.o
+  CC      sound/core/memory.o
+  CC      fs/fs-writeback.o
+  CC      crypto/twofish_generic.o
+  CC      drivers/bluetooth/bluesleep_bcm.o
+  CC      kernel/semaphore.o
+  CC      sound/core/info.o
+  CC      mm/madvise.o
+  LD      block/partitions/built-in.o
+  CC      block/bsg.o
+  CC      drivers/base/power/generic_ops.o
+  CC      net/bridge/br_ioctl.o
+  CC      crypto/twofish_common.o
+  CC      kernel/notifier.o
+  CC      net/core/sock.o
+  CC      drivers/base/power/common.o
+  CC      mm/memory.o
+  CC      net/bluetooth/mgmt.o
+  CC      sound/core/control.o
+  LD      drivers/bluetooth/hci_uart.o
+  LD      drivers/bluetooth/built-in.o
+  CC      kernel/ksysfs.o
+  CC      net/dns_resolver/dns_key.o
+  CC      arch/arm/mach-msm/smem_log.o
+  CC      net/bridge/br_notify.o
+  CC      drivers/base/power/qos.o
+  CC      block/noop-iosched.o
+  CC      crypto/aes_generic.o
+  CC      kernel/cred.o
+  CC      fs/pnode.o
+  CC      net/dns_resolver/dns_query.o
+  CC      drivers/base/power/main.o
+  CC      block/deadline-iosched.o
+  CC      net/bridge/br_stp.o
+  LD      net/dns_resolver/dns_resolver.o
+  LD      net/dns_resolver/built-in.o
+  CC      crypto/arc4.o
+  CC      sound/core/misc.o
+  CC      fs/drop_caches.o
+  CC      arch/arm/mach-msm/ipc_logging.o
+  CC      net/core/request_sock.o
+  CC      kernel/async.o
+  CC      arch/arm/mach-msm/ipc_logging_debug.o
+  CC      sound/core/device.o
+  CC      block/row-iosched.o
+  CC      crypto/deflate.o
+  CC      mm/mincore.o
+  CC      drivers/base/power/wakeup.o
+  CC      fs/splice.o
+  CC      net/bridge/br_stp_bpdu.o
+  CC      kernel/range.o
+  CC      net/bluetooth/hci_sock.o
+  CC      net/core/skbuff.o
+  CC      arch/arm/mach-msm/smd.o
+  CC      crypto/crc32c.o
+  CC      drivers/base/regmap/regmap.o
+  CC      sound/core/jack.o
+  CC      mm/mlock.o
+  CC      kernel/groups.o
+  CC      block/cfq-iosched.o
+  CC      net/bridge/br_stp_if.o
+  CC      drivers/base/power/runtime.o
+  CC      crypto/authenc.o
+  LD      sound/core/snd.o
+  LD      sound/core/snd-hwdep.o
+  LD      sound/core/snd-timer.o
+  LD      sound/core/snd-pcm.o
+  LD      sound/core/snd-page-alloc.o
+  LD      sound/core/snd-rawmidi.o
+  LD      sound/core/snd-compress.o
+  LD      sound/core/built-in.o
+  CC      fs/sync.o
+  CC      net/bluetooth/hci_sysfs.o
+  CC      kernel/lglock.o
+  CC      mm/mmap.o
+  CC      net/bridge/br_stp_timer.o
+  CC      drivers/base/power/clock_ops.o
+  CC      drivers/base/regmap/regcache.o
+  CC      kernel/events/core.o
+  CC      sound/soc/soc-core.o
+  CC      crypto/authencesn.o
+  CC      fs/utimes.o
+  CC      net/bluetooth/l2cap_core.o
+  CC      arch/arm/mach-msm/smd_debug.o
+  LD      drivers/base/power/built-in.o
+  CC      sound/soc/soc-dapm.o
+  CC      net/bridge/br_netlink.o
+  CC      net/core/iovec.o
+  CC      drivers/base/regmap/regcache-rbtree.o
+  CC      block/fiops-iosched.o
+  CC      fs/stack.o
+  CC      mm/mprotect.o
+  CC      crypto/lzo.o
+  CC      fs/fs_struct.o
+  CC      drivers/base/regmap/regcache-lzo.o
+  CC      arch/arm/mach-msm/remote_spinlock.o
+  CC      net/core/datagram.o
+  CC      block/bfq-iosched.o
+  CC      net/bridge/br_sysfs_if.o
+  CC      crypto/rng.o
+  CC      mm/mremap.o
+  CC      fs/statfs.o
+  CC      arch/arm/mach-msm/smd_private.o
+  CC      drivers/base/regmap/regmap-debugfs.o
+  CC      crypto/krng.o
+  CC      mm/msync.o
+  CC      net/bridge/br_sysfs_br.o
+  CC      arch/arm/mach-msm/socinfo.o
+  CC      fs/buffer.o
+  CC      drivers/base/regmap/regmap-i2c.o
+  CC      net/core/stream.o
+  CC      sound/soc/soc-jack.o
+  CC      arch/arm/mach-msm/smd_tty.o
+  CC      crypto/ablk_helper.o
+  CC      mm/rmap.o
+  CC      drivers/base/regmap/regmap-spi.o
+  CC      fs/bio.o
+  CC      kernel/events/ring_buffer.o
+  LD      crypto/crypto.o
+  LD      crypto/built-in.o
+  CC      sound/soc/soc-cache.o
+  CC      fs/block_dev.o
+  CC      net/bridge/br_netfilter.o
+  CC      net/core/scm.o
+  LD      drivers/base/regmap/built-in.o
+  CC      drivers/base/dma-mapping.o
+  CC      arch/arm/mach-msm/smd_qmi.o
+  CC      kernel/events/callchain.o
+  CC      drivers/base/dma-coherent.o
+  CC      sound/soc/soc-utils.o
+  CC      mm/vmalloc.o
+  CC      net/bluetooth/l2cap_sock.o
+  LD      block/built-in.o
+  CC      arch/arm/mach-msm/smd_pkt.o
+  CC      drivers/base/dma-buf.o
+  CC      net/core/gen_stats.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      sound/soc/soc-pcm.o
+  CC      mm/pagewalk.o
+  CC      kernel/irq/irqdesc.o
+  CC      fs/direct-io.o
+  CC      net/bridge/br_multicast.o
+  CC      kernel/irq/handle.o
+  CC      drivers/base/genlock.o
+  CC      net/core/gen_estimator.o
+  CC      kernel/power/qos.o
+  CC      net/bridge/netfilter/ebtables.o
+  LD      kernel/events/built-in.o
+  CC      kernel/irq/manage.o
+  CC      net/bridge/netfilter/ebtable_broute.o
+  CC      arch/arm/mach-msm/smd_nmea.o
+  CC      net/bluetooth/smp.o
+  CC      mm/pgtable-generic.o
+  CC      drivers/base/firmware_class.o
+  CC      net/core/net_namespace.o
+  CC      arch/arm/mach-msm/ipc_router_smd_xprt.o
+  CC      kernel/power/main.o
+  CC      drivers/base/sync.o
+  CC      mm/process_vm_access.o
+  CC      sound/soc/soc-compress.o
+  CC      drivers/base/sw_sync.o
+  CC      kernel/irq/spurious.o
+  CC      sound/soc/soc-io.o
+  CC      kernel/power/process.o
+  CC      net/core/secure_seq.o
+  CC      fs/mpage.o
+  CC      net/bluetooth/sco.o
+  CC      arch/arm/mach-msm/ipc_router.o
+  CC      kernel/irq/resend.o
+  LD      net/bridge/netfilter/built-in.o
+  CC      mm/showmem.o
+  LD      net/bridge/bridge.o
+  CC      net/bluetooth/lib.o
+  LD      net/bridge/built-in.o
+  CC      net/core/flow_dissector.o
+  CC      net/core/sysctl_net_core.o
+  CC      lib/bcd.o
+  CC      sound/soc/codecs/cs8427.o
+  CC      kernel/power/suspend.o
+  CC      mm/vmpressure.o
+  CC      kernel/irq/chip.o
+  CC      fs/ioprio.o
+  CC      lib/div64.o
+  LD      drivers/base/built-in.o
+  CC      drivers/char/mem.o
+  CC      arch/arm/mach-msm/ipc_socket.o
+  CC      net/bluetooth/amp.o
+  CC      sound/soc/codecs/msm_stub.o
+  CC      net/core/dev.o
+  CC      mm/init-mm.o
+  CC      lib/sort.o
+  CC      kernel/power/wakelock.o
+  CC      fs/proc_namespace.o
+  CC      kernel/irq/dummychip.o
+  CC      kernel/sched/core.o
+  CC      mm/bootmem.o
+  CC      lib/parser.o
+  CC      drivers/char/random.o
+  CC      sound/soc/codecs/wcd9304.o
+  CC      net/ethernet/eth.o
+  CC      kernel/irq/devres.o
+  CC      lib/halfmd4.o
+  CC      arch/arm/mach-msm/msm_ipc_router_security.o
+  CC      kernel/power/userwakelock.o
+  CC      mm/memblock.o
+  CC      kernel/irq/autoprobe.o
+  CC      fs/cifs/cifsfs.o
+  CC      lib/debug_locks.o
+  LD      net/ethernet/built-in.o
+  CC      net/bluetooth/hidp/core.o
+  CC      kernel/power/earlysuspend.o
+  CC      lib/random32.o
+  CC      kernel/irq/irqdomain.o
+  CC      drivers/char/misc.o
+  CC      arch/arm/mach-msm/./smd_rpc_sym.o
+  CC      mm/bounce.o
+  CC      net/ipv4/route.o
+  CC      lib/bust_spinlocks.o
+  CC      arch/arm/mach-msm/memutils/copy_page.o
+  CC      kernel/power/fbearlysuspend.o
+  CC      fs/cifs/cifssmb.o
+  CC      drivers/char/diag/diagchar_core.o
+  CC      kernel/irq/proc.o
+  LD      arch/arm/mach-msm/memutils/built-in.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_core.o
+  CC      lib/hexdump.o
+  CC      mm/page_io.o
+  CC      net/bluetooth/hidp/sock.o
+  CC      kernel/power/poweroff.o
+  CC      sound/soc/codecs/wcd9304-tables.o
+  CC      lib/kasprintf.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_fabric.o
+  CC      kernel/irq/pm.o
+  CC      kernel/power/wakeup_reason.o
+  CC      net/core/ethtool.o
+  CC      mm/swap_state.o
+  CC      lib/bitmap.o
+  LD      net/bluetooth/hidp/hidp.o
+  LD      net/bluetooth/hidp/built-in.o
+  LD      net/bluetooth/bluetooth.o
+  LD      net/bluetooth/built-in.o
+  CC      drivers/char/diag/diagchar_hdlc.o
+  CC      sound/soc/codecs/wcd9310.o
+  LD      kernel/irq/built-in.o
+  CC      net/core/dev_addr_lists.o
+  LD      kernel/power/built-in.o
+  CC      drivers/clk/clkdev.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_config.o
+  CC      mm/swapfile.o
+  CC      drivers/char/diag/diagfwd.o
+  CC      sound/usb/card.o
+  CC      lib/scatterlist.o
+  CC      net/ipv4/inetpeer.o
+  LD      drivers/clk/built-in.o
+  CC      sound/soc/codecs/wcd9310-tables.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_arb.o
+  CC      kernel/sched/clock.o
+  CC      net/core/dst.o
+  CC      lib/string_helpers.o
+  CC      net/ipv6/af_inet6.o
+  CC      lib/gcd.o
+  CC      sound/usb/clock.o
+  CC      net/ipv4/protocol.o
+  CC      kernel/sched/idle_task.o
+  CC      kernel/sched/fair.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_bimc.o
+  CC      lib/lcm.o
+  CC      fs/cifs/cifs_debug.o
+  CC      drivers/char/diag/diagmem.o
+  CC      mm/dmapool.o
+  CC      drivers/char/diag/diagfwd_cntl.o
+  CC      net/core/netevent.o
+  CC      sound/usb/endpoint.o
+  CC      lib/list_sort.o
+  CC      net/ipv4/ip_input.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_noc.o
+  CC      net/ipv6/anycast.o
+  CC      lib/uuid.o
+  CC      mm/ksm.o
+  CC      drivers/char/diag/diag_dci.o
+  CC      kernel/time/timekeeping.o
+  CC      net/core/neighbour.o
+  CC      fs/cifs/connect.o
+  CC      lib/flex_array.o
+  CC      sound/usb/format.o
+  CC      sound/soc/codecs/wcdcal-hwdep.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_of.o
+  CC      net/ipv4/ip_fragment.o
+  CC      lib/clz_ctz.o
+  CC      net/ipv6/ip6_output.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_rpm.o
+  CC      drivers/char/diag/diag_masks.o
+  CC      sound/usb/helper.o
+  CC      kernel/time/ntp.o
+  CC      lib/bsearch.o
+  CC      mm/slub.o
+  LD      sound/soc/codecs/snd-soc-wcd9304.o
+  LD      sound/soc/codecs/snd-soc-wcd9310.o
+  LD      sound/soc/codecs/snd-soc-cs8427.o
+  LD      sound/soc/codecs/snd-soc-msm-stub.o
+  LD      sound/soc/codecs/built-in.o
+  CC      lib/find_last_bit.o
+  CC      sound/soc/msm/qdsp6/q6asm.o
+  CC      sound/usb/mixer.o
+  CC      kernel/sched/rt.o
+  CC      lib/find_next_bit.o
+  CC      kernel/time/clocksource.o
+  CC      net/ipv4/ip_forward.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_board_8960.o
+  CC      drivers/char/diag/diag_debugfs.o
+  CC      lib/llist.o
+  CC      net/core/rtnetlink.o
+  CC      fs/cifs/dir.o
+  CC      lib/kstrtox.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_board_8064.o
+  CC      kernel/time/jiffies.o
+  CC      drivers/char/diag/diagfwd_bridge.o
+  CC      net/ipv4/ip_options.o
+  CC      net/ipv6/ip6_input.o
+  CC      kernel/time/timer_list.o
+  CC      lib/pci_iomap.o
+  CC      sound/usb/mixer_quirks.o
+  CC      kernel/sched/stop_task.o
+  CC      arch/arm/mach-msm/msm_bus/msm_bus_dbg.o
+  CC      mm/migrate.o
+  CC      drivers/char/diag/diagfwd_hsic.o
+  CC      lib/iomap_copy.o
+  CC      fs/cifs/file.o
+  CC      kernel/sched/sched_avg.o
+  CC      kernel/time/timecompare.o
+  CC      net/core/utils.o
+  LD      arch/arm/mach-msm/msm_bus/built-in.o
+  CC      sound/usb/pcm.o
+  CC      lib/devres.o
+  CC      sound/soc/msm/qdsp6/q6adm.o
+  CC      net/ipv4/ip_output.o
+  CC      net/ipv6/addrconf.o
+  CC      arch/arm/mach-msm/qdsp6v2/apr.o
+  CC      kernel/sched/cpupri.o
+  CC      kernel/time/timeconv.o
+  CC      drivers/char/diag/diagfwd_smux.o
+  CC      mm/cleancache.o
+  CC      lib/hweight.o
+  LD      kernel/sched/built-in.o
+  CC      kernel/time/posix-clock.o
+  CC      net/core/link_watch.o
+  CC      fs/configfs/inode.o
+  CC      lib/bitrev.o
+  LD      drivers/char/diag/diagchar.o
+  CC      arch/arm/mach-msm/qdsp6v2/apr_v1.o
+  CC      sound/usb/proc.o
+  LD      drivers/char/diag/built-in.o
+  CC      mm/zpool.o
+  CC      drivers/char/hw_random/core.o
+  CC      sound/soc/msm/qdsp6/q6afe.o
+  CC      lib/crc-ccitt.o
+  CC      fs/configfs/file.o
+  CC      kernel/time/alarmtimer.o
+  CC      arch/arm/mach-msm/qdsp6v2/apr_tal.o
+  CC      mm/zsmalloc.o
+  CC      net/core/filter.o
+  CC      sound/usb/quirks.o
+  CC      drivers/char/hw_random/msm_rng.o
+  CC      lib/crc16.o
+  CC      net/ipv4/ip_sockglue.o
+  CC      fs/cifs/inode.o
+  CC      fs/configfs/dir.o
+  CC      arch/arm/mach-msm/qdsp6v2/q6core.o
+  CC      kernel/time/clockevents.o
+  LD      drivers/char/hw_random/rng-core.o
+  LD      drivers/char/hw_random/built-in.o
+  CC      drivers/char/msm_rotator.o
+  CC      lib/crc32.o
+  CC      sound/soc/msm/qdsp6/q6voice.o
+  CC      sound/usb/stream.o
+  CC      net/core/sock_diag.o
+  CC      mm/list_lru.o
+  CC      arch/arm/mach-msm/qdsp6v2/dsp_debug.o
+  CC      kernel/time/tick-common.o
+  CC      net/ipv6/addrlabel.o
+  CC      lib/libcrc32c.o
+  CC      fs/configfs/symlink.o
+  LD      mm/built-in.o
+  CC      sound/usb/midi.o
+  CC      net/ipv4/inet_hashtables.o
+  CC      net/key/af_key.o
+  CC      net/core/flow.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_acdb.o
+  CC      lib/genalloc.o
+  CC      kernel/time/tick-broadcast.o
+  CC      fs/cifs/link.o
+  CC      fs/configfs/mount.o
+  CC      net/ipv6/route.o
+  CC      lib/lz4/lz4_compress.o
+  CC      net/core/net-sysfs.o
+  CC      net/ipv4/inet_timewait_sock.o
+  LD      drivers/char/built-in.o
+  CC      kernel/time/tick-oneshot.o
+  CC      fs/configfs/item.o
+  CC      arch/arm/mach-msm/qdsp6v2/aac_in.o
+  CC      drivers/cpufreq/cpufreq.o
+  LD      sound/usb/snd-usb-audio.o
+  LD      sound/usb/snd-usbmidi-lib.o
+  LD      sound/soc/msm/qdsp6/built-in.o
+  LD      sound/usb/built-in.o
+  CC      sound/soc/msm/msm-dai-q6-hdmi.o
+  CC      fs/cifs/misc.o
+  CC      lib/lz4/lz4_decompress.o
+  LD      fs/configfs/configfs.o
+  LD      fs/configfs/built-in.o
+  CC      kernel/trace/trace_clock.o
+  CC      arch/arm/mach-msm/pm-boot.o
+  CC      kernel/time/tick-sched.o
+  CC      arch/arm/mach-msm/qdsp6v2/qcelp_in.o
+  CC      net/ipv4/inet_connection_sock.o
+  LD      lib/lz4/built-in.o
+  CC      sound/soc/msm/msm-pcm-voice.o
+  CC      lib/lzo/lzo1x_compress.o
+  CC      sound/soc/msm/msm-pcm-voip.o
+  CC      kernel/trace/ring_buffer.o
+  LD      net/key/built-in.o
+  CC      net/core/fib_rules.o
+  CC      net/core/net-traces.o
+  CC      fs/cifs/netmisc.o
+  CC      drivers/cpufreq/cpu-boost.o
+  CC      arch/arm/mach-msm/qdsp6v2/evrc_in.o
+  LD      kernel/time/built-in.o
+  CC      net/ipv6/ip6_fib.o
+  CC      lib/lzo/lzo1x_decompress_safe.o
+  CC      arch/arm/mach-msm/qdsp6v2/amrnb_in.o
+  CC      drivers/cpuidle/cpuidle.o
+  LD      lib/lzo/lzo_compress.o
+  LD      lib/lzo/lzo_decompress.o
+  CC      net/ipv4/tcp.o
+  LD      lib/lzo/built-in.o
+  CC      sound/soc/msm/msm-pcm-hostless.o
+  CC      lib/reed_solomon/reed_solomon.o
+  CC      drivers/cpufreq/cpufreq_stats.o
+  CC      drivers/cpuidle/driver.o
+  CC      drivers/cpuidle/governor.o
+  CC      fs/cifs/smbencrypt.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_utils.o
+  LD      net/core/built-in.o
+  CC      drivers/cpuidle/sysfs.o
+  CC      net/l2tp/l2tp_core.o
+  CC      sound/soc/msm/msm8960-d2.o
+  CC      kernel/trace/trace.o
+  CC      kernel/freezer.o
+  CC      drivers/cpufreq/cpufreq_performance.o
+  CC      net/llc/llc_core.o
+  CC      net/ipv6/ipv6_sockglue.o
+  LD      lib/reed_solomon/built-in.o
+  CC      lib/xz/xz_dec_syms.o
+  CC      fs/cifs/transport.o
+  CC      drivers/cpuidle/governors/ladder.o
+  CC      drivers/cpufreq/cpufreq_powersave.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_wma.o
+  CC      net/llc/llc_input.o
+  CC      lib/xz/xz_dec_stream.o
+  CC      drivers/cpuidle/governors/menu.o
+  CC      drivers/cpufreq/cpufreq_userspace.o
+  CC      sound/soc/msm/msm-dai-q6.o
+  CC      fs/debugfs/inode.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_wmapro.o
+  CC      net/llc/llc_output.o
+  CC      lib/xz/xz_dec_lzma2.o
+  CC      net/ipv6/ndisc.o
+  LD      net/l2tp/built-in.o
+  CC      net/ipv6/udp.o
+  CC      drivers/cpufreq/cpufreq_ondemand.o
+  LD      drivers/cpuidle/governors/built-in.o
+  LD      drivers/cpuidle/built-in.o
+  CC      sound/soc/msm/msm-pcm-q6.o
+  CC      fs/cifs/asn1.o
+  CC      net/ipv4/tcp_input.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_aac.o
+  CC      fs/debugfs/file.o
+  LD      net/llc/llc.o
+  LD      net/llc/built-in.o
+  CC      lib/xz/xz_dec_bcj.o
+  CC      sound/soc/msm/msm-multi-ch-pcm-q6.o
+  CC      sound/soc/msm/msm-lowlatency-pcm-q6.o
+  CC      kernel/trace/trace_output.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_multi_aac.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_utils_aio.o
+  CC      fs/cifs/cifs_unicode.o
+  LD      fs/debugfs/debugfs.o
+  LD      fs/debugfs/built-in.o
+  CC      arch/arm/mach-msm/pm-8x60.o
+  LD      lib/xz/xz_dec.o
+  LD      lib/xz/built-in.o
+  CC      drivers/cpufreq/cpufreq_conservative.o
+  CC      lib/zlib_deflate/deflate.o
+  CC      fs/cifs/nterr.o
+  CC      kernel/profile.o
+  CC      net/ipv4/tcp_output.o
+  CC      sound/soc/msm/msm-pcm-loopback.o
+  CC      net/ipv6/udplite.o
+  CC      drivers/cpufreq/cpufreq_interactive.o
+  CC      net/ipv6/raw.o
+  CC      fs/cifs/xattr.o
+  CC      kernel/trace/trace_stat.o
+  CC      lib/zlib_deflate/deftree.o
+  CC      arch/arm/mach-msm/qdsp6v2/rtac.o
+  CC      net/ipv6/protocol.o
+  CC      sound/soc/msm/msm-pcm-routing.o
+  CC      net/ipv6/icmp.o
+  CC      sound/soc/msm/msm-dai-fe.o
+  CC      kernel/trace/trace_printk.o
+  CC      fs/cifs/cifsencrypt.o
+  CC      sound/last.o
+  CC      lib/zlib_deflate/deflate_syms.o
+  CC      arch/arm/mach-msm/qdsp6v2/q6audio_v1.o
+  CC      net/ipv4/tcp_timer.o
+  CC      drivers/cpufreq/freq_table.o
+  LD      lib/zlib_deflate/zlib_deflate.o
+  LD      lib/zlib_deflate/built-in.o
+  CC      arch/arm/mach-msm/pm-data.o
+  CC      lib/zlib_inflate/inffast.o
+  CC      kernel/trace/trace_sched_switch.o
+  CC      lib/textsearch.o
+  CC      sound/soc/msm/msm-compr-q6.o
+  CC      arch/arm/mach-msm/qdsp6v2/q6audio_v1_aio.o
+  CC      net/ipv6/mcast.o
+  CC      lib/ts_kmp.o
+  CC      fs/cifs/readdir.o
+  CC      net/netfilter/core.o
+  CC      drivers/cpufreq/cpufreq_limit.o
+  CC      lib/zlib_inflate/inflate.o
+  CC      net/netfilter/nf_log.o
+  CC      net/netlink/af_netlink.o
+  CC      kernel/trace/trace_nop.o
+  CC      net/netfilter/nf_queue.o
+  CC      net/ipv4/tcp_ipv4.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_mp3.o
+  CC      drivers/cpufreq/cpufreq_gov_msm.o
+  CC      sound/soc/msm/msm-dai-stub.o
+  CC      lib/zlib_inflate/infutil.o
+  CC      kernel/trace/blktrace.o
+  CC      kernel/trace/trace_events.o
+  CC      net/packet/af_packet.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_amrnb.o
+  LD      drivers/cpufreq/built-in.o
+  CC      fs/cifs/ioctl.o
+  CC      drivers/gpio/gpiolib.o
+  CC      lib/zlib_inflate/inftrees.o
+  CC      net/netfilter/nf_sockopt.o
+  CC      sound/soc/msm/msm-pcm-lpa.o
+  CC      kernel/stacktrace.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_amrwb.o
+  CC      lib/zlib_inflate/inflate_syms.o
+  CC      fs/cifs/sess.o
+  CC      net/ipv6/reassembly.o
+  CC      kernel/trace/trace_export.o
+  CC      net/netlink/genetlink.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_amrwbplus.o
+  LD      lib/zlib_inflate/zlib_inflate.o
+  LD      lib/zlib_inflate/built-in.o
+  CC      lib/ts_bm.o
+  CC      net/netfilter/nf_conntrack_core.o
+  CC      fs/devpts/inode.o
+  CC      sound/soc/msm/msm-pcm-afe.o
+  CC      net/ipv4/tcp_minisocks.o
+  CC      drivers/gpio/devres.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_evrc.o
+  CC      lib/ts_fsm.o
+  CC      kernel/trace/trace_event_perf.o
+  LD      fs/devpts/devpts.o
+  LD      fs/devpts/built-in.o
+  CC      net/ipv6/tcp_ipv6.o
+  CC      drivers/gpio/gpio-msm-common.o
+  CC      fs/cifs/export.o
+  LD      net/netlink/built-in.o
+  LD      net/packet/built-in.o
+  CC      arch/arm/mach-msm/qdsp6v2/audio_qcelp.o
+  CC      kernel/futex.o
+  CC      net/rfkill/core.o
+  LD      sound/soc/msm/snd-soc-qdsp6.o
+  LD      sound/soc/msm/snd-soc-msm8960.o
+  LD      sound/soc/msm/snd-soc-hostless-pcm.o
+  LD      sound/soc/msm/built-in.o
+  CC      lib/percpu_counter.o
+  CC      net/sched/sch_generic.o
+  LD      sound/soc/snd-soc-core.o
+  LD      sound/soc/built-in.o
+  CC      kernel/trace/trace_events_filter.o
+  LD      sound/soundcore.o
+  LD      sound/built-in.o
+  CC      drivers/gpio/gpio-msm-v2.o
+  CC      net/ipv4/tcp_cong.o
+  CC      arch/arm/mach-msm/qdsp6v2/amrwb_in.o
+  LD      fs/cifs/cifs.o
+  LD      fs/cifs/built-in.o
+  CC      lib/audit.o
+  CC      net/netfilter/nf_conntrack_standalone.o
+  CC      fs/ecryptfs/dentry.o
+  CC      net/sunrpc/clnt.o
+  CC      drivers/gpio/pm8xxx-gpio.o
+  LD      net/rfkill/rfkill.o
+  LD      net/rfkill/built-in.o
+  CC      net/sunrpc/xprt.o
+  CC      lib/nlattr.o
+  LD      arch/arm/mach-msm/qdsp6v2/built-in.o
+  CC      net/sched/sch_mq.o
+  CC      arch/arm/mach-msm/pm-stats.o
+  CC      fs/ecryptfs/file.o
+  CC      net/ipv4/datagram.o
+  CC      fs/ecryptfs/inode.o
+  CC      drivers/gpio/pm8xxx-mpp.o
+  CC      net/netfilter/nf_conntrack_expect.o
+  CC      kernel/trace/power-traces.o
+  CC      net/ipv6/ping.o
+  CC      arch/arm/mach-msm/spm-v2.o
+  CC      lib/cpu_rmap.o
+  CC      net/netfilter/nf_conntrack_helper.o
+  CC      net/sched/sch_api.o
+  CC      drivers/gpio/gpio-sx150x.o
+  CC      net/sunrpc/socklib.o
+  CC      net/unix/af_unix.o
+  CC      net/ipv4/raw.o
+  CC      lib/dynamic_queue_limits.o
+  CC      arch/arm/mach-msm/spm_devices.o
+  CC      net/ipv6/exthdrs.o
+  CC      fs/ecryptfs/main.o
+  CC      kernel/trace/rpm-traces.o
+  CC      net/wireless/core.o
+  LD      drivers/gpio/built-in.o
+  CC      net/netfilter/nf_conntrack_proto.o
+  CC      lib/argv_split.o
+  CC      drivers/gpu/ion/ion.o
+  CC      net/sunrpc/xprtsock.o
+  CC      arch/arm/mach-msm/keypad-surf-ffa.o
+  CC      lib/bug.o
+  CC      fs/ecryptfs/super.o
+  CC      arch/arm/mach-msm/rpm-regulator.o
+  LD      kernel/trace/built-in.o
+  CC      kernel/rtmutex.o
+  CC      net/ipv4/udp.o
+  CC      net/sched/sch_blackhole.o
+  CC      net/ipv6/datagram.o
+  CC      net/netfilter/nf_conntrack_l3proto_generic.o
+  CC      lib/cmdline.o
+  CC      fs/ecryptfs/mmap.o
+  CC      net/wireless/sysfs.o
+  CC      lib/cpumask.o
+  CC      net/unix/garbage.o
+  CC      kernel/smp.o
+  CC      net/sched/cls_api.o
+  CC      drivers/gpu/ion/ion_heap.o
+  CC      net/netfilter/nf_conntrack_proto_generic.o
+  CC      net/sunrpc/sched.o
+  CC      lib/ctype.o
+  CC      net/ipv6/ip6_flowlabel.o
+  CC      fs/ecryptfs/read_write.o
+  CC      net/wireless/radiotap.o
+  CC      arch/arm/mach-msm/rpm-regulator-8960.o
+  CC      drivers/gpu/ion/ion_system_heap.o
+  CC      lib/dec_and_lock.o
+  CC      net/unix/sysctl_net_unix.o
+  CC      kernel/spinlock.o
+  CC      net/netfilter/nf_conntrack_proto_tcp.o
+  CC      lib/decompress.o
+  CC      net/sched/act_api.o
+  CC      fs/ecryptfs/crypto.o
+  CC      arch/arm/mach-msm/subsystem_notif.o
+  CC      net/wireless/util.o
+  CC      kernel/uid16.o
+  CC      lib/decompress_bunzip2.o
+  LD      net/unix/unix.o
+  LD      net/unix/built-in.o
+  CC      fs/ecryptfs/keystore.o
+  CC      net/ipv4/udplite.o
+  CC      drivers/gpu/ion/ion_carveout_heap.o
+  CC      net/ipv6/inet6_connection_sock.o
+  CC      arch/arm/mach-msm/subsystem_restart.o
+  CC      net/sunrpc/auth.o
+  CC      kernel/kallsyms.o
+  CC      lib/decompress_inflate.o
+  CC      net/ipv4/arp.o
+  CC      net/netfilter/nf_conntrack_proto_udp.o
+  CC      net/sched/sch_fifo.o
+  CC      drivers/gpu/ion/ion_iommu_heap.o
+  CC      net/wireless/reg.o
+  CC      arch/arm/mach-msm/ramdump.o
+  CC      lib/decompress_unlz4.o
+  CC      lib/decompress_unlzma.o
+  CC      net/ipv6/sysctl_net_ipv6.o
+  CC      fs/ecryptfs/messaging.o
+  CC      kernel/kexec.o
+  CC      net/sunrpc/auth_null.o
+  CC      net/netfilter/nf_conntrack_extend.o
+  CC      net/sched/sch_htb.o
+  CC      net/ipv6/xfrm6_policy.o
+  CC      drivers/gpu/ion/ion_cp_heap.o
+  CC      arch/arm/mach-msm/sysmon.o
+  CC      lib/decompress_unxz.o
+  CC      net/netfilter/nf_conntrack_acct.o
+  CC      net/ipv4/icmp.o
+  CC      fs/ecryptfs/miscdev.o
+  CC      net/sunrpc/auth_unix.o
+  CC      arch/arm/mach-msm/modem-8960.o
+  CC      drivers/gpu/ion/msm/msm_ion.o
+  CC      net/wireless/scan.o
+  CC      kernel/cgroup.o
+  CC      lib/dump_stack.o
+  CC      net/ipv6/xfrm6_state.o
+  CC      net/netfilter/nf_conntrack_ecache.o
+  CC      net/xfrm/xfrm_policy.o
+  CC      fs/ecryptfs/kthread.o
+  CC      lib/extable.o
+  CC      arch/arm/mach-msm/lpass-8960.o
+  CC      net/sched/sch_ingress.o
+  CC      net/sunrpc/auth_generic.o
+  CC      drivers/gpu/ion/msm/ion_cp_common.o
+  CC      net/ipv4/devinet.o
+  CC      net/netfilter/nf_conntrack_h323_main.o
+  CC      lib/idr.o
+  LD      drivers/gpu/ion/msm/built-in.o
+  LD      drivers/gpu/ion/built-in.o
+  CC      net/ipv6/xfrm6_input.o
+  CC      arch/arm/mach-msm/cpuidle.o
+  CC      fs/ecryptfs/debug.o
+  CC      net/sched/sch_prio.o
+  CC      net/wireless/nl80211.o
+  CC      drivers/gpu/msm/adreno_ringbuffer.o
+  CC      arch/arm/mach-msm/msm_watchdog.o
+  CC      net/sunrpc/svc.o
+  CC      lib/int_sqrt.o
+  LD      fs/ecryptfs/ecryptfs.o
+  LD      fs/ecryptfs/built-in.o
+  CC      net/ipv6/xfrm6_output.o
+  CC      fs/ext4/balloc.o
+  CC      lib/ioremap.o
+  CC      net/sched/cls_u32.o
+  CC      arch/arm/mach-msm/clock-local.o
+  CC      net/netfilter/nf_conntrack_h323_asn1.o
+  CC      net/ipv4/af_inet.o
+  CC      drivers/gpu/msm/adreno_drawctxt.o
+  CC      lib/irq_regs.o
+  CC      net/xfrm/xfrm_state.o
+  CC      net/ipv6/netfilter.o
+  CC      net/sunrpc/svcsock.o
+  CC      kernel/cgroup_freezer.o
+  CC      lib/is_single_threaded.o
+  CC      arch/arm/mach-msm/clock-dss-8960.o
+  CC      fs/ext4/bitmap.o
+  CC      net/netfilter/nfnetlink.o
+  CC      drivers/gpu/msm/adreno_postmortem.o
+  CC      net/sched/cls_fw.o
+  GZIP    kernel/config_data.gz
+  CC      lib/klist.o
+  CC      arch/arm/mach-msm/clock-8960.o
+  CC      kernel/res_counter.o
+  CC      fs/ext4/dir.o
+  CC      net/ipv6/fib6_rules.o
+  CC      net/netfilter/nfnetlink_queue.o
+  CC      lib/kobject.o
+  CC      net/sched/cls_flow.o
+  CC      net/ipv4/igmp.o
+  CC      kernel/stop_machine.o
+  CC      net/sunrpc/svcauth.o
+  CC      drivers/gpu/msm/adreno_snapshot.o
+  CC      net/ipv6/proc.o
+  CC      fs/ext4/file.o
+  CC      net/sunrpc/svcauth_unix.o
+  CC      net/xfrm/xfrm_hash.o
+  CC      lib/kobject_uevent.o
+  CC      kernel/audit.o
+  CC      arch/arm/mach-msm/clock-rpm.o
+  CC      net/netfilter/nfnetlink_log.o
+  CC      fs/ext4/fsync.o
+  CC      drivers/gpu/msm/adreno_a2xx.o
+  CC      net/xfrm/xfrm_input.o
+  CC      arch/arm/mach-msm/clock-pll.o
+  CC      net/sched/ematch.o
+  CC      net/ipv6/ah6.o
+  CC      lib/md5.o
+  CC      net/sunrpc/addr.o
+  CC      arch/arm/mach-msm/footswitch-8x60.o
+  CC      net/wireless/mlme.o
+  CC      net/ipv4/fib_frontend.o
+  CC      fs/ext4/ialloc.o
+  CC      lib/memory_alloc.o
+  CC      kernel/auditfilter.o
+  LD      net/netfilter/nf_conntrack.o
+  CC      net/netfilter/nf_conntrack_proto_dccp.o
+  CC      net/sched/em_cmp.o
+  CC      net/xfrm/xfrm_output.o
+  CC      drivers/gpu/msm/adreno_a2xx_trace.o
+  CC      net/ipv6/esp6.o
+  CC      arch/arm/mach-msm/acpuclock-8960.o
+  CC      net/sunrpc/rpcb_clnt.o
+  CC      lib/plist.o
+  CC      net/sched/em_nbyte.o
+  CC      drivers/gpu/msm/adreno_a2xx_snapshot.o
+  CC      net/wireless/ibss.o
+  CC      arch/arm/mach-msm/acpuclock-8960ab.o
+  CC      net/netfilter/nf_conntrack_proto_gre.o
+  CC      lib/prio_heap.o
+  CC      net/xfrm/xfrm_algo.o
+  CC      fs/ext4/inode.o
+  CC      net/ipv4/fib_semantics.o
+  CC      kernel/auditsc.o
+  CC      net/sched/em_u32.o
+  CC      lib/prio_tree.o
+  CC      arch/arm/mach-msm/memory_topology.o
+  CC      net/sunrpc/timer.o
+  CC      net/ipv6/ipcomp6.o
+  CC      drivers/gpu/msm/adreno_a3xx.o
+  CC      net/xfrm/xfrm_sysctl.o
+  CC      net/wireless/sme.o
+  CC      net/netfilter/nf_conntrack_proto_sctp.o
+  CC      arch/arm/mach-msm/saw-regulator.o
+  CC      net/sched/em_meta.o
+  CC      lib/proportions.o
+  CC      net/ipv4/fib_trie.o
+  CC      net/sunrpc/xdr.o
+  CC      net/ipv6/xfrm6_tunnel.o
+  CC      arch/arm/mach-msm/devices-8960.o
+  CC      net/xfrm/xfrm_replay.o
+  CC      lib/radix-tree.o
+  CC      kernel/audit_watch.o
+  CC      net/netfilter/nf_conntrack_proto_udplite.o
+  CC      net/wireless/chan.o
+  CC      net/sched/em_text.o
+  CC      drivers/gpu/msm/adreno_a3xx_trace.o
+  CC      net/ipv6/tunnel6.o
+  CC      net/sunrpc/sunrpc_syms.o
+  CC      arch/arm/mach-msm/devices-8064.o
+  CC      lib/ratelimit.o
+  CC      net/xfrm/xfrm_proc.o
+  CC      kernel/audit_tree.o
+  CC      net/netfilter/nf_conntrack_netlink.o
+  CC      net/wireless/ethtool.o
+  CC      lib/rbtree.o
+  CC      fs/ext4/page-io.o
+  CC      drivers/gpu/msm/adreno_a3xx_snapshot.o
+  CC      net/ipv4/inet_fragment.o
+  LD      net/sched/built-in.o
+  CC      kernel/seccomp.o
+  CC      net/sunrpc/cache.o
+  CC      net/ipv6/xfrm6_mode_transport.o
+  CC      arch/arm/mach-msm/acpuclock-8064.o
+  CC      net/xfrm/xfrm_user.o
+  CC      lib/reciprocal_div.o
+  CC      net/wireless/mesh.o
+  CC      lib/rwsem.o
+  CC      drivers/gpu/msm/adreno.o
+  CC      arch/arm/mach-msm/board-mms-tsp.o
+  CC      fs/ext4/ioctl.o
+  CC      arch/arm/mach-msm/board-8960-regulator.o
+  CC      net/ipv6/xfrm6_mode_tunnel.o
+  CC      net/ipv4/ping.o
+  CC      kernel/rcutree.o
+  CC      lib/sha1.o
+  CC      net/wireless/wext-compat.o
+  CC      arch/arm/mach-msm/board-8960-storage.o
+  CC      kernel/utsname_sysctl.o
+  CC      net/sunrpc/rpc_pipe.o
+  CC      net/netfilter/nf_conntrack_amanda.o
+  CC      fs/ext4/namei.o
+  CC      net/ipv6/xfrm6_mode_beet.o
+  CC      lib/show_mem.o
+  CC      lib/string.o
+  CC      arch/arm/mach-msm/board-8960-wifi.o
+  CC      net/ipv4/sysctl_net_ipv4.o
+  CC      net/ipv4/sysfs_net_ipv4.o
+  CC      net/netfilter/nf_conntrack_ftp.o
+  CC      net/xfrm/xfrm_ipcomp.o
+  CC      lib/timerqueue.o
+  CC      net/wireless/wext-sme.o
+  CC      net/ipv6/mip6.o
+  CC      kernel/tracepoint.o
+  CC      drivers/gpu/msm/adreno_debugfs.o
+  CC      net/sunrpc/svc_xprt.o
+  CC      arch/arm/mach-msm/board-m2-display.o
+  CC      lib/vsprintf.o
+  CC      kernel/elfcore.o
+  CC      net/ipv4/proc.o
+  CC      drivers/gpu/msm/kgsl.o
+  CC      net/wireless/wext-core.o
+  LD      net/netfilter/nf_conntrack_h323.o
+  LD      net/xfrm/built-in.o
+  CC      net/netfilter/nf_conntrack_irc.o
+  CC      net/wireless/wext-proc.o
+  CC      net/sysctl_net.o
+  CC      fs/ext4/super.o
+  CC      kernel/irq_work.o
+  CC      arch/arm/mach-msm/board-m2-pmic.o
+  CC      net/sunrpc/stats.o
+  CC      net/ipv6/netfilter/ip6_tables.o
+  CC      kernel/cpu_pm.o
+  CC      drivers/gpu/msm/kgsl_trace.o
+  CC      net/ipv4/fib_rules.o
+  CC      net/netfilter/nf_conntrack_broadcast.o
+  LD      net/wireless/cfg80211.o
+  LD      net/wireless/built-in.o
+  CC      net/ipv4/ah4.o
+  LD      lib/built-in.o
+  CC      drivers/hid/hid-lg.o
+  AR      lib/lib.a
+  CC      net/ipv6/sit.o
+  CC      arch/arm/mach-msm/board-bluetooth-bcm4334.o
+  CC      kernel/jump_label.o
+  CC      net/sunrpc/sysctl.o
+  CHK     kernel/config_data.h
+  CC      net/netfilter/nf_conntrack_netbios_ns.o
+  CC      kernel/configs.o
+  CC      drivers/hid/hid-wiimote-core.o
+  CC      arch/arm/mach-msm/board-m2-camera.o
+  CC      fs/ext4/symlink.o
+  CC      net/ipv4/esp4.o
+  CC      net/ipv6/netfilter/ip6table_filter.o
+  CC      net/sunrpc/auth_gss/auth_gss.o
+  LD      kernel/built-in.o
+  CC      net/ipv4/ipcomp.o
+  CC      fs/ext4/hash.o
+  CC      net/netfilter/nf_conntrack_pptp.o
+  CC      net/sunrpc/auth_gss/gss_generic_token.o
+  CC      fs/f2fs/dir.o
+  CC      arch/arm/mach-msm/board-m2.o
+  CC      drivers/gpu/msm/kgsl_sharedmem.o
+  CC      net/ipv6/netfilter/ip6table_mangle.o
+  CC      drivers/hid/hid-wiimote-modules.o
+  CC      fs/fat/cache.o
+  CC      drivers/hwmon/hwmon.o
+  CC      net/netfilter/nf_conntrack_sane.o
+  CC      net/ipv4/xfrm4_tunnel.o
+  CC      arch/arm/mach-msm/board-m2-gpiomux.o
+  CC      net/sunrpc/auth_gss/gss_mech_switch.o
+  CC      drivers/hwmon/pm8xxx-adc.o
+  CC      fs/f2fs/file.o
+  CC      net/ipv6/netfilter/ip6table_raw.o
+  CC      fs/fat/dir.o
+  CC      drivers/gpu/msm/kgsl_pwrctrl.o
+  CC      drivers/hid/hid-wiimote-debug.o
+  CC      net/netfilter/nf_conntrack_sip.o
+  CC      net/ipv4/xfrm4_mode_beet.o
+  CC      fs/ext4/resize.o
+  CC      arch/arm/mach-msm/rpm.o
+  CC      net/sunrpc/auth_gss/svcauth_gss.o
+  CC      net/ipv6/netfilter/ip6table_security.o
+  CC      drivers/hid/hid-debug.o
+  CC      drivers/hwmon/pm8xxx-adc-scale.o
+  CC      net/ipv4/tunnel4.o
+  LD      drivers/hwmon/built-in.o
+  CC      net/activity_stats.o
+  CC      fs/fat/fatent.o
+  CC      arch/arm/mach-msm/rpm_resources.o
+  CC      drivers/gpu/msm/kgsl_pwrscale.o
+  CC      net/ipv6/netfilter/nf_conntrack_l3proto_ipv6.o
+  CC      drivers/hid/hid-core.o
+  CC      net/netfilter/nf_conntrack_tftp.o
+  CC      fs/f2fs/inode.o
+  CC      net/ipv6/netfilter/nf_conntrack_proto_icmpv6.o
+  CC      net/ipv4/xfrm4_mode_transport.o
+  LD      net/sunrpc/auth_gss/auth_rpcgss.o
+  CC      arch/arm/mach-msm/mpm.o
+  LD      net/sunrpc/auth_gss/built-in.o
+  LD      net/sunrpc/sunrpc.o
+  CC      drivers/gpu/msm/kgsl_mmu.o
+  LD      net/sunrpc/built-in.o
+  CC      fs/ext4/extents.o
+  CC      fs/fat/file.o
+  CC      net/ipv6/addrconf_core.o
+  CC      drivers/i2c/i2c-boardinfo.o
+  CC      net/netfilter/nf_tproxy_core.o
+  CC      arch/arm/mach-msm/rpm_stats.o
+  CC      net/ipv4/xfrm4_mode_tunnel.o
+  CC      drivers/i2c/i2c-core.o
+  CC      net/ipv6/netfilter/nf_defrag_ipv6_hooks.o
+  CC      fs/f2fs/namei.o
+  CC      arch/arm/mach-msm/rpm_master_stat.o
+  CC      drivers/hid/hid-input.o
+  CC      drivers/gpu/msm/kgsl_gpummu.o
+  CC      fs/fuse/dev.o
+  CC      fs/fat/inode.o
+  CC      net/netfilter/x_tables.o
+  CC      fs/f2fs/hash.o
+  CC      arch/arm/mach-msm/rpm_log.o
+  CC      net/ipv4/ipconfig.o
+  CC      net/ipv6/netfilter/nf_conntrack_reasm.o
+  CC      fs/ext4/ext4_jbd2.o
+  CC      drivers/i2c/i2c-dev.o
+  CC      fs/f2fs/super.o
+  CC      drivers/gpu/msm/kgsl_iommu.o
+  CC      arch/arm/mach-msm/tz_log.o
+  CC      fs/fat/misc.o
+  CC      net/netfilter/xt_tcpudp.o
+  CC      fs/fuse/dir.o
+  CC      fs/f2fs/inline.o
+  CC      drivers/hid/hidraw.o
+  CC      drivers/i2c/algos/i2c-algo-bit.o
+  CC      net/ipv6/netfilter/ip6t_ah.o
+  CC      fs/ext4/migrate.o
+  CC      arch/arm/mach-msm/msm_xo.o
+  CC      net/ipv4/netfilter.o
+  CC      fs/fat/namei_vfat.o
+  CC      net/netfilter/xt_mark.o
+  CC      drivers/gpu/msm/kgsl_snapshot.o
+  LD      drivers/i2c/algos/built-in.o
+  CC      drivers/i2c/busses/i2c-gpio.o
+  CC      arch/arm/mach-msm/devices-iommu.o
+  CC      drivers/hid/uhid.o
+  CC      net/ipv6/netfilter/ip6t_eui64.o
+  CC      fs/ext4/mballoc.o
+  CC      net/netfilter/xt_connmark.o
+  CC      fs/fuse/file.o
+  CC      arch/arm/mach-msm/iommu_domains.o
+  CC      net/ipv4/netfilter/nf_nat_rule.o
+  CC      drivers/i2c/busses/i2c-qup.o
+  LD      fs/fat/fat.o
+  LD      fs/fat/vfat.o
+  CC      net/ipv4/inet_diag.o
+  LD      fs/fat/built-in.o
+  CC      arch/arm/mach-msm/event_timer.o
+  CC      drivers/gpu/msm/kgsl_events.o
+  CC      drivers/hid/hid-a4tech.o
+  CC      net/ipv6/netfilter/ip6t_frag.o
+  CC      net/netfilter/xt_CLASSIFY.o
+  CC      arch/arm/mach-msm/gpiomux-v2.o
+  CC      drivers/hid/hid-apple.o
+  CC      fs/jbd2/transaction.o
+  CC      net/ipv4/netfilter/nf_nat_standalone.o
+  CC      fs/f2fs/checkpoint.o
+  CC      drivers/gpu/msm/kgsl_debugfs.o
+  CC      net/netfilter/xt_CONNSECMARK.o
+  CC      net/ipv6/netfilter/ip6t_ipv6header.o
+  CC      arch/arm/mach-msm/gpiomux.o
+  LD      drivers/i2c/busses/built-in.o
+  LD      drivers/i2c/built-in.o
+  CC      net/ipv6/exthdrs_core.o
+  CC      fs/fuse/inode.o
+  CC      drivers/hid/hid-belkin.o
+  CC      fs/fuse/control.o
+  CC      arch/arm/mach-msm/msm_dcvs_scm.o
+  CC      net/ipv4/netfilter/nf_conntrack_l3proto_ipv4_compat.o
+  CC      drivers/gpu/msm/kgsl_pwrscale_trustzone.o
+  CC      net/netfilter/xt_HL.o
+  CC      net/ipv6/netfilter/ip6t_mh.o
+  CC      net/ipv4/netfilter/nf_conntrack_l3proto_ipv4.o
+  CC      drivers/hid/hid-cherry.o
+  CC      fs/jbd2/commit.o
+  CC      fs/ext4/block_validity.o
+  CC      arch/arm/mach-msm/msm_dcvs.o
+  CC      drivers/gpu/msm/kgsl_pwrscale_msm.o
+  CC      fs/f2fs/gc.o
+  LD      fs/fuse/fuse.o
+  CC      net/ipv6/netfilter/ip6t_hbh.o
+  LD      fs/fuse/built-in.o
+  CC      drivers/hid/hid-chicony.o
+  CC      fs/ext4/move_extent.o
+  CC      arch/arm/mach-msm/msm_mpdecision.o
+  CC      net/netfilter/xt_LOG.o
+  CC      net/netfilter/xt_NFLOG.o
+  CC      net/ipv6/netfilter/ip6t_rpfilter.o
+  CC      net/ipv4/netfilter/nf_conntrack_proto_icmp.o
+  CC      drivers/hid/hid-cypress.o
+  CC      drivers/gpu/msm/kgsl_sync.o
+  CC      fs/jbd2/recovery.o
+  CC      net/ipv4/tcp_diag.o
+  CC      net/ipv4/udp_diag.o
+  CC      drivers/hid/hid-dr.o
+  CC      fs/jbd2/checkpoint.o
+  CC      fs/ext4/mmp.o
+  CC      net/ipv6/netfilter/ip6t_rt.o
+  CC      net/ipv4/netfilter/nf_nat_core.o
+  CC      fs/f2fs/data.o
+  CC      net/netfilter/xt_NFQUEUE.o
+  CC      drivers/gpu/msm/z180.o
+  CC      arch/arm/mach-msm/msm_rq_stats.o
+  CC      drivers/hid/hid-elecom.o
+  CC      drivers/hid/hid-ezkey.o
+  CC      net/ipv6/output_core.o
+  CC      fs/lockd/clntlock.o
+  CC      fs/ext4/indirect.o
+  CC      fs/jbd2/revoke.o
+  CC      net/ipv6/netfilter/ip6t_REJECT.o
+  CC      net/netfilter/xt_SECMARK.o
+  CC      fs/ext4/xattr.o
+  CC      drivers/hid/hid-gyration.o
+  CC      arch/arm/mach-msm/msm_show_resume_irq.o
+  CC      net/ipv4/netfilter/nf_nat_helper.o
+  CC      drivers/gpu/msm/z180_postmortem.o
+  CC      net/netfilter/xt_TPROXY.o
+  CC      arch/arm/mach-msm/restart.o
+  CC      drivers/hid/hid-kensington.o
+  CC      fs/lockd/clntproc.o
+  CC      fs/jbd2/journal.o
+  CC      net/ipv6/inet6_hashtables.o
+  CC      drivers/gpu/msm/z180_trace.o
+  LD      net/ipv6/netfilter/nf_conntrack_ipv6.o
+  LD      net/ipv6/netfilter/nf_defrag_ipv6.o
+  LD      net/ipv6/netfilter/built-in.o
+  CC      fs/f2fs/node.o
+  CC      drivers/hid/hid-kye.o
+  CC      arch/arm/mach-msm/mdm2.o
+  CC      fs/nfs/client.o
+  CC      net/ipv4/netfilter/nf_nat_proto_unknown.o
+  CC      fs/nfs/dir.o
+  CC      fs/ext4/xattr_user.o
+  LD      drivers/gpu/msm/msm_kgsl_core.o
+  LD      drivers/gpu/msm/msm_adreno.o
+  LD      drivers/gpu/msm/msm_z180.o
+  CC      net/netfilter/xt_TCPMSS.o
+  LD      drivers/gpu/msm/built-in.o
+  LD      drivers/gpu/built-in.o
+  CC      fs/nfs/file.o
+  LD      drivers/hid/hid-logitech.o
+  CC      drivers/hid/hid-logitech-dj.o
+  CC      fs/lockd/clntxdr.o
+  LD      net/ipv6/ipv6.o
+  LD      net/ipv6/built-in.o
+  CC      fs/nfs/getroot.o
+  CC      net/ipv4/netfilter/nf_nat_proto_common.o
+  CC      arch/arm/mach-msm/mdm_common.o
+  CC      fs/ext4/xattr_trusted.o
+  CC      net/netfilter/xt_TEE.o
+  CC      net/ipv4/netfilter/nf_nat_proto_tcp.o
+  CC      drivers/hid/hid-magicmouse.o
+  CC      fs/lockd/host.o
+  CC      drivers/input/input.o
+  CC      fs/ext4/xattr_security.o
+  CC      fs/nfs_common/nfsacl.o
+  CC      net/ipv4/tcp_cubic.o
+  LD      fs/jbd2/jbd2.o
+  LD      fs/jbd2/built-in.o
+  CC      arch/arm/mach-msm/cache_erp.o
+  CC      fs/nfs/inode.o
+  CC      net/netfilter/xt_TRACE.o
+  CC      fs/f2fs/segment.o
+  LD      fs/nfs_common/nfs_acl.o
+  LD      fs/nfs_common/built-in.o
+  CC      drivers/hid/hid-microsoft.o
+  CC      fs/nls/nls_base.o
+  CC      net/ipv4/netfilter/nf_nat_proto_udp.o
+  CC      drivers/hid/hid-monterey.o
+  LD      fs/ext4/ext4.o
+  LD      fs/ext4/built-in.o
+  CC      fs/nls/nls_cp437.o
+  CC      arch/arm/mach-msm/timer_page.o
+  CC      net/netfilter/xt_IDLETIMER.o
+  CC      fs/lockd/svc.o
+  CC      fs/nls/nls_ascii.o
+  CC      drivers/input/input-compat.o
+  CC      drivers/hid/hid-ntrig.o
+  CC      drivers/input/input-mt.o
+  CC      drivers/input/serio/serio.o
+  CC      arch/arm/mach-msm/msm_cpu_pwrctl.o
+  CC      net/ipv4/netfilter/nf_nat_proto_icmp.o
+  CC      fs/nfs/super.o
+  CC      fs/nls/nls_iso8859-1.o
+  LD      arch/arm/mach-msm/built-in.o
+  CC      fs/f2fs/recovery.o
+  CC      drivers/input/ff-core.o
+  CC      net/netfilter/xt_comment.o
+  CC      net/ipv4/xfrm4_policy.o
+  CC      drivers/input/serio/serport.o
+  CC      drivers/hid/hid-ortek.o
+  CC      fs/nls/nls_utf8.o
+  CC      fs/lockd/svclock.o
+  CC      net/ipv4/netfilter/nf_defrag_ipv4.o
+  CC      fs/lockd/svcshare.o
+  CC      drivers/input/ff-memless.o
+  LD      fs/nls/built-in.o
+  CC      drivers/iommu/iommu.o
+  CC      net/netfilter/xt_connlimit.o
+  CC      drivers/hid/hid-pl.o
+  CC      drivers/input/serio/libps2.o
+  CC      net/netfilter/xt_conntrack.o
+  CC      drivers/leds/led-core.o
+  CC      net/ipv4/netfilter/nf_nat_amanda.o
+  CC      net/ipv4/xfrm4_state.o
+  CC      drivers/hid/hid-petalynx.o
+  CC      drivers/input/mousedev.o
+  CC      fs/f2fs/shrinker.o
+  CC      fs/lockd/svcproc.o
+  CC      drivers/iommu/msm_iommu.o
+  CC      fs/nfs/nfs2xdr.o
+  LD      drivers/input/serio/built-in.o
+  CC      drivers/leds/led-class.o
+  CC      drivers/leds/led-triggers.o
+  CC      fs/f2fs/extent_cache.o
+  CC      drivers/hid/hid-picolcd.o
+  CC      net/netfilter/xt_ecn.o
+  CC      net/ipv4/netfilter/nf_nat_ftp.o
+  CC      net/ipv4/netfilter/nf_nat_h323.o
+  CC      fs/notify/fsnotify.o
+  CC      net/ipv4/netfilter/nf_nat_irc.o
+  CC      drivers/leds/leds-pm8xxx-m2.o
+  CC      drivers/input/evdev.o
+  CC      fs/lockd/svcsubs.o
+  CC      drivers/iommu/msm_iommu_dev.o
+  CC      fs/nfs/direct.o
+  CC      net/netfilter/xt_hashlimit.o
+  CC      fs/notify/notification.o
+  CC      fs/f2fs/debug.o
+  CC      drivers/leds/leds-aat1290a.o
+  CC      fs/notify/group.o
+  CC      drivers/hid/hid-roccat.o
+  CC      net/ipv4/netfilter/nf_nat_pptp.o
+  CC      fs/f2fs/xattr.o
+  LD      drivers/iommu/built-in.o
+  CC      fs/lockd/mon.o
+  CC      drivers/input/joystick/xpad.o
+  CC      fs/nfs/pagelist.o
+  CC      net/ipv4/netfilter/nf_nat_sip.o
+  LD      drivers/leds/built-in.o
+  CC      fs/notify/inode_mark.o
+  CC      net/ipv4/xfrm4_input.o
+  CC      drivers/hid/hid-roccat-common.o
+  CC      fs/lockd/xdr.o
+  CC      fs/proc/mmu.o
+  CC      net/netfilter/xt_helper.o
+  CC      fs/notify/mark.o
+  CC      drivers/input/keyboard/atkbd.o
+  CC      fs/f2fs/acl.o
+  LD      drivers/input/joystick/built-in.o
+  CC      net/ipv4/xfrm4_output.o
+  CC      fs/nfs/proc.o
+  CC      net/netfilter/xt_hl.o
+  CC      drivers/hid/hid-roccat-arvo.o
+  CC      drivers/input/misc/gpio_event.o
+  CC      fs/proc/task_mmu.o
+  CC      net/ipv4/netfilter/nf_nat_tftp.o
+  CC      net/netfilter/xt_iprange.o
+  CC      fs/lockd/grace.o
+  CC      fs/notify/vfsmount_mark.o
+  CC      drivers/hid/hid-roccat-isku.o
+  CC      fs/notify/dnotify/dnotify.o
+  LD      fs/f2fs/f2fs.o
+  CC      drivers/input/misc/gpio_matrix.o
+  LD      fs/f2fs/built-in.o
+  CC      drivers/input/misc/gpio_input.o
+  CC      fs/ramfs/inode.o
+  CC      drivers/input/keyboard/gpio_keys.o
+  CC      net/ipv4/netfilter/nf_nat_proto_dccp.o
+  CC      fs/lockd/clnt4xdr.o
+  CC      fs/nfs/read.o
+  CC      fs/lockd/xdr4.o
+  CC      fs/proc/inode.o
+  CC      net/netfilter/xt_length.o
+  LD      fs/notify/dnotify/built-in.o
+  CC      fs/notify/inotify/inotify_fsnotify.o
+  CC      drivers/hid/hid-roccat-kone.o
+  CC      fs/ramfs/file-mmu.o
+  CC      fs/notify/inotify/inotify_user.o
+  CC      drivers/input/misc/gpio_output.o
+  CC      drivers/input/keyboard/gpio_keys_sec.o
+  CC      net/ipv4/netfilter/nf_nat_proto_gre.o
+  CC      net/ipv4/netfilter/nf_nat_proto_udplite.o
+  CC      net/ipv4/netfilter/nf_nat_proto_sctp.o
+  LD      fs/ramfs/ramfs.o
+  CC      fs/proc/root.o
+  LD      fs/ramfs/built-in.o
+  CC      fs/lockd/svc4proc.o
+  CC      drivers/input/mouse/psmouse-base.o
+  CC      net/netfilter/xt_limit.o
+  CC      drivers/input/misc/gpio_axis.o
+  CC      fs/nfs/symlink.o
+  CC      drivers/hid/hid-roccat-koneplus.o
+  LD      fs/notify/inotify/built-in.o
+  LD      fs/notify/built-in.o
+  CC      drivers/input/mouse/synaptics.o
+  CC      fs/nfs/unlink.o
+  CC      fs/proc/base.o
+  CC      fs/proc/generic.o
+  CC      drivers/input/misc/pmic8xxx-pwrkey.o
+  CC      drivers/input/keyboard/cypress_touchkey_236/cypress-touchkey-236.o
+  CC      net/netfilter/xt_mac.o
+  CC      net/ipv4/netfilter/ip_tables.o
+  LD      fs/lockd/lockd.o
+  CC      drivers/input/touchscreen/mms_ts_144.o
+  LD      fs/lockd/built-in.o
+  CC      net/netfilter/xt_multiport.o
+  CC      drivers/input/mouse/alps.o
+  CC      drivers/hid/hid-roccat-kovaplus.o
+  CC      drivers/input/misc/uinput.o
+  CC      fs/proc/array.o
+  CC      drivers/md/dm.o
+  CC      fs/nfs/write.o
+  CC      fs/nfs/namespace.o
+  CC      drivers/input/keyboard/cypress_touchkey_236/issp_main.o
+  CC      net/netfilter/xt_pkttype.o
+  CC      drivers/hid/hid-roccat-pyra.o
+  CC      drivers/input/keyboard/cypress_touchkey_236/issp_routines.o
+  CC      net/ipv4/netfilter/iptable_filter.o
+  CC      drivers/input/mouse/logips2pp.o
+  LD      drivers/input/misc/built-in.o
+  CC      drivers/hid/hid-samsung.o
+  CC      fs/proc/proc_tty.o
+  CC      drivers/media/media-device.o
+  CC      drivers/mfd/mfd-core.o
+  CC      net/netfilter/xt_policy.o
+  CC      drivers/input/mouse/trackpoint.o
+  CC      drivers/media/media-devnode.o
+  CC      drivers/hid/hid-sjoy.o
+  CC      net/ipv4/netfilter/iptable_mangle.o
+  CC      fs/proc/cmdline.o
+  LD      drivers/input/touchscreen/built-in.o
+  CC      fs/nfs/mount_clnt.o
+  CC      drivers/input/keyboard/cypress_touchkey_236/issp_driver_routines.o
+  CC      fs/nfs/dns_resolve.o
+  CC      drivers/mfd/wcd9xxx-core.o
+  CC      drivers/md/dm-table.o
+  CC      fs/sdcardfs/dentry.o
+  LD      drivers/input/mouse/psmouse.o
+  CC      fs/proc/consoles.o
+  LD      drivers/input/mouse/built-in.o
+  CC      drivers/hid/hid-sony.o
+  CC      fs/proc/cpuinfo.o
+  CC      net/netfilter/xt_qtaguid_print.o
+  CC      drivers/media/media-entity.o
+  LD      drivers/input/keyboard/cypress_touchkey_236/built-in.o
+  LD      drivers/input/keyboard/built-in.o
+  LD      drivers/input/input-core.o
+  LD      drivers/input/built-in.o
+  CC      drivers/md/dm-target.o
+  CC      fs/sdcardfs/file.o
+  LD      net/ipv4/netfilter/iptable_nat.o
+  CC      fs/nfs/cache_lib.o
+  CC      net/ipv4/netfilter/iptable_raw.o
+  CC      net/ipv4/netfilter/iptable_security.o
+  CC      fs/sysfs/inode.o
+  CC      fs/proc/devices.o
+  CC      drivers/hid/hid-sunplus.o
+  CC      net/netfilter/xt_qtaguid.o
+  CC      drivers/media/common/tuners/tuner-xc2028.o
+  CC      drivers/mfd/wcd9xxx-irq.o
+  CC      drivers/media/common/tuners/tuner-simple.o
+  CC      fs/nfs/nfs3proc.o
+  CC      fs/proc/interrupts.o
+  CC      drivers/md/dm-linear.o
+  CC      fs/sdcardfs/inode.o
+  CC      drivers/hid/hid-gaff.o
+  CC      net/netfilter/xt_quota.o
+  CC      fs/sysfs/file.o
+  CC      net/ipv4/netfilter/ipt_ah.o
+  CC      drivers/mfd/wcd9xxx-slimslave.o
+  CC      fs/proc/loadavg.o
+  CC      drivers/hid/hid-tmff.o
+  CC      drivers/md/dm-stripe.o
+  CC      drivers/misc/pmem.o
+  CC      fs/sdcardfs/main.o
+  CC      net/ipv4/netfilter/ipt_rpfilter.o
+  CC      drivers/mmc/card/block.o
+  CC      fs/sysfs/dir.o
+  CC      fs/proc/meminfo.o
+  CC      drivers/media/common/tuners/tuner-types.o
+  CC      fs/nfs/nfs3xdr.o
+  CC      drivers/mfd/pm8921-core.o
+  CC      drivers/hid/hid-topseed.o
+  CC      drivers/md/dm-ioctl.o
+  CC      drivers/media/common/tuners/mt20xx.o
+  CC      fs/proc/stat.o
+  CC      fs/sdcardfs/super.o
+  CC      net/netfilter/xt_quota2.o
+  CC      net/ipv4/netfilter/ipt_MASQUERADE.o
+  CC      drivers/hid/hid-twinhan.o
+  CC      fs/sysfs/symlink.o
+  CC      drivers/mfd/pm8xxx-irq.o
+  CC      fs/proc/uptime.o
+  CC      fs/sdcardfs/lookup.o
+  CC      drivers/hid/hid-zpff.o
+  CC      fs/nfs/nfs3acl.o
+  CC      drivers/misc/uid_stat.o
+  CC      drivers/media/common/tuners/tda8290.o
+  CC      net/netfilter/xt_socket.o
+  CC      net/ipv4/netfilter/ipt_NETMAP.o
+  CC      drivers/mmc/card/queue.o
+  CC      drivers/md/dm-io.o
+  CC      fs/sysfs/mount.o
+  CC      drivers/mfd/pm8038-core.o
+  CC      fs/proc/version.o
+  CC      drivers/hid/hid-zydacron.o
+  CC      fs/sdcardfs/mmap.o
+  CC      drivers/misc/inv_mpu/mpuirq.o
+  CC      fs/sysfs/bin.o
+  CC      net/ipv4/netfilter/ipt_REDIRECT.o
+  CC      fs/nfs/nfs4proc.o
+  CC      fs/proc/softirqs.o
+  LD      drivers/mmc/card/mmc_block.o
+  CC      net/netfilter/xt_state.o
+  LD      drivers/mmc/card/built-in.o
+  CC      drivers/hid/hid-wacom.o
+  CC      drivers/media/common/tuners/tea5767.o
+  CC      drivers/md/dm-kcopyd.o
+  CC      drivers/mfd/pm8xxx-debug.o
+  CC      drivers/mmc/core/core.o
+  CC      fs/sdcardfs/packagelist.o
+  CC      drivers/misc/inv_mpu/slaveirq.o
+  CC      fs/proc/namespaces.o
+  CC      fs/sysfs/group.o
+  CC      net/ipv4/netfilter/ipt_REJECT.o
+  CC      net/netfilter/xt_statistic.o
+  CC      drivers/mfd/pm8xxx-pwm.o
+  LD      drivers/hid/hid-wiimote.o
+  CC      drivers/media/common/tuners/tea5761.o
+  CC      drivers/hid/usbhid/hid-core.o
+  CC      drivers/md/dm-sysfs.o
+  CC      fs/sdcardfs/derived_perm.o
+  CC      drivers/misc/inv_mpu/mpu-dev.o
+  LD      fs/sysfs/built-in.o
+  CC      drivers/mmc/core/bus.o
+  CC      fs/proc/proc_sysctl.o
+  CC      net/netfilter/xt_string.o
+  CC      drivers/media/common/tuners/tda9887.o
+  CC      drivers/md/dm-builtin.o
+  CC      net/ipv4/netfilter/arp_tables.o
+  LD      fs/sdcardfs/sdcardfs.o
+  LD      fs/sdcardfs/built-in.o
+  CC      net/netfilter/xt_time.o
+  CC      drivers/mfd/pm8xxx-misc.o
+  CC      drivers/mmc/host/msm_sdcc.o
+  CC      drivers/md/dm-crypt.o
+  CC      drivers/mmc/core/host.o
+  CC      drivers/hid/usbhid/hid-quirks.o
+  CC      drivers/mmc/host/msm_sdcc_dml.o
+  CC      drivers/media/common/tuners/tda827x.o
+  CC      fs/proc/proc_net.o
+  CC      net/netfilter/xt_u32.o
+  CC      fs/nfs/nfs4xdr.o
+  CC      drivers/mfd/pm8xxx-spk.o
+  CC      drivers/misc/inv_mpu/mlsl-kernel.o
+  CC      drivers/hid/usbhid/hiddev.o
+  CC      net/ipv4/netfilter/arpt_mangle.o
+  CC      drivers/motor/tspdrv.o
+  CC      drivers/mmc/core/mmc.o
+  CC      fs/proc/kmsg.o
+  LD      net/netfilter/netfilter.o
+  CC      drivers/mfd/pm8xxx-batt-alarm.o
+  LD      net/netfilter/built-in.o
+  CC      drivers/media/common/tuners/tda18271-maps.o
+  CC      fs/nfs/nfs4state.o
+  CC      drivers/misc/inv_mpu/mldl_cfg.o
+  LD      drivers/md/dm-mod.o
+  LD      drivers/md/built-in.o
+  CC      fs/proc/page.o
+  CC      net/ipv4/netfilter/arptable_filter.o
+  CC      drivers/misc/inv_mpu/mldl_print_cfg.o
+  LD      drivers/hid/usbhid/usbhid.o
+  LD      drivers/hid/usbhid/built-in.o
+  LD      drivers/hid/hid.o
+  LD      drivers/hid/built-in.o
+  CC      drivers/net/dummy.o
+  LD      drivers/motor/vibrator.o
+  LD      drivers/motor/built-in.o
+  CC      drivers/media/common/tuners/tda18271-common.o
+  CC      fs/eventpoll.o
+  LD      drivers/mfd/built-in.o
+  CC      fs/nfs/nfs4renewd.o
+  CC      drivers/platform/msm/ssbi.o
+  CC      drivers/mmc/core/mmc_ops.o
+  LD      fs/proc/proc.o
+  LD      fs/proc/built-in.o
+  CC      drivers/net/mii.o
+  LD      net/ipv4/netfilter/nf_conntrack_ipv4.o
+  LD      net/ipv4/netfilter/nf_nat.o
+  LD      net/ipv4/netfilter/built-in.o
+  LD      net/ipv4/built-in.o
+  CC      drivers/misc/inv_mpu/accel/mpu6050.o
+  LD      net/built-in.o
+  CC      drivers/net/Space.o
+  CC      drivers/mmc/core/sd.o
+  CC      drivers/media/common/tuners/tda18271-fe.o
+  CC      drivers/platform/msm/sps/bam.o
+  CC      drivers/mmc/core/sd_ops.o
+  CC      drivers/misc/inv_mpu/timerirq.o
+  CC      fs/nfs/delegation.o
+  CC      drivers/power/power_supply_core.o
+  CC      fs/nfs/idmap.o
+  CC      fs/nfs/callback.o
+  CC      drivers/media/common/tuners/xc5000.o
+  LD      drivers/mmc/host/built-in.o
+  CC      drivers/net/loopback.o
+  CC      drivers/net/ethernet/msm/msm_rmnet_bam.o
+  CC      drivers/mmc/core/sdio.o
+  CC      drivers/misc/inv_mpu/compass/ak8975.o
+  CC      drivers/power/power_supply_sysfs.o
+  CC      drivers/regulator/core.o
+  CC      fs/anon_inodes.o
+  CC      drivers/platform/msm/sps/sps_bam.o
+  CC      drivers/net/phy/phy.o
+  CC      drivers/media/common/tuners/xc4000.o
+  CC      drivers/media/video/v4l2-dev.o
+  CC      drivers/power/power_supply_leds.o
+  CC      fs/nfs/callback_xdr.o
+  LD      drivers/misc/inv_mpu/compass/inv_mpu_ak8975.o
+  LD      drivers/misc/inv_mpu/compass/built-in.o
+  LD      drivers/misc/inv_mpu/mpu6050.o
+  LD      drivers/misc/inv_mpu/built-in.o
+  CC      drivers/misc/pn544.o
+  CC      drivers/mmc/core/sdio_ops.o
+  LD      drivers/net/ethernet/msm/built-in.o
+  CC      drivers/net/ethernet/smsc/smc91x.o
+  CC      drivers/net/ppp/ppp_generic.o
+  CC      drivers/power/max17040_battery.o
+  CC      drivers/media/video/v4l2-ioctl.o
+  CC      drivers/mmc/core/sdio_bus.o
+  CC      drivers/net/phy/phy_device.o
+  CC      drivers/misc/fsa9485.o
+  CC      fs/nfs/callback_proc.o
+  CC      drivers/media/common/tuners/mc44s803.o
+  CC      drivers/media/video/v4l2-device.o
+  CC      drivers/power/pm8xxx-ccadc.o
+  CC      drivers/mmc/core/sdio_cis.o
+  CC      drivers/regulator/dummy.o
+  LD      drivers/media/common/tuners/tda18271.o
+  LD      drivers/media/common/tuners/built-in.o
+  LD      drivers/media/common/built-in.o
+  CC      drivers/misc/sec_param.o
+  CC      drivers/net/phy/mdio_bus.o
+  CC      fs/nfs/nfs4namespace.o
+  CC      drivers/platform/msm/sps/sps.o
+  CC      drivers/rtc/rtc-lib.o
+  CC      drivers/net/ethernet/smsc/smc911x.o
+  CC      drivers/net/ppp/bsd_comp.o
+  CC      drivers/mmc/core/sdio_io.o
+  CC      drivers/power/pm8921-sec-charger.o
+  CC      drivers/regulator/fixed-helper.o
+  CC      drivers/scsi/scsi.o
+  CC      drivers/misc/sec_misc.o
+  CC      drivers/rtc/hctosys.o
+  LD      drivers/net/phy/libphy.o
+  LD      drivers/net/phy/built-in.o
+  CC      drivers/mmc/core/sdio_irq.o
+  CC      fs/nfs/sysctl.o
+  CC      drivers/regulator/gpio-regulator.o
+  CC      fs/signalfd.o
+  CC      drivers/net/ppp/ppp_deflate.o
+  CC      drivers/misc/sec_jack.o
+  CC      drivers/rtc/class.o
+  CC      drivers/media/video/v4l2-fh.o
+  CC      drivers/mmc/core/quirks.o
+  LD      fs/nfs/nfs.o
+  CC      drivers/regulator/max8952.o
+  LD      fs/nfs/built-in.o
+  CC      drivers/net/ppp/ppp_mppe.o
+  CC      drivers/sensors_samsung/optical/cm36651.o
+  CC      drivers/rtc/interface.o
+  CC      fs/timerfd.o
+  CC      drivers/scsi/hosts.o
+  CC      drivers/mmc/core/cd-gpio.o
+  CC      drivers/media/video/v4l2-event.o
+  CC      drivers/misc/a2220.o
+  CC      drivers/power/sec_battery.o
+  CC      drivers/regulator/msm-gpio-regulator.o
+  CC      drivers/mmc/core/debugfs.o
+  CC      drivers/net/ppp/pppox.o
+  CC      drivers/scsi/scsi_ioctl.o
+  CC      drivers/rtc/rtc-dev.o
+  CC      drivers/media/video/v4l2-ctrls.o
+  CC      fs/eventfd.o
+  CC      drivers/platform/msm/sps/sps_dma.o
+  LD      drivers/sensors_samsung/optical/built-in.o
+  CC      drivers/sensors_samsung/sensors_core.o
+  CC      drivers/regulator/pm8xxx-regulator.o
+  CC      drivers/misc/uid_cputime.o
+  LD      drivers/mmc/core/mmc_core.o
+  LD      drivers/mmc/core/built-in.o
+  LD      drivers/mmc/built-in.o
+  CC      drivers/net/ppp/pppolac.o
+  CC      drivers/net/slip/slip.o
+  CC      drivers/rtc/rtc-proc.o
+  CC      drivers/sensors_samsung/bmp180.o
+  CC      drivers/scsi/constants.o
+  CC      fs/aio.o
+  CC      drivers/power/smb347_charger.o
+  CC      drivers/platform/msm/sps/sps_map.o
+  CC      drivers/net/ethernet/smsc/smsc911x.o
+  CC      drivers/rtc/rtc-sysfs.o
+  LD      drivers/misc/built-in.o
+  LD      drivers/media/media.o
+  CC      fs/locks.o
+  CC      drivers/net/ppp/pppopns.o
+  CC      drivers/platform/msm/sps/sps_mem.o
+  CC      drivers/scsi/scsicam.o
+  LD      drivers/sensors_samsung/built-in.o
+  CC      drivers/net/slip/slhc.o
+  CC      drivers/media/video/v4l2-subdev.o
+  CC      drivers/rtc/rtc-pm8xxx.o
+  CC      drivers/slimbus/slimbus.o
+  LD      drivers/regulator/built-in.o
+  CC      drivers/platform/msm/sps/sps_rm.o
+  LD      drivers/power/power_supply.o
+  LD      drivers/power/built-in.o
+  CC      drivers/spi/spi.o
+  CC      fs/binfmt_script.o
+  CC      drivers/spi/spi_qsd.o
+  CC      drivers/media/video/v4l2-int-device.o
+  CC      drivers/scsi/scsi_error.o
+  LD      drivers/net/ppp/built-in.o
+  CC      drivers/staging/staging.o
+  LD      drivers/rtc/rtc-core.o
+  LD      drivers/rtc/built-in.o
+  CC      fs/binfmt_elf.o
+  CC      drivers/media/video/v4l2-common.o
+  LD      drivers/net/ethernet/smsc/built-in.o
+  LD      drivers/net/slip/built-in.o
+  CC      drivers/media/video/videobuf2-core.o
+  LD      drivers/net/ethernet/built-in.o
+  CC      drivers/media/video/videobuf2-memops.o
+  CC      drivers/net/usb/asix.o
+  CC      drivers/scsi/scsi_lib.o
+  LD      drivers/platform/msm/sps/built-in.o
+  LD      drivers/platform/msm/built-in.o
+  LD      drivers/platform/built-in.o
+  CC      drivers/net/usb/cdc_ether.o
+  CC      drivers/staging/android/ashmem.o
+  CC      drivers/switch/switch_class.o
+  CC      drivers/net/usb/net1080.o
+  CC      fs/mbcache.o
+  LD      drivers/switch/built-in.o
+  CC      drivers/scsi/scsi_lib_dma.o
+  LD      drivers/slimbus/built-in.o
+  CC      drivers/staging/android/persistent_ram.o
+  CC      drivers/staging/android/ram_console.o
+  CC      drivers/scsi/scsi_scan.o
+  CC      drivers/net/usb/cdc_subset.o
+  CC      drivers/media/video/videobuf2-vmalloc.o
+  LD      drivers/spi/built-in.o
+  CC      drivers/media/video/videobuf2-dma-contig.o
+  CC      drivers/net/usb/zaurus.o
+  CC      fs/posix_acl.o
+  CC      drivers/scsi/scsi_sysfs.o
+  CC      drivers/media/video/videobuf2-dma-sg.o
+  CC      drivers/net/tun.o
+  CC      drivers/net/wireless/bcmdhd/bcmsdh.o
+  CC      drivers/staging/android/timed_output.o
+  CC      drivers/net/wireless/bcmdhd/bcmsdh_linux.o
+  CC      drivers/net/wireless/bcmdhd/bcmsdh_sdmmc.o
+  CC      drivers/net/wireless/bcmdhd/bcmsdh_sdmmc_linux.o
+  CC      fs/xattr_acl.o
+  CC      drivers/net/usb/usbnet.o
+  CC      drivers/staging/android/timed_gpio.o
+  CC      drivers/media/video/videobuf2-msm-mem.o
+  CC      drivers/net/wireless/bcmdhd/dhd_cdc.o
+  CC      drivers/scsi/scsi_devinfo.o
+  CC      drivers/thermal/thermal_sys.o
+  CC      fs/dcookies.o
+  CC      drivers/net/wireless/bcmdhd/dhd_pno.o
+  CC      drivers/tty/tty_io.o
+  CC      drivers/staging/android/lowmemorykiller.o
+  CC      drivers/staging/zcache/zcache-main.o
+  CC      drivers/media/video/vcap_v4l2.o
+  CC      drivers/thermal/msm8960_tsens.o
+  CC      drivers/thermal/pm8xxx-tm.o
+  LD      fs/built-in.o
+  CC      drivers/scsi/scsi_sysctl.o
+  CC      drivers/staging/android/alarm-dev.o
+  CC      drivers/net/usb/cdc_ncm.o
+  CC      drivers/staging/zcache/tmem.o
+  CC      drivers/tty/n_tty.o
+  CC      drivers/media/video/vcap_vc.o
+  CC      drivers/scsi/scsi_proc.o
+  CC      drivers/uio/uio.o
+  CC      drivers/thermal/msm_thermal.o
+  LD      drivers/staging/android/built-in.o
+  CC      drivers/usb/class/cdc-acm.o
+  CC      drivers/net/wireless/bcmdhd/dhd_common.o
+  CC      drivers/usb/class/usblp.o
+  LD      drivers/staging/zcache/zcache.o
+  LD      drivers/staging/zcache/built-in.o
+  LD      drivers/staging/built-in.o
+  CC      drivers/tty/tty_ioctl.o
+  CC      drivers/video/fb_notify.o
+  LD      drivers/thermal/built-in.o
+  CC      drivers/scsi/scsi_trace.o
+  CC      drivers/media/video/vcap_vp.o
+  CC      drivers/uio/msm_sharedmem.o
+  LD      drivers/net/usb/built-in.o
+  CC      drivers/net/wireless/bcmdhd/dhd_wlfc.o
+  CC      drivers/usb/core/usb.o
+  CC      drivers/scsi/scsi_pm.o
+  CC      drivers/video/fbmem.o
+  LD      drivers/uio/built-in.o
+  CC      drivers/usb/gadget/udc-core.o
+  CC      drivers/usb/host/ehci-hcd.o
+  CC      drivers/net/wireless/bcmdhd/dhd_ip.o
+  CC      drivers/tty/tty_ldisc.o
+  CC      drivers/usb/misc/ehset.o
+  LD      drivers/usb/class/built-in.o
+  CC      drivers/usb/gadget/ci13xxx_msm.o
+  CC      drivers/usb/core/hub.o
+  CC      drivers/scsi/scsi_tgt_lib.o
+  CC      drivers/media/video/msm_wfd/wfd-ioctl.o
+  CC      drivers/scsi/scsi_tgt_if.o
+  CC      drivers/usb/misc/diag_bridge.o
+  CC      drivers/video/fbmon.o
+  CC      drivers/media/video/msm_zsl/msm_isp.o
+  CC      drivers/usb/misc/mdm_ctrl_bridge.o
+  CC      drivers/tty/tty_buffer.o
+  CC      drivers/media/video/uvc/uvc_driver.o
+  CC      drivers/video/fbcmap.o
+  CC      drivers/net/wireless/bcmdhd/dhd_custom_gpio.o
+  CC      drivers/tty/tty_port.o
+  CC      drivers/video/fbsysfs.o
+  CC      drivers/scsi/sd.o
+  CC      drivers/media/video/msm_zsl/msm.o
+  CC      drivers/media/video/msm_wfd/wfd-util.o
+  CC      drivers/usb/misc/mdm_data_bridge.o
+  CC      drivers/usb/gadget/android.o
+  CC      drivers/tty/tty_mutex.o
+  CC      drivers/usb/core/hcd.o
+  CC      drivers/video/modedb.o
+  CC      drivers/net/wireless/bcmdhd/dhd_custom_sec.o
+  CC      drivers/tty/pty.o
+  CC      drivers/media/video/msm_wfd/vsg-subdev.o
+  CC      drivers/video/fbcvt.o
+  CC      drivers/media/video/uvc/uvc_queue.o
+  CC      drivers/usb/gadget/multi_config.o
+  LD      drivers/usb/misc/mdm_bridge.o
+  LD      drivers/usb/misc/built-in.o
+  CC      drivers/media/video/msm_zsl/msm_mem.o
+  LD      drivers/usb/host/built-in.o
+  CC      drivers/tty/tty_audit.o
+  CC      drivers/net/wireless/bcmdhd/dhd_linux.o
+  CC      drivers/media/video/msm_wfd/mdp-4-subdev.o
+  CC      drivers/media/video/msm_wfd/enc-mfc-subdev.o
+  CC      drivers/video/backlight/lcd.o
+  CC      drivers/media/video/uvc/uvc_v4l2.o
+  CC      drivers/media/video/msm_zsl/msm_mctl.o
+  CC      drivers/video/backlight/backlight.o
+  CC      drivers/usb/core/urb.o
+  CC      drivers/scsi/sg.o
+  CC      drivers/usb/core/message.o
+  CC      drivers/tty/sysrq.o
+  CC      drivers/usb/core/driver.o
+  CC      drivers/usb/notify/host_notify_class.o
+  CC      drivers/video/backlight/generic_bl.o
+  CC      drivers/net/wireless/bcmdhd/dhd_linux_sched.o
+  CC      drivers/media/video/msm_zsl/msm_mctl_buf.o
+  CC      drivers/media/video/uvc/uvc_video.o
+  LD      drivers/media/video/msm_wfd/built-in.o
+  LD      drivers/usb/notify/built-in.o
+  CC      drivers/scsi/ch.o
+  CC      drivers/media/video/uvc/uvc_ctrl.o
+  CC      drivers/tty/serial/serial_core.o
+  LD      drivers/video/backlight/built-in.o
+  CC      drivers/video/console/dummycon.o
+  CC      drivers/usb/core/config.o
+  CC      drivers/tty/vt/vt_ioctl.o
+  CC      drivers/media/video/msm_zsl/msm_mctl_pp.o
+  LD      drivers/video/console/built-in.o
+  CC      drivers/usb/core/file.o
+  CC      drivers/video/msm/msm_fb.o
+  CC      drivers/video/cfbfillrect.o
+  CC      drivers/video/cfbcopyarea.o
+  CC      drivers/media/video/uvc/uvc_status.o
+  LD      drivers/scsi/scsi_mod.o
+  LD      drivers/scsi/scsi_tgt.o
+  LD      drivers/scsi/sd_mod.o
+  LD      drivers/scsi/built-in.o
+  CC      drivers/video/msm/logo.o
+  CC      drivers/tty/vt/vc_screen.o
+  CC      drivers/usb/core/buffer.o
+  CC      drivers/net/wireless/bcmdhd/dhd_cfg80211.o
+  CC      drivers/usb/otg/otg.o
+  CC      drivers/tty/serial/msm_serial.o
+  CC      drivers/tty/vt/selection.o
+  CC      drivers/media/video/uvc/uvc_isight.o
+  CC      drivers/media/video/msm_zsl/actuators/msm_actuator.o
+  CC      drivers/media/video/msm_zsl/csi/msm_csiphy.o
+  CC      drivers/usb/otg/msm_otg.o
+  CC      drivers/usb/core/sysfs.o
+  CC      drivers/media/video/msm_zsl/gemini/msm_gemini_dev.o
+  CC      drivers/video/msm/mdp.o
+  CC      drivers/net/wireless/bcmdhd/dhd_sdio.o
+  CC      drivers/tty/vt/keyboard.o
+  CC      drivers/media/video/uvc/uvc_debugfs.o
+  CC      drivers/tty/serial/msm_serial_hs.o
+  LD      drivers/media/video/msm_zsl/actuators/built-in.o
+  CC      drivers/media/video/msm_zsl/csi/msm_csid.o
+  CC      drivers/media/video/uvc/uvc_entity.o
+  CC      drivers/media/video/msm_zsl/gemini/msm_gemini_sync.o
+  CC      drivers/usb/core/endpoint.o
+  CC      drivers/tty/vt/consolemap.o
+  CC      drivers/usb/serial/usb-serial.o
+  LD      drivers/media/video/uvc/uvcvideo.o
+  LD      drivers/media/video/uvc/built-in.o
+  CC      drivers/net/wireless/bcmdhd/dhd_linux_wq.o
+  CC      drivers/media/video/msm_zsl/csi/msm_ispif.o
+  CC      drivers/usb/core/devio.o
+  CC      drivers/net/wireless/bcmdhd/aiutils.o
+  CC      drivers/tty/vt/consolemap_deftbl.o
+  CC      drivers/media/video/msm_zsl/gemini/msm_gemini_core.o
+  CC      drivers/tty/serial/msm_serial_hs_lite.o
+  LD      drivers/usb/otg/built-in.o
+  CC      drivers/net/wireless/bcmdhd/bcmevent.o
+  CC      drivers/video/msm/mdp_debugfs.o
+  LD      drivers/media/video/msm_zsl/csi/built-in.o
+  CC      drivers/usb/serial/generic.o
+  CC      drivers/tty/vt/vt.o
+  CC      drivers/usb/core/notify.o
+  LD      drivers/media/video/videodev.o
+  CC      drivers/media/video/msm_zsl/gemini/msm_gemini_hw.o
+  CC      drivers/usb/storage/alauda.o
+  CC      drivers/usb/storage/cypress_atacb.o
+  CC      drivers/usb/storage/datafab.o
+  CC      drivers/media/video/msm_zsl/io/msm_camera_i2c.o
+  CC      drivers/usb/serial/bus.o
+  CC      drivers/media/video/msm_zsl/gemini/msm_gemini_platform.o
+  LD      drivers/tty/serial/built-in.o
+  CC      drivers/tty/vt/defkeymap.o
+  CC      drivers/usb/core/generic.o
+  CC      drivers/video/msm/mdp4_util.o
+  CC      drivers/usb/usb-common.o
+  CC      drivers/net/wireless/bcmdhd/bcmutils.o
+  CC      drivers/media/video/msm_zsl/io/msm_camera_eeprom.o
+  CC      drivers/usb/serial/pl2303.o
+  LD      drivers/media/video/msm_zsl/gemini/built-in.o
+  CC      drivers/media/video/msm_zsl/io/msm_io_util.o
+  CC      drivers/video/cfbimgblt.o
+  CC      drivers/usb/core/quirks.o
+  CC      drivers/usb/storage/freecom.o
+  CC      drivers/usb/storage/isd200.o
+  CC      drivers/media/video/msm_zsl/sensors/msm_sensor.o
+  CC      drivers/video/msm/mdp4_video_enhance.o
+  CC      drivers/usb/core/devices.o
+  CC      drivers/usb/serial/qcserial.o
+  LD      drivers/media/video/msm_zsl/io/built-in.o
+  CC      drivers/media/video/msm_zsl/sensors/s5c73m3.o
+  CC      drivers/net/wireless/bcmdhd/bcmwifi_channels.o
+  CC      drivers/video/msm/mdp4_overlay.o
+  CC      drivers/video/sysfillrect.o
+  LD      drivers/tty/vt/built-in.o
+  LD      drivers/tty/built-in.o
+  CC      drivers/usb/storage/jumpshot.o
+  CC      drivers/video/msm/mdp4_overlay_lcdc.o
+  CC      drivers/video/msm/mdp4_overlay_dsi_video.o
+  CC      drivers/usb/serial/usb_wwan.o
+  LD      drivers/usb/core/usbcore.o
+  LD      drivers/usb/core/built-in.o
+  CC      drivers/net/wireless/bcmdhd/hndpmu.o
+  CC      drivers/video/syscopyarea.o
+  CC      drivers/usb/storage/karma.o
+  CC      drivers/media/video/msm_zsl/sensors/s5c73m3_spi.o
+  CC      drivers/net/wireless/bcmdhd/linux_osl.o
+  CC      drivers/media/video/msm_zsl/msm_axi_qos.o
+  CC      drivers/media/video/msm_zsl/sensors/s5k6a3yx.o
+  CC      drivers/video/sysimgblt.o
+  CC      drivers/net/wireless/bcmdhd/sbutils.o
+  LD      drivers/usb/serial/usbserial.o
+  LD      drivers/usb/serial/built-in.o
+  CC      drivers/usb/storage/onetouch.o
+  CC      drivers/media/video/msm_zsl/flash.o
+  CC      drivers/video/fb_sys_fops.o
+  CC      drivers/net/wireless/bcmdhd/siutils.o
+  CC      drivers/video/msm/mdp4_overlay_dsi_cmd.o
+  CC      drivers/usb/storage/sddr09.o
+  CC      drivers/usb/storage/sddr55.o
+  LD      drivers/media/video/msm_zsl/sensors/built-in.o
+  CC      drivers/video/msm/mdp4_dtv.o
+  CC      drivers/media/video/msm_zsl/msm_io_8960.o
+  CC      drivers/usb/storage/shuttle_usbat.o
+  CC      drivers/net/wireless/bcmdhd/wl_android.o
+  CC      drivers/media/video/msm_zsl/msm_vfe32.o
+  CC      drivers/media/video/msm_zsl/msm_vpe.o
+  CC      drivers/usb/storage/scsiglue.o
+  CC      drivers/video/vfb.o
+  CC      drivers/video/msm/mdp4_overlay_dtv.o
+  CC      drivers/net/wireless/bcmdhd/wl_cfg80211.o
+  CC      drivers/video/msm/mdp_dma.o
+  CC      drivers/net/wireless/bcmdhd/wl_cfgp2p.o
+  CC      drivers/usb/storage/protocol.o
+  CC      drivers/net/wireless/bcmdhd/wl_cfg_btcoex.o
+  CC      drivers/video/msm/mdp_dma_s.o
+  CC      drivers/video/msm/mdp_vsync.o
+  CC      drivers/usb/storage/transport.o
+  LD      drivers/video/fb.o
+  CC      drivers/net/wireless/bcmdhd/wldev_common.o
+  CC      drivers/video/msm/mdp_cursor.o
+  CC      drivers/usb/storage/usb.o
+  CC      drivers/net/wireless/bcmdhd/wl_linux_mon.o
+  CC      drivers/video/msm/mdp_dma_tv.o
+  CC      drivers/video/msm/msm_dss_io_8960.o
+  CC      drivers/net/wireless/bcmdhd/wl_roam.o
+  LD      drivers/usb/gadget/g_android.o
+  LD      drivers/usb/gadget/built-in.o
+  CC      drivers/usb/storage/initializers.o
+  CC      drivers/video/msm/mipi_dsi.o
+  CC      drivers/usb/storage/sierra_ms.o
+  CC      drivers/net/wireless/bcmdhd/dhd_linux_platdev.o
+  CC      drivers/usb/storage/option_ms.o
+  CC      drivers/video/msm/mipi_dsi_host.o
+  CC      drivers/usb/storage/usual-tables.o
+  CC      drivers/video/msm/mipi_samsung_oled.o
+  CC      drivers/video/msm/msm_fb_panel.o
+  CC      drivers/video/msm/mipi_samsung_esd_refresh.o
+  CC      drivers/video/msm/samsung_cmc624.o
+  CC      drivers/video/msm/cmc624_sysfs.o
+  CC      drivers/video/msm/mipi_samsung_oled_video_hd_pt.o
+  LD      drivers/usb/storage/usb-storage.o
+  LD      drivers/usb/storage/ums-alauda.o
+  CC      drivers/video/msm/smart_mtp_s6e8aa0x01.o
+  LD      drivers/usb/storage/ums-cypress.o
+  LD      drivers/usb/storage/ums-datafab.o
+  LD      drivers/usb/storage/ums-freecom.o
+  LD      drivers/usb/storage/ums-isd200.o
+  LD      drivers/usb/storage/ums-jumpshot.o
+  LD      drivers/usb/storage/ums-karma.o
+  LD      drivers/usb/storage/ums-onetouch.o
+  LD      drivers/usb/storage/ums-sddr09.o
+  LD      drivers/usb/storage/ums-sddr55.o
+  LD      drivers/usb/storage/ums-usbat.o
+  LD      drivers/usb/storage/built-in.o
+  LD      drivers/usb/built-in.o
+  CC      drivers/video/msm/hdmi_msm.o
+  CC      drivers/video/msm/external_common.o
+  CC      drivers/video/msm/mdp4_wfd_writeback_panel.o
+  LD      drivers/media/video/msm_zsl/built-in.o
+  LD      drivers/media/video/built-in.o
+  LD      drivers/media/built-in.o
+  CC      drivers/video/msm/mdp4_wfd_writeback.o
+  CC      drivers/video/msm/mdp4_overlay_writeback.o
+  CC      drivers/video/msm/mhl_v2/sii9234/sii9234.o
+  LD      drivers/video/msm/msm_mipi.o
+  CC      drivers/video/msm/vidc/common/init/vidc_init.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_api.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_power_sm.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_client_sm.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_device_sm.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_scheduler.o
+  CC      drivers/video/msm/vidc/common/vcd/vcd_sub.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_helper.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_utils.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_interrupt_handler.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_properties.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_errors.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_shared_mem.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vidc.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vidc_pix_cache.o
+  LD      drivers/video/msm/mhl_v2/sii9234/built-in.o
+  LD      drivers/video/msm/mhl_v2/built-in.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_vidc.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl.o
+  CC      drivers/video/msm/vidc/1080p/ddl/vcd_ddl_metadata.o
+  CC      drivers/video/msm/vidc/1080p/resource_tracker/vcd_res_tracker.o
+  CC      drivers/video/msm/vidc/common/dec/vdec.o
+  CC      drivers/video/msm/vidc/common/enc/venc.o
+  CC      drivers/video/msm/vidc/common/enc/venc_internal.o
+  LD      drivers/net/wireless/bcmdhd/dhd.o
+  LD      drivers/net/wireless/bcmdhd/built-in.o
+  LD      drivers/net/wireless/built-in.o
+  LD      drivers/net/built-in.o
+  LD      drivers/video/msm/vidc/vidc.o
+  LD      drivers/video/msm/vidc/vidc_vdec.o
+  LD      drivers/video/msm/vidc/vidc_venc.o
+  LD      drivers/video/msm/vidc/built-in.o
+  LD      drivers/video/msm/built-in.o
+  LD      drivers/video/built-in.o
+  LD      drivers/built-in.o
+  LD      vmlinux.o
+  MODPOST vmlinux.o
+  GEN     .version
+  CC      init/main.o
+  CHK     include/generated/compile.h
+  CC      init/do_mounts.o
+  CC      init/do_mounts_rd.o
+  CC      init/do_mounts_initrd.o
+  CC      init/initramfs.o
+  CC      init/calibrate.o
+  UPD     include/generated/compile.h
+  CC      init/version.o
+  LD      init/mounts.o
+  LD      init/built-in.o
+  LD      .tmp_vmlinux1
+  KSYM    .tmp_kallsyms1.S
+  AS      .tmp_kallsyms1.o
+  LD      .tmp_vmlinux2
+  KSYM    .tmp_kallsyms2.S
+  AS      .tmp_kallsyms2.o
+  LD      vmlinux
+  SYSMAP  System.map
+  SYSMAP  .tmp_System.map
+  OBJCOPY arch/arm/boot/Image
+  Kernel: arch/arm/boot/Image is ready
+  XZKERN  arch/arm/boot/compressed/piggy.xzkern
+  CC      arch/arm/boot/compressed/misc.o
+  CC      arch/arm/boot/compressed/decompress.o
+  CC      arch/arm/boot/compressed/string.o
+  AS      arch/arm/boot/compressed/piggy.xzkern.o
+  LD      arch/arm/boot/compressed/vmlinux
+  OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
+make: Leaving directory '/home/peridot/project_izumi/android/kernel/samsung/d2'
+[ 80% 20/25] Prebuilt:  (/home/peridot/project_izumi/android/out/target/product/d2vzw/kernel)
+[ 84% 21/25] Target boot image: /home/peridot/project_izumi/android/out/target/product/d2vzw/boot.img
+[ 88% 22/25] build /home/peridot/project_izumi/android/out/target/product/d2vzw/recovery.img
+[ 92% 23/25] Package target files: /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot.zip
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read SYSTEM/etc/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read VENDOR/etc/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read VENDOR/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read PRODUCT/etc/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read PRODUCT/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read SYSTEM_EXT/etc/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read SYSTEM_EXT/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read ODM/etc/build.prop
+2026-12-10 15:01:32 - common.py - WARNING : Failed to read ODM/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read SYSTEM/etc/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read VENDOR/etc/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read VENDOR/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read PRODUCT/etc/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read PRODUCT/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read SYSTEM_EXT/etc/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read SYSTEM_EXT/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read ODM/etc/build.prop
+2026-12-10 15:01:37 - common.py - WARNING : Failed to read ODM/build.prop
+2026-12-10 15:01:37 - add_img_to_target_files.py - INFO    : 
+
+++++ boot  ++++
+
+
+2026-12-10 15:01:37 - common.py - INFO    : building image from target_files BOOT...
+2026-12-10 15:01:37 - common.py - INFO    :   Running: "mkbootfs -f /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/boot_filesystem_config.txt /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/BOOT/RAMDISK"
+2026-12-10 15:01:37 - common.py - INFO    :   Running: "xz -f -c --check=crc32 --lzma2=dict=32MiB"
+2026-12-10 15:01:38 - common.py - INFO    :   Running: "/home/peridot/project_izumi/android/out/host/linux-x86/bin/mkbootimg --kernel /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/BOOT/kernel --cmdline androidboot.hardware=qcom user_debug=31 zcache androidboot.bootdevice=msm_sdcc.1 buildvariant=userdebug --base 0x80200000 --pagesize 2048 --ramdisk_offset 0x01500000 --os_version 11 --os_patch_level 2024-02-05 --ramdisk /home/peridot/project_izumi/android/out/soong/.temp/tmp1IeDpg --output /home/peridot/project_izumi/android/out/soong/.temp/tmpcs_NoC"
+2026-12-10 15:01:38 - common.py - INFO    : 
+2026-12-10 15:01:38 - add_img_to_target_files.py - INFO    : 
+
+++++ recovery  ++++
+
+
+2026-12-10 15:01:38 - common.py - INFO    : building image from target_files RECOVERY...
+2026-12-10 15:01:38 - common.py - INFO    :   Running: "mkbootfs -f /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/recovery_filesystem_config.txt /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/RECOVERY/RAMDISK"
+2026-12-10 15:01:38 - common.py - INFO    :   Running: "xz -f -c --check=crc32 --lzma2=dict=32MiB"
+2026-12-10 15:01:42 - common.py - INFO    :   Running: "/home/peridot/project_izumi/android/out/host/linux-x86/bin/mkbootimg --kernel /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/RECOVERY/kernel --cmdline androidboot.hardware=qcom user_debug=31 zcache androidboot.bootdevice=msm_sdcc.1 buildvariant=userdebug --base 0x80200000 --pagesize 2048 --ramdisk_offset 0x01500000 --os_version 11 --os_patch_level 2024-02-05 --ramdisk /home/peridot/project_izumi/android/out/soong/.temp/tmpJrNm68 --output /home/peridot/project_izumi/android/out/soong/.temp/tmp0DQ2KO"
+2026-12-10 15:01:42 - common.py - INFO    : 
+2026-12-10 15:01:42 - add_img_to_target_files.py - INFO    : 
+
+++++ recovery (two-step image)  ++++
+
+
+2026-12-10 15:01:42 - common.py - INFO    : building image from target_files RECOVERY...
+2026-12-10 15:01:42 - common.py - INFO    :   Running: "mkbootfs -f /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/recovery_filesystem_config.txt /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/RECOVERY/RAMDISK"
+2026-12-10 15:01:42 - common.py - INFO    :   Running: "xz -f -c --check=crc32 --lzma2=dict=32MiB"
+2026-12-10 15:01:46 - common.py - INFO    :   Running: "/home/peridot/project_izumi/android/out/host/linux-x86/bin/mkbootimg --kernel /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/RECOVERY/kernel --cmdline androidboot.hardware=qcom user_debug=31 zcache androidboot.bootdevice=msm_sdcc.1 buildvariant=userdebug --base 0x80200000 --pagesize 2048 --ramdisk_offset 0x01500000 --os_version 11 --os_patch_level 2024-02-05 --ramdisk /home/peridot/project_izumi/android/out/soong/.temp/tmpV0ZWHh --output /home/peridot/project_izumi/android/out/soong/.temp/tmpn4qy4q"
+2026-12-10 15:01:46 - common.py - INFO    : 
+2026-12-10 15:01:46 - add_img_to_target_files.py - INFO    : 
+
+++++ system  ++++
+
+
+2026-12-10 15:01:46 - add_img_to_target_files.py - INFO    : creating system.img...
+2026-12-10 15:01:48 - common.py - INFO    :   Running: "mkuserimg_mke2fs -s /home/peridot/project_izumi/android/out/soong/.temp/tmpytyRc8 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.img ext4 / 1572864000 -j 0 -T 1230768000 -C /home/peridot/project_izumi/android/out/soong/.temp/merged_fs_configpISNpE.txt -B /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.map -L / -M 0 -U 8df90179-072a-5d1a-95f9-8b29196e4a8d -S ae3a584e-890f-58e8-9138-2dbb5f234c9d --inode_size 256 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin"
+2026-12-10 15:01:52 - common.py - INFO    : 15:01:48 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000', 'MKE2FS_CONFIG': '/home/peridot/project_izumi/android/out/soong/.temp/tmpv7pemY'}
+15:01:48 mkuserimg_mke2fs.py INFO: Running: mke2fs -O ^has_journal -L / -I 256 -M / -m 0 -U 8df90179-072a-5d1a-95f9-8b29196e4a8d -E android_sparse,hash_seed=ae3a584e-890f-58e8-9138-2dbb5f234c9d -t ext4 -b 4096 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.img 384000
+15:01:48 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000'}
+15:01:48 mkuserimg_mke2fs.py INFO: Running: e2fsdroid -T 1230768000 -C /home/peridot/project_izumi/android/out/soong/.temp/merged_fs_configpISNpE.txt -B /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.map -S /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin -f /home/peridot/project_izumi/android/out/soong/.temp/tmpytyRc8 -a / /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/system.img
+mke2fs 1.45.4 (23-Sep-2019)
+Creating filesystem with 384000 4k blocks and 96000 inodes
+Filesystem UUID: 8df90179-072a-5d1a-95f9-8b29196e4a8d
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912
+
+Allocating group tables:  0/12     done                            
+Writing inode tables:  0/12     done                            
+Writing superblocks and filesystem accounting information:  0/12     done
+
+
+loaded 4399 fs_config entries
+Created filesystem with 4408/96000 inodes and 369660/384000 blocks
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : 
+
+++++ userdata  ++++
+
+
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : creating userdata.img...
+2026-12-10 15:01:52 - common.py - INFO    :   Running: "mkuserimg_mke2fs -s /home/peridot/project_izumi/android/out/soong/.temp/tmpSDlyGJ /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/userdata.img ext4 data 13140754432 -T 1230768000 -L data --inode_size 256 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin"
+2026-12-10 15:01:52 - common.py - INFO    : 15:01:52 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000', 'MKE2FS_CONFIG': '/home/peridot/project_izumi/android/out/soong/.temp/tmpn36NmP'}
+15:01:52 mkuserimg_mke2fs.py INFO: Running: mke2fs -L data -I 256 -M /data -E android_sparse -t ext4 -b 4096 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/userdata.img 3208192
+15:01:52 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000'}
+15:01:52 mkuserimg_mke2fs.py INFO: Running: e2fsdroid -T 1230768000 -S /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin -f /home/peridot/project_izumi/android/out/soong/.temp/tmpSDlyGJ -a /data /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/userdata.img
+mke2fs 1.45.4 (23-Sep-2019)
+Creating filesystem with 3208192 4k blocks and 802816 inodes
+Filesystem UUID: 9ff1c5ac-afe3-4364-ac73-c4d8c3321855
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632, 2654208
+
+Allocating group tables:  0/98     done                            
+Writing inode tables:  0/98     done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information:  0/98     done
+
+
+Created filesystem with 11/802816 inodes and 66781/3208192 blocks
+2026-12-10 15:01:52 - common.py - INFO    :   userdata size (158) is 0.00% of limit (13140754432)
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : 
+
+++++ cache  ++++
+
+
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : creating cache.img...
+2026-12-10 15:01:52 - common.py - INFO    :   Running: "mkuserimg_mke2fs -s /home/peridot/project_izumi/android/out/soong/.temp/tmp9dSe46 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/cache.img ext4 cache 880803840 -T 1230768000 -L cache --inode_size 256 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin"
+2026-12-10 15:01:52 - common.py - INFO    : 15:01:52 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000', 'MKE2FS_CONFIG': '/home/peridot/project_izumi/android/out/soong/.temp/tmp4dmhoa'}
+15:01:52 mkuserimg_mke2fs.py INFO: Running: mke2fs -L cache -I 256 -M /cache -E android_sparse -t ext4 -b 4096 /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/cache.img 215040
+15:01:52 mkuserimg_mke2fs.py INFO: Env: {'E2FSPROGS_FAKE_TIME': '1230768000'}
+15:01:52 mkuserimg_mke2fs.py INFO: Running: e2fsdroid -T 1230768000 -S /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/META/file_contexts.bin -f /home/peridot/project_izumi/android/out/soong/.temp/tmp9dSe46 -a /cache /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/PACKAGING/target_files_intermediates/izumi_d2vzw-target_files-eng.peridot/IMAGES/cache.img
+mke2fs 1.45.4 (23-Sep-2019)
+Creating filesystem with 215040 4k blocks and 53760 inodes
+Filesystem UUID: 7341e233-5d49-4c89-9c98-f39993d71890
+Superblock backups stored on blocks: 
+	32768, 98304, 163840
+
+Allocating group tables: 0/7   done                            
+Writing inode tables: 0/7   done                            
+Creating journal (4096 blocks): done
+Writing superblocks and filesystem accounting information: 0/7   done
+
+
+Created filesystem with 11/53760 inodes and 7483/215040 blocks
+2026-12-10 15:01:52 - common.py - INFO    :   cache size (155) is 0.00% of limit (880803840)
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : 
+
+++++ radio  ++++
+
+
+2026-12-10 15:01:52 - add_img_to_target_files.py - INFO    : done.
+[ 96% 24/25] Package OTA: /home/peridot/project_izumi/android/out/target/product/d2vzw/izumi_d2vzw-ota-eng.peridot.zip
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read SYSTEM/etc/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read VENDOR/etc/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read VENDOR/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read PRODUCT/etc/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read PRODUCT/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read SYSTEM_EXT/etc/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read SYSTEM_EXT/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read ODM/etc/build.prop
+2026-12-10 15:02:02 - common.py - WARNING : Failed to read ODM/build.prop
+2026-12-10 15:02:02 - ota_from_target_files.py - INFO    : --- target info ---
+2026-12-10 15:02:02 - common.py - INFO    : allow_non_ab              = (str) true
+2026-12-10 15:02:02 - common.py - INFO    : blockimgdiff_versions     = (str) 3,4
+2026-12-10 15:02:02 - common.py - INFO    : blocksize                 = (int) 131072
+2026-12-10 15:02:02 - common.py - INFO    : boot_images               = (str) boot.img
+2026-12-10 15:02:02 - common.py - INFO    : boot_size                 = (int) 10485760
+2026-12-10 15:02:02 - common.py - INFO    : build.prop                = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d86904febd0>
+2026-12-10 15:02:02 - common.py - INFO    : cache_fs_type             = (str) ext4
+2026-12-10 15:02:02 - common.py - INFO    : cache_selinux_fc          = (str) /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+2026-12-10 15:02:02 - common.py - INFO    : cache_size                = (int) 880803840
+2026-12-10 15:02:02 - common.py - INFO    : default_system_dev_certificate = (str) build/make/target/product/security/testkey
+2026-12-10 15:02:02 - common.py - INFO    : ext_mkuserimg             = (str) mkuserimg_mke2fs
+2026-12-10 15:02:02 - common.py - INFO    : extfs_sparse_flag         = (str) -s
+2026-12-10 15:02:02 - common.py - INFO    : extra_recovery_keys       = (str) vendor/kasumi/build/target/product/security/lineage
+2026-12-10 15:02:02 - common.py - INFO    : f2fs_sparse_flag          = (str) -S
+2026-12-10 15:02:02 - common.py - INFO    : fs_type                   = (str) ext4
+2026-12-10 15:02:02 - common.py - INFO    : fstab                     = (dict) {'/firmware-mdm': <common.Partition object at 0x7d86904fee50>, '/cache': <common.Partition object at 0x7d86904fee90>, '/boot': <common.Partition object at 0x7d86904fed90>, '/system': <common.Partition object at 0x7d86904fee10>, '/efs': <common.Partition object at 0x7d86904fef90>, '/persist': <common.Partition object at 0x7d86904fef50>, '/recovery': <common.Partition object at 0x7d86904fedd0>, '/data': <common.Partition object at 0x7d86904feed0>, '/misc': <common.Partition object at 0x7d86904fef10>}
+2026-12-10 15:02:02 - common.py - INFO    : fstab_version             = (int) 2
+2026-12-10 15:02:02 - common.py - INFO    : lpmake                    = (str) lpmake
+2026-12-10 15:02:02 - common.py - INFO    : mkbootimg_args            = (str) --ramdisk_offset 0x01500000
+2026-12-10 15:02:02 - common.py - INFO    : mkbootimg_version_args    = (str) --os_version 11 --os_patch_level 2024-02-05
+2026-12-10 15:02:02 - common.py - INFO    : multistage_support        = (str) 1
+2026-12-10 15:02:02 - common.py - INFO    : odm.build.prop            = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d86908266d0>
+2026-12-10 15:02:02 - common.py - INFO    : oem_selinux_fc            = (str) /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+2026-12-10 15:02:02 - common.py - INFO    : ota_override_device       = (str) d2vzw
+2026-12-10 15:02:02 - common.py - INFO    : product.build.prop        = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d86904fed50>
+2026-12-10 15:02:02 - common.py - INFO    : recovery_api_version      = (int) 3
+2026-12-10 15:02:02 - common.py - INFO    : recovery_mkbootimg_args   = (str) --ramdisk_offset 0x01500000
+2026-12-10 15:02:02 - common.py - INFO    : recovery_mount_options    = (str) ext4=max_batch_time=0,commit=1,data=ordered,barrier=1,errors=panic,nodelalloc
+2026-12-10 15:02:02 - common.py - INFO    : recovery_size             = (int) 10485760
+2026-12-10 15:02:02 - common.py - INFO    : root_dir                  = (str) /home/peridot/project_izumi/android/out/target/product/d2vzw/root
+2026-12-10 15:02:02 - common.py - INFO    : skip_recovery_install     = (str) true
+2026-12-10 15:02:02 - common.py - INFO    : squashfs_sparse_flag      = (str) -s
+2026-12-10 15:02:02 - common.py - INFO    : super_metadata_device     = (str) 
+2026-12-10 15:02:02 - common.py - INFO    : system.build.prop         = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d86904febd0>
+2026-12-10 15:02:02 - common.py - INFO    : system_ext.build.prop     = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d8690826710>
+2026-12-10 15:02:02 - common.py - INFO    : system_selinux_fc         = (str) /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+2026-12-10 15:02:02 - common.py - INFO    : system_size               = (int) 1572864000
+2026-12-10 15:02:02 - common.py - INFO    : tool_extensions           = (str) device/samsung/d2vzw/../common
+2026-12-10 15:02:02 - common.py - INFO    : use_set_metadata          = (str) 1
+2026-12-10 15:02:02 - common.py - INFO    : userdata_selinux_fc       = (str) /home/peridot/project_izumi/android/out/target/product/d2vzw/obj/ETC/file_contexts.bin_intermediates/file_contexts.bin
+2026-12-10 15:02:02 - common.py - INFO    : userdata_size             = (int) 13140754432
+2026-12-10 15:02:02 - common.py - INFO    : vendor.build.prop         = (PartitionBuildProps) <common.PartitionBuildProps object at 0x7d86909cf110>
+2026-12-10 15:02:02 - common.py - INFO    : vintf_include_empty_vendor_sku = (str) true
+2026-12-10 15:02:02 - common.py - INFO    : xz_ramdisks               = (str) true
+2026-12-10 15:02:02 - common.py - INFO    :   Running: "openssl pkcs8 -in build/make/target/product/security/testkey.pk8 -inform DER -nocrypt"
+2026-12-10 15:02:02 - common.py - INFO    : unable to load device-specific module; assuming none
+2026-12-10 15:02:02 - sparse_img.py - INFO    : Total of 384000 4096-byte output blocks in 37 input chunks.
+2026-12-10 15:02:04 - blockimgdiff.py - INFO    : Finding transfers...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Generating digraph...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Finding vertex sequence...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Reversing backward edges...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    :   0/0 dependencies (0.00%) were violated; 0 source blocks stashed.
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Improving vertex order...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Revising stash size...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    :   Total 0 blocks (0 bytes) are packed as new blocks due to insufficient cache size. Maximum blocks stashed simultaneously: 0
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    : Revising stash size...
+2026-12-10 15:02:07 - blockimgdiff.py - INFO    :   Total 0 blocks (0 bytes) are packed as new blocks due to insufficient cache size. Maximum blocks stashed simultaneously: 0
+2026-12-10 15:02:11 - blockimgdiff.py - INFO    : Reticulating splines...
+2026-12-10 15:02:12 - blockimgdiff.py - INFO    : 1490636800 1490636800 (100.00%)     new __DATA 0-279 504-32770 33272-65536 66038-98306 98808-131072 131574-163842 164344-196608 197110-229378 229880-262144 262646-294914 295416-327680 328182-360448 360950-369659
+2026-12-10 15:02:12 - blockimgdiff.py - INFO    : max stashed blocks: 0  (0 bytes), limit: 704643072 bytes (0.00%)
+
+2026-12-10 15:02:12 - blockimgdiff.py - INFO    :   Imgdiff Stats Report  
+2026-12-10 15:02:12 - blockimgdiff.py - INFO    : ========================
+
+2026-12-10 15:02:12 - common.py - INFO    : using prebuilt recovery.img from IMAGES...
+2026-12-10 15:02:12 - common.py - INFO    :   Running: "brotli --quality=6 --output=/home/peridot/project_izumi/android/out/soong/.temp/tmpYnC6ps/system.new.dat.br /home/peridot/project_izumi/android/out/soong/.temp/tmpYnC6ps/system.new.dat"
+2026-12-10 15:03:17 - common.py - INFO    : 
+2026-12-10 15:03:18 - common.py - INFO    : using prebuilt boot.img from IMAGES...
+2026-12-10 15:03:18 - common.py - INFO    :   boot size (4984832) is 47.54% of limit (10485760)
+2026-12-10 15:03:18 - common.py - INFO    :   Running: "java -Xmx2048m -Djava.library.path=/home/peridot/project_izumi/android/out/host/linux-x86/lib64 -jar /home/peridot/project_izumi/android/out/host/linux-x86/framework/signapk.jar -w build/make/target/product/security/testkey.x509.pem build/make/target/product/security/testkey.pk8 /home/peridot/project_izumi/android/out/soong/.temp/tmpD3BA4u.zip /home/peridot/project_izumi/android/out/soong/.temp/tmpWSheMW.zip"
+2026-12-10 15:03:21 - common.py - INFO    :   Running: "zip -d /home/peridot/project_izumi/android/out/soong/.temp/tmpWSheMW.zip META-INF/com/android/metadata"
+2026-12-10 15:03:22 - common.py - INFO    : deleting: META-INF/com/android/metadata
+2026-12-10 15:03:22 - common.py - INFO    :   Running: "java -Xmx2048m -Djava.library.path=/home/peridot/project_izumi/android/out/host/linux-x86/lib64 -jar /home/peridot/project_izumi/android/out/host/linux-x86/framework/signapk.jar -w build/make/target/product/security/testkey.x509.pem build/make/target/product/security/testkey.pk8 /home/peridot/project_izumi/android/out/soong/.temp/tmpWSheMW.zip /home/peridot/project_izumi/android/out/target/product/d2vzw/izumi_d2vzw-ota-eng.peridot.zip"
+2026-12-10 15:03:25 - ota_from_target_files.py - INFO    : done.
+Compressing system.new.dat with brotli
+[100% 25/25] Project Izumi package: /home/peridot/project_izumi/android/out/target/product/d2vzw/Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip
+
+[0;32m#### build completed successfully (03:20 (mm:ss)) ####[00m
+

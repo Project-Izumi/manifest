@@ -1,0 +1,1226 @@
+[
+  {
+    "commit": "167e3b8469a3987bdc5627b99cf5695c59ecf6d7",
+    "subject": "futex: Replace barrier() in unqueue_me() with READ_ONCE()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "9dc9acc6b6d13efca364f8967e9a6f5045619131",
+    "subject": "futex: Move futex_init() to core_initcall",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "3fee5f5ce1dcfa11415e85565994c7ef8c942014",
+    "subject": "CAPABILITIES: remove undefined caps from all processes",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "bca725d9383e7f4febb62d587e034d34e5f23c6b",
+    "subject": "Shrink ashmem directly through shmem_fallocate",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "68baa40362d9b757b6d35dae930d63a6d2c29f47",
+    "subject": "net: Set sk_prot_creator when cloning sockets to the right proto",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "88bde671dac0ecaf565f7680fff42397437d744c",
+    "subject": "tmpfs: fix link accounting when a tmpfile is linked in",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "4feb0fb2e2d33c0102d3473f049c4f9f0ebf09e6",
+    "subject": "Add file_ns_capable() helper function for open-time capability checking",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0eef8da5fdb8d6d7c9ea2cbf07d50a3f8696b3d9",
+    "subject": "Revert \"Add kernel logging for when timerfd_read blocks\"",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "eaf9251f6423210ca50a535e2c0d9371d1b984c8",
+    "subject": "BACKPORT: mm: Add an F_SEAL_FUTURE_WRITE seal to memfd",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "8b46665ef548ee3034bbe6da44638be3e96463f2",
+    "subject": "netlink: Eliminate kmalloc in netlink dump operation.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "75a81f1c533b0f8155d70f9879ffa3eab5ae9be2",
+    "subject": "xfrm_user: constify netlink dispatch table",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "72d1fddbdf0f2475afdc2bb7754be3e81e6170f9",
+    "subject": "xfrm_user: Propagate netlink error codes properly.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "956fad5bf7635b649498449b5e4de21adf5d2905",
+    "subject": "scripts/decode_stacktrace: only strip base path when a prefix of the path",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "450e725df1e39c2fe085e5e499d3a187773467e5",
+    "subject": "vfs: make O_PATH file descriptors usable for 'fstat()'",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "774e8411958080dd90650a591e75822573702132",
+    "subject": "selinux: update netlink socket classes",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "04443ac48158d34234c8a303ffc905c6bcd8a69e",
+    "subject": "selinux: Remove unused permission definitions",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "f0b0bcab1e844d2f9f6f186be4a732035caa59c3",
+    "subject": "mm, thp: add VM_INIT_DEF_MASK and PRCTL_THP_DISABLE",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "7ac71081ce52d7b682d5600ef50e587749cd8886",
+    "subject": "kernel/sys.c: make prctl(PR_SET_MM) generally available",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "98a70e5e7722104678ac4148ab4c4ac1124de7c5",
+    "subject": "sys_prctl(): coding-style cleanup",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "6ac4849770600f019e493749108cb295ca2f3cbb",
+    "subject": "sys_prctl(): arg2 is unsigned long which is never < 0",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "9b629dd11013bb071233265a0c9d23a09f0c950e",
+    "subject": "switch prctl_set_mm_exe_file() to fget_light()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "042b5fc64678e78d84d086e8c3b4eb7a6f28454e",
+    "subject": "prctl: remove redunant assignment of \"error\" to zero",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "2d2313a733514a51c5eeff30b69dae7dee03b7d8",
+    "subject": "c/r: prctl: less paranoid prctl_set_mm_exe_file()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "a5c2ad7b344e7dfbbf6bfc9bc7855cf1a1397af7",
+    "subject": "c/r: prctl: Move PR_GET_TID_ADDRESS to a proper place",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "cab587a4d29546437a6f8133c4f998e104484bea",
+    "subject": "c/r: prctl: drop VMA flags test on PR_SET_MM_ stack data assignment",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "caab671adca6456a4875645187bfc8b8ef8ce3bf",
+    "subject": "c/r: prctl: add ability to get clear_tid_address",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c5f4dcee8d9e7348573e89b4187fe3ed32e553ca",
+    "subject": "c/r: prctl: add minimal address test to PR_SET_MM",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "768c897849289f6969086eaaa4775ab2f0906558",
+    "subject": "c/r: prctl: update prctl_set_mm_exe_file() after mm->num_exe_file_vmas removal",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "77cf4d9e6bfce5af277e4d94b7e81cdde5ba4129",
+    "subject": "c/r: prctl: add ability to set new mm_struct::exe_file",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "00546196f7caa13d2ea473c2983a2d89bdd27792",
+    "subject": "c/r: prctl: extend PR_SET_MM to set up more mm_struct entries",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "70224e666959d6e35f3fb2245545312061f4471f",
+    "subject": "proc, oom: do not report alien mms when setting oom_score_adj",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "3871c0d9203ff553a6a2c3a8dcfd0d2fdcbc0a08",
+    "subject": "mm, oom: fix use-after-free in oom_kill_process",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "21e1ddb00146d0a67f0034d1811cd7ad14c86f01",
+    "subject": "proc_oom_score: remove tasklist_lock and pid_alive()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "00bc396f31f2d7d5daff8d1bb4078523d650fb13",
+    "subject": "mm, oom_adj: make sure processes sharing mm have same view of oom_score_adj",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "cb463829d5f03c7dc348f9af14ffc219f6a54d9c",
+    "subject": "mm/oom_kill: fix the wrong task->mm == mm checks in oom_kill_process()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "625eec48884182fd73e1bafefd3332aadfc8cb60",
+    "subject": "proc, oom_adj: extract oom_score_adj setting into a helper",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "e48837963a2d8b8c0586fa090dbd17ddb92fb922",
+    "subject": "proc, oom: drop bogus sighand lock",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "8fede5185374daba12e3f667922819905e7439ed",
+    "subject": "proc, oom: drop bogus task_lock and mm check",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "4d956fc4a399fea6fb0c078879c9670446203a15",
+    "subject": "proc: relax /proc/<tid>/timerslack_ns capability requirements",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "870ed94526c9c717d22584d5de3462fd54428206",
+    "subject": "mm, oom: add comment for why oom_adj exists",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "b2e4726797de2ecc7f9a93ba7214ec50c2246472",
+    "subject": "mm, oom: remove unnecessary exit_state check",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "7c740330ffaae5bfc3c43737348bec76cd9a3aff",
+    "subject": "mm, oom: base root bonus on current usage",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "81758624748c48a955eadd24a2d62eade56fe05b",
+    "subject": "mm, oom: prefer thread group leaders for display purposes",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "afeb5a4bd0884af6e91ac18806c095bdc9e31d2c",
+    "subject": "oom_kill: add rcu_read_lock() into find_lock_task_mm()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "7a0199ea27eda63d4ee8ae2f60ed631a1bdafa64",
+    "subject": "oom_kill: has_intersects_mems_allowed() needs rcu_read_lock()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "d6a082d1faeaa4410e17a252f872d73d88ce7e57",
+    "subject": "oom_kill: change oom_kill.c to use for_each_thread()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "fd67dd1af89e8dbaa66fa217fcb89a5802c3986d",
+    "subject": "mm/oom_kill: remove weird use of ERR_PTR()/PTR_ERR().",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "02f7c12b88a1eb1727f94ac536f09848dfc8f596",
+    "subject": "mm/vmpressure.c: fix race in vmpressure_work_fn()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "5a6f84b26ddb7722015bbd48dbc43964cfb66829",
+    "subject": "vmpressure: do not check for pending work to prevent from new work",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "5ee8c86aa34c92ebf1b3bc424fd81865bdfd2292",
+    "subject": "vmpressure: change vmpressure::sr_lock to spinlock",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "6b11499953d6bfb164464209db6f107147c7ab83",
+    "subject": "mm, oom: remove redundant sleep in pagefault oom handler",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "589dbe4d548c89699d344158b63c82864c46b13f",
+    "subject": "mm, oom: cleanup pagefault oom handler",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "159cb852ea7681d25e1e145bc4546d187c7ec8a9",
+    "subject": "oom: use N_MEMORY instead N_HIGH_MEMORY",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "659192878ae7f1fa89e461aad7e7533f72225a34",
+    "subject": "mm, oom: fix race when specifying a thread as the oom origin",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "4a094783afe4d36d52e30e9fbd7857741e2aec4e",
+    "subject": "mm, oom: change type of oom_score_adj to short",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "62d81e329f2961e816142a2cb67d830a6449ad2a",
+    "subject": "mm, oom: allow exiting threads to have access to memory reserves",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "1bf4be5fe7fc0d39e41745cb25fbf04db4cd0252",
+    "subject": "mm, oom: reintroduce /proc/pid/oom_adj",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "68964edf24d0cbb0fdeb299c918db2159c82fcad",
+    "subject": "oom: remove deprecated oom_adj",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "f4248169d31590e95648fa90abc30d4aceadc568",
+    "subject": "mm, memcg: move all oom handling to memcontrol.c",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "e0b31f9fdf2f05ed53c5fa58548aff42ae63e4a0",
+    "subject": "mm, oom: reduce dependency on tasklist_lock",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0de864fe5805fdf1d4a308b28ca314cfdb869a59",
+    "subject": "mm, memcg: introduce own oom handler to iterate only over its own threads",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c7f1e9c7d261e57485b638154b834127cf25ebd7",
+    "subject": "mm, oom: introduce helper function to process threads during scan",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "7e0aa7ac7b8fd0ab30d327243c063fe8fe6393c1",
+    "subject": "mm, oom: replace some information in tasklist dump",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5aca33df76257a0e3c6291bc1c9a506f981428bc",
+    "subject": "mm, oom: fix potential killing of thread that is disabled from oom killing",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "c244f4a007a1bea5ae2f22dfc77d5bdb550b2ccb",
+    "subject": "mm, oom: do not schedule if current has been killed",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "73c8c203b5391d6fe0f61c2b6f4a1d61debd26cd",
+    "subject": "mm, oom: fix and cleanup oom score calculations",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "64b34ee30f9535cf82266f85f370b8c41ecfd43b",
+    "subject": "mm, oom: fix badness score underflow",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c5e012a042012bf3420dd7c3d7a4493fd7d7e343",
+    "subject": "mm, oom: normalize oom scores to oom_score_adj scale only for userspace",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "3cc4c9b4d58112b0888ea9515033538d09975c52",
+    "subject": "prctl: make PR_SET_TIMERSLACK_PID pid namespace aware",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "1030abd7891472964543aaf5c8a202e28391dd69",
+    "subject": "prctl: adds the capable(CAP_SYS_NICE) check to PR_SET_TIMERSLACK_PID.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "a26e08cc5df0da24fed33a94edfa87a7eb8bc50f",
+    "subject": "memfd: Use radix_tree_deref_slot_protected to avoid the warning.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "35c28b58b89c17b52d77702a4e4a6f5f6d128d79",
+    "subject": "memfd: Fix locking when tagging pins",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "3617891cd615c9ece38a4e36fdecbfd74e400230",
+    "subject": "Revert \"Revert \"mm: vmpressure: account allocstalls only on higher pressures\"\"",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "c3a5505afe91452a37e7c7c772fb8684f1933114",
+    "subject": "Revert \"Revert \"mm: vmpressure: scale pressure based on reclaim context\"\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "52e53a5dbb15d13140f63fe31c5635197297d7dd",
+    "subject": "Revert \"Revert \"mm: vmpressure: allow in-kernel clients to subscribe for events\"\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "4c271380ceaa54cf9cd1486d436a24358f28ac11",
+    "subject": "UAPI: Partition the header include path sets and add uapi/ header directories",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "929f4af4c5132f68a483e5d6f775c0d6dc89e86c",
+    "subject": "kbuild: fix make headers_install when path is too long",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "cab4974eef7983ec4811151bdf4b3940d31e8d37",
+    "subject": "shm: add memfd.h to export list",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "a29b22a2550e087e3023a8ac79d2aeb8fe7fd81d",
+    "subject": "ARM: wire up memfd_create syscall",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "9b2ebf2348c6950a7f3923639ad96b5e2825a381",
+    "subject": "asm-generic: add memfd_create system call to unistd.h",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "a61e59d3e40b76c80c3fb16fc7fbbf0efb81445e",
+    "subject": "shm: add memfd_create() syscall",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c99236a70873697f6649f60a5f116b9f81549d35",
+    "subject": "switch xattr syscalls to fget_light/fput_light",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "6bc392f431a1d71a424b389e620a3dc4375ff0c9",
+    "subject": "ashmem: remove cache maintenance support",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5788127425bf1cbbd53988d1a3414d1bc3b87ad9",
+    "subject": "Revert \"Grants system server access to /proc/<pid>/oom_adj for Android applications.\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "ecd65ade5eb336ebaa69a58e8612d6e293377187",
+    "subject": "capabilities: allow nice if we are privileged",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "8d9e561374d7e2c2f582e4277827629353988ec2",
+    "subject": "futex: Ensure that futex address is aligned in handle_futex_death()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "233a608b944f0f682bb90d249910e9f5c31093f2",
+    "subject": "BACKPORT: futex: Remove requirement for lock_page() in get_futex_key()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "c7b1b0884a8509a15277cfa9e557ae9758745fe6",
+    "subject": "BACKPORT: futex: Prevent overflow by strengthen input validation",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "33d43dd0d649fbc1928131b49fc53628bf51fe83",
+    "subject": "epoll: do not take global 'epmutex' for simple topologies",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "9c93d91651f50e5beee05b17f1d798b39d018bca",
+    "subject": "epoll: optimize EPOLL_CTL_DEL using rcu",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "14e53d4451bf1fac5d9873a544583353a3314507",
+    "subject": "epoll: add a reschedule point in ep_free()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0b3f63f3536248c2eb008d3b6efc8e4ab1290e13",
+    "subject": "epoll: cleanup: use RCU_INIT_POINTER when nulling",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "953db2a3b8f5962fb1370399dec62b51ed4bd536",
+    "subject": "epoll: cleanup: hoist out f_op->poll calls",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "24553e4ca9c196e388a77b7d072eda8239a87b42",
+    "subject": "epoll: lock ep->mtx in ep_free to silence lockdep",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "a9a674dda7939aa3d541999c5c8b13a01422d64e",
+    "subject": "epoll: use RCU to protect wakeup_source in epitem",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "f53584475c3d6e72f911130da977e417b5cf2cfa",
+    "subject": "epoll: trim epitem by one cache line",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "96adc285d68659c85c4d63a3863fe6935975806e",
+    "subject": "Add kernel logging for when timerfd_read blocks",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "d364dba198914610889963f033f0c93c9d774936",
+    "subject": "timerfd: Remove an always true check",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "a82a7083a5a59a1c11647f083ed7e96c4d7ce519",
+    "subject": "timerfd: Implement timerfd_ioctl method to restore timerfd_ctx::ticks, v3",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "c1e1c12f8d3748e69e29a5f695ab963e3abcb8b3",
+    "subject": "BACKPORT: partial: mm, oom_reaper: do not mmput synchronously from the oom reaper context",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "168069f2f275112414c66af0a49c2a8a9be4761a",
+    "subject": "Revert \"lowmemorykiller: adapt to vmpressure\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "a204b2f4824dbd5393273a7b57f5d41c34c6a980",
+    "subject": "Revert \"mm: vmpressure: allow in-kernel clients to subscribe for events\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "6240bed82ea07f9691df5965526e10ea5f3a0d2b",
+    "subject": "Revert \"mm: vmpressure: scale pressure based on reclaim context\"",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c94cd1762cc11faf5e7fc384bd83f095ffdf96a5",
+    "subject": "Revert \"mm: vmpressure: account allocstalls only on higher pressures\"",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5a57aba37eafa34bec7ff67e7254ace5d675951b",
+    "subject": "staging: android: ashmem: Fix mmap size validation",
+    "reverse": true,
+    "forward": true
+  },
+  {
+    "commit": "2a508d59671fa82c0e6cb0ae3bccaae5b978c8a4",
+    "subject": "staging: android: ashmem: Fix lockdep issue during llseek",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "570aa968a6a8c5817f1385f2b2e9e3b58ffd88df",
+    "subject": "staging: android: ashmem: fix a race condition in ASHMEM_SET_SIZE ioctl",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "efb77f70e4ca4b085b3894ff27424db9182cee3d",
+    "subject": "staging: android: ashmem: lseek failed due to no FMODE_LSEEK.",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "87dee4dda984d91d78de9bbd6111fa0c28a95c92",
+    "subject": "ashmem: use vfs_llseek()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "e40c6a165a1889075016a818b142c817dacfe1d5",
+    "subject": "UPSTREAM: net: xfrm: allow clearing socket xfrm policies.",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "e76eeb837122a0730f23ef195be91ec6e0c00326",
+    "subject": "net: socket: don't set sk_uid to garbage value in ->setattr()",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "46926150f53dad6dd95a83e783acbf26c2717475",
+    "subject": "selinux: fix GPF on invalid policy",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "a25c1762fd9c40b545bc92c806f511b4caa5498d",
+    "subject": "selinux: KASAN: slab-out-of-bounds in xattr_getsecurity",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "abb198f4c916f4193baacfa6c78c33ea3bc45562",
+    "subject": "selinux: check for address length in selinux_socket_bind()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "85d755e64de17291bd9c847bbb131140e662d9b0",
+    "subject": "selinux: ensure the context is NUL terminated in security_context_to_sid_core()",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "76fa55f34f9b1fc5f931e500a2d388a29f802c0d",
+    "subject": "selinux: skip bounded transition processing if the policy isn't loaded",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "83d184e4493c30cc30d52ae520d7dfae5aa03194",
+    "subject": "selinux: add security in-core xattr support for tracefs",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "53c3c418854d4c619be5d15bce85376b96142ff4",
+    "subject": "selinux: fix off-by-one in setprocattr",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "e3cca6c991e97070432fb12a7f416be318ffa808",
+    "subject": "selinux: enable genfscon labeling for sysfs and pstore files",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "deeb2c48416f78a27501d40722f1dd49aa20ab88",
+    "subject": "selinux: enable per-file labeling for debugfs files.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "b4266fa8c446f2862874136c02151acedcfabe24",
+    "subject": "Add define for O_TMPFILE",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "44a36c16ff5c82b73daae36568826524c24b8b4a",
+    "subject": "UPSTREAM: timerfd: Protect the might cancel mechanism proper",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "91f446be975ee822a7c9c4394dccf9468cb0489d",
+    "subject": "netfilter: nfnetlink_queue: add NFQA_CAP_LEN attribute",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "2fff2d6ccab59a9d5cfe34b7d73e739b09407bb3",
+    "subject": "netfilter: nfnetlink_queue: fix maximum packet length to userspace",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "8ad6087fc074a8ae3d1888cd47c8efe7f3b59dc8",
+    "subject": "ipv4: fix path MTU discovery with connection tracking",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5dec5893d236615d73381b0e28aa86188f8e64f4",
+    "subject": "netfilter: ctnetlink: fix module auto-load in ctnetlink_parse_nat",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "083bc295705629762f5ba392ea2e787d8d82bc4e",
+    "subject": "netfilter: ctnetlink: fix compilation with NF_CONNTRACK_EVENTS=n",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "3fc17105df6223271ac30d26ac3d127cd5617f5b",
+    "subject": "netfilter: nfnetlink_queue: fix sparse warning due to missing include",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "393c818bc0dd10837affb323c1fda7a1788aa965",
+    "subject": "netfilter: nfnetlink_queue: fix compilation with CONFIG_NF_NAT=m and CONFIG_NF_CT_NETLINK=y",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "c5ac4a02453950a7d45d3ebbcd9ececba1c5ece8",
+    "subject": "netfilter: nfnetlink_queue: fix compilation with NF_CONNTRACK disabled",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "2c10b06bbc5c51edc4d8a0894082778a3d648871",
+    "subject": "netfilter: ctnetlink: fix NULL dereference while trying to change helper",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "b886139099a844e1ccc3478ab2f8b9ec2b4dcaea",
+    "subject": "netfilter: ctnetlink: add CTA_HELP_INFO attribute",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0afe486d575b8138048a953213d5713abeab2010",
+    "subject": "netfilter: nfnetlink_queue: add NAT TCP sequence adjustment if packet mangled",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "eb9a7b85762cec476f1cdd9e12c6aa46119f28c4",
+    "subject": "netfilter: add glue code to integrate nfnetlink_queue and ctnetlink",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "711d948eb4e0c453625c8aa5e4a80bc199470a65",
+    "subject": "netfilter: nf_ct_expect: partially implement ctnetlink_change_expect",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5974ddb56701ba035bbd83c294a7eb68ccff3a19",
+    "subject": "netlink: Add nla_put_be{16,32,64}() helpers.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "50017c4235d089bf4a2f1896376e49f35d51a53f",
+    "subject": "xfrm: Report user triggered expirations against the users socket",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "e5f6284c8a27aed6e97d17bcd7d90e362d736ae8",
+    "subject": "SELinux: include flow.h where used rather than get it indirectly",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "b7a99a5e0d951fd730d7a942c35431983806a755",
+    "subject": "xt_qtaguid: Use sk_callback_lock read locks before reading sk->sk_socket",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "dc7cee84e115c08b03bd274490587e19643b9416",
+    "subject": "netlink: Queue the kernel socket after setting the flag",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "ba6e03f1c2f542aa4bd3f2f205bfc4b5b6a523d9",
+    "subject": "netlink: validate addr_len on bind",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "86a9ead78f9e81b56c2aa4434cb49ad42e221bb6",
+    "subject": "nl80211: check for the required netlink attributes presence",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5731d65284d22bb8a6f908bd71c1ebc83e7b4457",
+    "subject": "sdcardfs: Check for other cases on path lookup",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "cc0c497d3e0dfec87f8f1232da91e6dea3671811",
+    "subject": "vfs: change d_canonical_path to take two paths",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "dc217c85e13e701ca1ee844aee398e5b44c9d3d0",
+    "subject": "CHROMIUM: finit_module: add syscall to ARM",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "4524f5871ba586ce353f0a7118b9416e7f076eba",
+    "subject": "CHROMIUM: finit_module: add syscall to asm-generic",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "4816f874beb3bafca0f553109aa9ba0be99a6470",
+    "subject": "CHROMIUM: module: add syscall to load module from fd",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "08b01e731ead41e14f1380c0143666d35947e232",
+    "subject": "PM: Rename CAP_EPOLLWAKEUP to CAP_BLOCK_SUSPEND",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "13e9f6f378844f4a995c2b40acf9640bf281104b",
+    "subject": "epoll: Drop struct epoll_event definition",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "f9953176e050c24bbd87a5e6f25c0a7540e6a020",
+    "subject": "UPSTREAM: seccomp: always propagate NO_NEW_PRIVS on tsync",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "383499f9bd4a7e484f95dd142f3d8642b251f7a1",
+    "subject": "UPSTREAM: seccomp: cap SECCOMP_RET_ERRNO data to MAX_ERRNO",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "4dc3c1523b9d668e3e633403be66048f418857ed",
+    "subject": "BACKPORT: ARM: wire up getrandom syscall",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "9bc1f89d012de9738ee38ec5b9b9d685d0ff2f0e",
+    "subject": "net: socket: fix recvmmsg not returning error from sock_error",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "9d019d2af6856213e90b7c6da3042d59dcb93caa",
+    "subject": "sock-diag: Report shutdown for inet and unix sockets (v2)",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "b801313035079d5b3091c715919389df5170d5ae",
+    "subject": "net: diag: Support destroying TCP sockets.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "bea17c4e2e2ecd9fb6905011ff718f479a93a27f",
+    "subject": "net: diag: Support SOCK_DESTROY for inet sockets.",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0155d4d40c081c2e10cf23ee9aeabd63f7a58c34",
+    "subject": "net: diag: support SOCK_DESTROY for UDP sockets",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "a314e22c6af76ca586978d4016e57fff3b9953d8",
+    "subject": "net: diag: allow socket bytecode filters to match socket marks",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "84c88017b0d46cd64a7aa067a322f7dea717e4e8",
+    "subject": "net: socket: move ktime2ts to ktime header api",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "ebc72d65a3b5aa842823bdd3bb856acb9549ea05",
+    "subject": "/proc/pid/status: add \"Seccomp\" field",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "3ca4e524d1b5ff20ed1ece7e14fa76b9fabac35b",
+    "subject": "timerfd: support CLOCK_BOOTTIME clock",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "7c4977cb11bf55b22ffc39096ade2bcc47d7eb06",
+    "subject": "timerfd: add alarm timers",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "06de513fdb0e225136149e6d5b62d5abefc0460f",
+    "subject": "BACKPORT: commoncap: don't alloc the credential unless needed in cap_task_prctl",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "63261350b0fae036aacfe1a4737c672b170b759d",
+    "subject": "UPSTREAM: capabilities: ambient capabilities",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "0398c52af3b39abf7320d8c84abbeb5b1ee2976c",
+    "subject": "userns: Start out with a full set of capabilities.",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "5244151ef795a4d00b4fdb261a3bf68beb202246",
+    "subject": "parisc: Fix syscall restarts",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "e4d7eafcedc0e277421854577984009b51fb07ec",
+    "subject": "x86/signal: Fix restart_syscall number for x32 tasks",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "8b3e15b2088855b7fc6f4fb1891df6016640dbbd",
+    "subject": "crypto: algif_hash - Only export and import on sockets with data",
+    "reverse": false,
+    "forward": true
+  },
+  {
+    "commit": "d425239d4fa8ba4aa7ffa6d9e4a2584563bdad16",
+    "subject": "iommu/vt-d: fix range computation when making room for large pages",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "edb236d7d193cb7ae1dec654183be24b60334474",
+    "subject": "ath9k: declare required extra tx headroom",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "5b59369813efb1bb78fc360546a2b657cb957fe1",
+    "subject": "drivercore: Fix unregistration path of platform devices",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "4ee85dafc1710f14f0c498076505add6aae52742",
+    "subject": "RDS: fix race condition when sending a message on unbound socket",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "39f79797d2c47256f1cac458766748af3d968c60",
+    "subject": "net: add validation for the socket syscall protocol argument",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "2d0e7eb8941a1d613ec06a989708d07ec8aff8d1",
+    "subject": "vhost: actually track log eventfd file",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "50f46c9771c42d5d21979d93155ec8bb9f4ea69a",
+    "subject": "niu: don't count tx error twice in case of headroom realloc fails",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "8248334d2f37c0ca40d36050603bfd73e4bc6245",
+    "subject": "rtnetlink: verify IFLA_VF_INFO attributes before passing them to driver",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "1ceff7efd3cb0c854ad38b335bf1cf49e25e901a",
+    "subject": "ext4: avoid deadlocks in the writeback path by using sb_getblk_gfp",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "dbccb188fd76df628517b1f761c0dd3f9fa14e2e",
+    "subject": "net: socket: Fix the wrong returns for recvmsg and sendmsg",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "8450ced97215312b4dbe18d0fdcf8426ff8b3b2d",
+    "subject": "mac80211: move WEP tailroom size check",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "bbb55274896b65b70a30b56243e99ce1a12ca6e8",
+    "subject": "RDMA/CMA: Canonize IPv4 on IPV6 sockets properly",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "6ebf0333cccc1d41983a8d54a1a8da229d5c5a7d",
+    "subject": "selinux/nlmsg: add XFRM_MSG_MAPPING",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "fa0ed22636c93a4b5b2fb670e014e6dbc1b97c2e",
+    "subject": "selinux/nlmsg: add XFRM_MSG_MIGRATE",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "0fcabf0bbb38ad0fd1951c43d80a6bf7c4720a7f",
+    "subject": "selinux/nlmsg: add XFRM_MSG_REPORT",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "ac18a5350cf80c0db90d71fbed78b8c5d4a367c5",
+    "subject": "selinux/nlmsg: add XFRM_MSG_[NEW|GET]SADINFO",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "7cddc7d7e8a685682778763e35a0487a25153ca6",
+    "subject": "selinux/nlmsg: add XFRM_MSG_GETSPDINFO",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "a76338a925c7647c6f7840eb36c9c85265e51df0",
+    "subject": "Drivers: hv: vmbus: Fix a bug in the error path in vmbus_open()",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "d4cd899d8665c75ebf36d4b101da5d990662281f",
+    "subject": "selinux: fix sel_write_enforce broken return value",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "10b5044ed46fcc002fec8e9f11c45f1edd2a75ae",
+    "subject": "nl80211: ignore HT/VHT capabilities without QoS/WMM",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "cea9eddd391dcdee27449ba212b2d89832f108ce",
+    "subject": "netfilter: xt_socket: fix a stack corruption bug",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "1f18b8072286b6fea3d5d2ac938d7631586b14c6",
+    "subject": "rtnetlink: ifla_vf_policy: fix misuses of NLA_BINARY",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "adc507681d2dba391d97b0e8f65313737be64d65",
+    "subject": "net:socket: set msg_namelen to 0 if msg_name is passed as NULL in msghdr struct from userland.",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "99961be4f571a89b2213d459ec2b970b99839654",
+    "subject": "udf: Check path length when reading symlink",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "792a118bb47f8e34ca0794032a533df214fbb1fe",
+    "subject": "xtensa: re-wire umount syscall to sys_oldumount",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "9922dba85d9a2d752297ff6030f6af84156472a7",
+    "subject": "tracing/syscalls: Ignore numbers outside NR_syscalls' range",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "4e6b1b9702836498015705ea4e870aab6b3dc637",
+    "subject": "tracing/syscalls: Fix perf syscall tracing when syscall_nr == -1",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "b1a76f1c42ec736247cd9a789d67532f7f2a1d31",
+    "subject": "futex: Fix a race condition between REQUEUE_PI and task death",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "7655f8554eb2792101151ba7a79919bf0a78b51c",
+    "subject": "OOM, PM: OOM killed task shouldn't escape PM suspend",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "a2ca02f15bababecd0b0626a13a6291fd2d04dbc",
+    "subject": "freezer: Do not freeze tasks killed by OOM killer",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "7a13f726f0a6a051f2a3e5b18c806e733071c5db",
+    "subject": "ALSA: pcm: use the same dma mmap codepath both for arm and arm64",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "9e9aab5dbf6f13478cd996692ed9679af2404fc7",
+    "subject": "futex: Ensure get_futex_key_refs() always implies a barrier",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "e8ab53a5d68c75722c8a2ad3b08a6798ed47d4dc",
+    "subject": "selinux: fix inode security list corruption",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "15c0af9cd63cf84fc7f527da7d12b80e096b60d2",
+    "subject": "fix misuses of f_count() in ppp and netlink",
+    "reverse": true,
+    "forward": false
+  },
+  {
+    "commit": "50d6b91ac79a7ca600f62dbd917dec65e7751c85",
+    "subject": "nl80211: clear skb cb before passing to netlink",
+    "reverse": false,
+    "forward": false
+  },
+  {
+    "commit": "40ee8d0faf83eb55d4829796a28dacf48519caec",
+    "subject": "futex: Unlock hb->lock in futex_wait_requeue_pi() error path",
+    "reverse": true,
+    "forward": false
+  }
+]

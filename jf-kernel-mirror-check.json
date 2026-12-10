@@ -1,0 +1,217 @@
+{
+  "all_changed_paths_match": true,
+  "files": [
+    {
+      "path": "Documentation/ABI/removed/ip_queue",
+      "sha256": "324fb603d4743a5213d3e2314ecd99a7e0426ef5d04496270244e7d70ab1119a"
+    },
+    {
+      "path": "arch/arm/configs/lineageos_d2_defconfig",
+      "sha256": "2ec976abbf80b88c6d82c515cf791f5e7812defe627b9bc79e8b0a66394075fa"
+    },
+    {
+      "path": "drivers/staging/android/ashmem.c",
+      "sha256": "1773f814a032e9b393f0512f89b387c3cb11f0c24ef6337b2195f7d69415ff13"
+    },
+    {
+      "path": "fs/eventpoll.c",
+      "sha256": "9cb797b9b752aaf1eca8cc80adc7f70d5ca0e477591e8f9b5f2183ea87ef0f54"
+    },
+    {
+      "path": "fs/namei.c",
+      "sha256": "5fff2d52f9fbdbd64a808d3e3ed015ebe50ffabdf8e8c48c8ee989e69b22e1b2"
+    },
+    {
+      "path": "fs/proc/array.c",
+      "sha256": "f5c784c1a24d8a84a0dbf0c5c03f104c9c7a15d7876b6d6309b2299ced3b2f1b"
+    },
+    {
+      "path": "fs/timerfd.c",
+      "sha256": "fecf040f37e529ff1ecbed481598428b99364e4260557554287442eafa1308e5"
+    },
+    {
+      "path": "include/linux/capability.h",
+      "sha256": "2fc75c4d2249ef2aaee5991e4995cee9b961a242aff07c913669d91686f1eff3"
+    },
+    {
+      "path": "include/linux/cred.h",
+      "sha256": "cf53e7d588668974660044691fc991000326158e2d9212f775fb55b4341d1ddc"
+    },
+    {
+      "path": "include/linux/eventpoll.h",
+      "sha256": "28587b77ea42bdebf7d1dce18189838f045c6e0e1e4fdc3a39b05d8d88b55a89"
+    },
+    {
+      "path": "include/linux/fib_rules.h",
+      "sha256": "d691895a8a66a24ffac9fc01df1125c1a7fa496288ebc728e93ec4394e75a53e"
+    },
+    {
+      "path": "include/linux/inet_diag.h",
+      "sha256": "d0f010479dccaeba6bc717db64212fda6c830e517d452e1f35c04f37359587c9"
+    },
+    {
+      "path": "include/linux/netfilter_ipv4/Kbuild",
+      "sha256": "41349cc5a15d77e17fd1539f4450ea3d31e6563c443a3ff126bfeeafefc9c1d7"
+    },
+    {
+      "path": "include/linux/netfilter_ipv4/ip_queue.h",
+      "deleted": true
+    },
+    {
+      "path": "include/linux/netlink.h",
+      "sha256": "4ea842659d7833315182812a7ef1a7eb7b0dfc23d6ee94a1e8957c66f8a7a827"
+    },
+    {
+      "path": "include/linux/prctl.h",
+      "sha256": "24b51caa1bc56ebfd539cf512cfc53102ad31c6856e1019975d42c24977557dc"
+    },
+    {
+      "path": "include/linux/string.h",
+      "sha256": "b1f1202f9c6ddc11de86fecb2a86dcb84accb236a4a9d28467a42e24065092fe"
+    },
+    {
+      "path": "include/linux/unix_diag.h",
+      "sha256": "89d8f3a9f342dd745d683d3545b291e9a48aa829b5967dd398426cc2c42843a0"
+    },
+    {
+      "path": "include/linux/vmpressure.h",
+      "sha256": "889d17b25e65e78f949c33a0a53668794de09df68942aa8b47b023c67121cdd1"
+    },
+    {
+      "path": "include/net/fib_rules.h",
+      "sha256": "87e5be4413a6dd23440c53b6f0138f7d7507857230ee32c7be422b43cce4378e"
+    },
+    {
+      "path": "include/net/udp.h",
+      "sha256": "25c96809ee9287755e41e55ab05a7b4eeecc94e70d136d336498e2583fea4c3d"
+    },
+    {
+      "path": "kernel/auditsc.c",
+      "sha256": "ccc2b1a984e7266dabf839c5a77ce511e0e284643eb75eeb708e6dc82c4f719c"
+    },
+    {
+      "path": "kernel/capability.c",
+      "sha256": "f4afbf72476929117753d8bddf7971082db7113016096d215a37185ebdccb22c"
+    },
+    {
+      "path": "kernel/futex.c",
+      "sha256": "6c33d1bdb5f6a01e9d489114a27e74cd1c027081260383e26dc89f615c5bc779"
+    },
+    {
+      "path": "kernel/rcutree.c",
+      "sha256": "5dbe9cfffdf16418414b83f742b1bd5445668bb92dc33bfca53f52a007f0d257"
+    },
+    {
+      "path": "kernel/rtmutex.c",
+      "sha256": "1399cfb7a008ca17f54416637307183c258080154b4a87706a98e3c028ea927a"
+    },
+    {
+      "path": "kernel/rtmutex_common.h",
+      "sha256": "1c299fb4c978de68be755edc558493e53d6f84ae4bb5017649daa5b5215839ac"
+    },
+    {
+      "path": "kernel/seccomp.c",
+      "sha256": "1e18d19fba2ccb552665e195614d3f8b1365be0b4f8d2aeff632c5fa26c7ab2e"
+    },
+    {
+      "path": "mm/util.c",
+      "sha256": "e06bfb8fae72c1fba423403b6b3ee81a290c74c74b4b1d0111e53ede269f5267"
+    },
+    {
+      "path": "mm/vmpressure.c",
+      "sha256": "88f1caa14a2a7d3981035473f81447c7ad1b9263e548c590c6e7226c1384d488"
+    },
+    {
+      "path": "net/core/fib_rules.c",
+      "sha256": "57e16a250cbf4b66a9eb5aff92c8814259f6c52e6a5f337d17cf8c0f2f04d4bf"
+    },
+    {
+      "path": "net/core/sock.c",
+      "sha256": "19bdcf201853f70aebafa99b4c492b003830572986db12f1bd90f7e3c95640e0"
+    },
+    {
+      "path": "net/ipv4/inet_diag.c",
+      "sha256": "ec33cfd60affe74cc7d4b1b6a5378e46205d724d706aac834a11d888fb761360"
+    },
+    {
+      "path": "net/ipv4/netfilter/Kconfig",
+      "sha256": "cd71902af3c791d5224a9e06bbd29a318ac8f5caf5f0ec37c8fac58e94dd2e82"
+    },
+    {
+      "path": "net/ipv4/netfilter/Makefile",
+      "sha256": "a5011a87d559ee476f0ed096b28e62e9d5a185070fa52e90d726371d1872da8e"
+    },
+    {
+      "path": "net/ipv4/netfilter/ip_queue.c",
+      "deleted": true
+    },
+    {
+      "path": "net/ipv4/udp.c",
+      "sha256": "ea1a08ff6a1539a3add7bbffaa092b83e3ecc76a7105b148a8d7b5a75bc0d8f7"
+    },
+    {
+      "path": "net/ipv4/udp_diag.c",
+      "sha256": "3aaf7648f3da3e274d3979b6c41c6cfeecab87a31e0423380bec749707d85acf"
+    },
+    {
+      "path": "net/ipv6/netfilter/Kconfig",
+      "sha256": "f3c90d1760215b0e977ebfefce6293dd3df0edb0e2ec6d9f63281e65c867da9d"
+    },
+    {
+      "path": "net/ipv6/netfilter/Makefile",
+      "sha256": "94be0e3c2eaea0c599e5ecacaeeea75480e6409bb3ddbb3a8c0cf07f79f47294"
+    },
+    {
+      "path": "net/ipv6/netfilter/ip6_queue.c",
+      "deleted": true
+    },
+    {
+      "path": "net/ipv6/udp.c",
+      "sha256": "742cc1873e2ee67e13e28c94f35c1ea45e111117e7f5c2d8cef54376d2de9f06"
+    },
+    {
+      "path": "net/netlink/af_netlink.c",
+      "sha256": "476773a5a7ddabcf24d9eb8e8ae24bcb5d18008bc2a4a396a5aca23bb9c605e0"
+    },
+    {
+      "path": "net/socket.c",
+      "sha256": "ac6570fff5d6f97455a19598504bd9df6863ac148b445371532da57b4fd6a9a9"
+    },
+    {
+      "path": "net/unix/diag.c",
+      "sha256": "be49606fd5082c03a93f4699f09c4ea35f615f5ea15b01aae56383c1bc3cbddd"
+    },
+    {
+      "path": "security/commoncap.c",
+      "sha256": "a60021121cd8c8c679f675cc0461143decb9afcbf715f3682b6f895bacd54097"
+    },
+    {
+      "path": "security/keys/process_keys.c",
+      "sha256": "d673755dbee270637eae10f20b3152e2df5851906a58e3f0c8958f5327be30e3"
+    },
+    {
+      "path": "security/selinux/hooks.c",
+      "sha256": "1ea45293d9fca156cc74042e260864e3fd2a90c8e200fc39c873b02325debc9a"
+    },
+    {
+      "path": "security/selinux/include/classmap.h",
+      "sha256": "a83c9eab81a697067db40298f983141857a43510aefe884ee07327642257d527"
+    },
+    {
+      "path": "security/selinux/nlmsgtab.c",
+      "sha256": "1f5474dde3e478334f15c5ef063e201032aaee7656bee67edd24895666765548"
+    },
+    {
+      "path": "security/selinux/ss/policydb.c",
+      "sha256": "23b89cf6dd05eab9ea4a851c468f0b975b3a52c11503dc97cdebfed1b41231f4"
+    },
+    {
+      "path": "security/selinux/ss/services.c",
+      "sha256": "728e8ed5fc0b98f4a2f3ea761291d45445f463bdc47600b3d11ad04c24650b13"
+    },
+    {
+      "path": "tools/izumi/test_android11_interfaces.py",
+      "sha256": "81dbedff47581db636ff1b1731b9dafc661f9217c0a12b78e6027e359a662815"
+    }
+  ]
+}

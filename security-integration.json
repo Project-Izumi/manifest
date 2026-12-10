@@ -9952,6 +9952,406 @@
       "validation": "Full ROM build passed; ARM kernel contains sys_getrandom and syscall 384 wiring; existing seccomp permits syscall; hardware RNG/boot behavior remains untested",
       "classification": "Legacy kernel compatibility and entropy initialization; not a CVE coverage claim",
       "adaptation": "Clean ARM syscall wiring backport"
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "450e725df1e39c2fe085e5e499d3a187773467e5",
+      "izumi_commit": "8fa77c289e86ada4d0a38f2fa90a913b83c437b9",
+      "description": "vfs: allow fstat on O_PATH descriptors",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "58319057b7847667f0c9585b9de0e8932b0fdb08",
+      "izumi_commit": "fe2aeef6f2accd14f7533e5319938547535ea0bb",
+      "description": "UPSTREAM: capabilities: ambient capabilities",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "6d6f3328422a3bc56b0d8dd026a5de845d2abfa7",
+      "izumi_commit": "828c95d8def9f7599707579c0173df7f89b0bc59",
+      "description": "BACKPORT: commoncap: don't alloc the credential unless needed in cap_task_prctl",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "3fee5f5ce1dcfa11415e85565994c7ef8c942014",
+      "izumi_commit": "ef008d025e370cd6c5303b8ebc8a3fe47e483c96",
+      "description": "CAPABILITIES: remove undefined caps from all processes",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "08b01e731ead41e14f1380c0143666d35947e232",
+      "izumi_commit": "e3fb26c0b4e48cda923220e23f817b6a60595cc6",
+      "description": "PM: Rename CAP_EPOLLWAKEUP to CAP_BLOCK_SUSPEND",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "04443ac48158d34234c8a303ffc905c6bcd8a69e",
+      "izumi_commit": "e2beb0b458be418d8503bb4e2432e0c13aee4119",
+      "description": "selinux: Remove unused permission definitions",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "774e8411958080dd90650a591e75822573702132",
+      "izumi_commit": "77f50a9e7c35ca9abf14c606fdd2e4c200e5864a",
+      "description": "selinux: update netlink socket classes",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "53c3c418854d4c619be5d15bce85376b96142ff4",
+      "izumi_commit": "333ed974903bcc5cb72cf8d40d6e9b136a074a8f",
+      "description": "selinux: fix off-by-one in setprocattr",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "76fa55f34f9b1fc5f931e500a2d388a29f802c0d",
+      "izumi_commit": "2c8935a926240a56f43064c382303b537a70d979",
+      "description": "selinux: skip bounded transition processing if the policy isn't loaded",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "85d755e64de17291bd9c847bbb131140e662d9b0",
+      "izumi_commit": "f98c8e3f11b1ef8f32ce525291a5122a7c61855c",
+      "description": "selinux: ensure the context is NUL terminated in security_context_to_sid_core()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "abb198f4c916f4193baacfa6c78c33ea3bc45562",
+      "izumi_commit": "f77fad01f4c55f0677f9c7e52c13afb9b645f1b8",
+      "description": "selinux: check for address length in selinux_socket_bind()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "a25c1762fd9c40b545bc92c806f511b4caa5498d",
+      "izumi_commit": "6420c27cc2f311d16eb320a2095377929d9ae162",
+      "description": "selinux: KASAN: slab-out-of-bounds in xattr_getsecurity",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "46926150f53dad6dd95a83e783acbf26c2717475",
+      "izumi_commit": "f534adb4d480ea17917e447ac1d4245eb8f95e68",
+      "description": "selinux: fix GPF on invalid policy",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "580c57f1076872ebc2427f898b927944ce170f2d",
+      "izumi_commit": "bceaea0cf33b333a9bac07510fee2c8862b7fb7a",
+      "description": "UPSTREAM: seccomp: cap SECCOMP_RET_ERRNO data to MAX_ERRNO",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "f9953176e050c24bbd87a5e6f25c0a7540e6a020",
+      "izumi_commit": "6be50b8c69aaae213e98f797dd43d34d4f26b889",
+      "description": "UPSTREAM: seccomp: always propagate NO_NEW_PRIVS on tsync",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "87dee4dda984d91d78de9bbd6111fa0c28a95c92",
+      "izumi_commit": "bc51c1a554fb5962c7c5e329f5ef9877f562625c",
+      "description": "ashmem: use vfs_llseek()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "6c8d409129bbebe36cde9f8e511011756216163a",
+      "izumi_commit": "d3c148b2fbddf0ad474656917da03142c4880507",
+      "description": "staging: android: ashmem: lseek failed due to no FMODE_LSEEK.",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "2a508d59671fa82c0e6cb0ae3bccaae5b978c8a4",
+      "izumi_commit": "2013f435dc95ed55ded7e53d5a0a5ec3d1430213",
+      "description": "staging: android: ashmem: Fix lockdep issue during llseek",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "c7b1b0884a8509a15277cfa9e557ae9758745fe6",
+      "izumi_commit": "f4d70e367055a156bb509da46bbdccf6ef4e46fe",
+      "description": "BACKPORT: futex: Prevent overflow by strengthen input validation",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "8d9e561374d7e2c2f582e4277827629353988ec2",
+      "izumi_commit": "1ff112ce8707afea5d3fc606935212e08087d8cb",
+      "description": "futex: Ensure that futex address is aligned in handle_futex_death()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "9dc9acc6b6d13efca364f8967e9a6f5045619131",
+      "izumi_commit": "d5a6b1fa5e6cfe9516ef21336f50e963fbc3c48d",
+      "description": "futex: Move futex_init() to core_initcall",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "167e3b8469a3987bdc5627b99cf5695c59ecf6d7",
+      "izumi_commit": "ca9e3411dbe4addfe5cfa6977e5135b540351d81",
+      "description": "futex: Replace barrier() in unqueue_me() with READ_ONCE()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "1e38da300e1e395a15048b0af1e5305bd91402f6",
+      "izumi_commit": "a848516db526ee6b2b825a7dfec4ea13aac60233",
+      "description": "UPSTREAM: timerfd: Protect the might cancel mechanism proper",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "68baa40362d9b757b6d35dae930d63a6d2c29f47",
+      "izumi_commit": "c85f2a21ecf96426394802facbab36951334669a",
+      "description": "net: Set sk_prot_creator when cloning sockets to the right proto",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "9bc1f89d012de9738ee38ec5b9b9d685d0ff2f0e",
+      "izumi_commit": "6bfd114f02f9182ea62cdc6019e965d8d7e47630",
+      "description": "net: socket: fix recvmmsg not returning error from sock_error",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "9d019d2af6856213e90b7c6da3042d59dcb93caa",
+      "izumi_commit": "008b626ae352e78dfffb408a885d017c51dcf447",
+      "description": "sock-diag: Report shutdown for inet and unix sockets (v2)",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "0155d4d40c081c2e10cf23ee9aeabd63f7a58c34",
+      "izumi_commit": "a18a03623a1088fc6f06b2e64ba2135fbc7fb8ec",
+      "description": "net: diag: support SOCK_DESTROY for UDP sockets",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "d2dccdfd44e9c6c9ced591ef4d539256664a9d2b",
+      "izumi_commit": "53d7790692b41894468a1875a21e2f24a714f7de",
+      "description": "rcu: Avoid invoking RCU core on offline CPUs",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "4435174cc4ac7de17c670c15dc618ccb52aa006c",
+      "izumi_commit": "73f69718106cb587feaa2a02ccd9f6f6533c88b4",
+      "description": "locking/rtmutex: Prevent dequeue vs. unlock race",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "f6b2740c8fb612ada5bf902ec48ae4602bfd7adc",
+      "izumi_commit": "33e3590d8926f1b6cfb13fc953e625f863c22837",
+      "description": "locking/rtmutex: Use READ_ONCE() in rt_mutex_owner()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "5ee8c86aa34c92ebf1b3bc424fd81865bdfd2292",
+      "izumi_commit": "369d57c8d46b9519ad0a5055475767d9f3f9bdfc",
+      "description": "vmpressure: change vmpressure::sr_lock to spinlock",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "5a6f84b26ddb7722015bbd48dbc43964cfb66829",
+      "izumi_commit": "121caea3678b194c8825e018d1e17326db93fa73",
+      "description": "vmpressure: do not check for pending work to prevent from new work",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "02f7c12b88a1eb1727f94ac536f09848dfc8f596",
+      "izumi_commit": "0646a8d00bbb97f6c59ab97dcc4aca6d79dd754f",
+      "description": "mm/vmpressure.c: fix race in vmpressure_work_fn()",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "003d9b476b32de7c0ee3a4d84d7adafaeb374728",
+      "izumi_commit": "78ee03e5e5274d7b8106f36efd7ee10d5ae6e8b4",
+      "description": "net: accept Android 11 UID range routing attributes on d2",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable but requiring adaptation",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "ac980a6944961ecec8a311e0858b7c36bc555e92",
+      "izumi_commit": "8e0877dd525b090dd4d9c1096dd0b7d2ad9cd8fa",
+      "description": "d2: enable netd socket diagnostics and controlled socket destruction",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable but requiring adaptation",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "8cdc4e6aaf9297109c1fe61d0fdadf3dd6af259d",
+      "izumi_commit": "9df1a1f2fef59866ef3baff71a9865221aebb755",
+      "description": "netfilter: remove ip_queue support",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "9c87da1431ab21d38d47cd137bb4a97dd6f50d3a",
+      "izumi_commit": "9daa8f065a19db73b0bcf7664af7f612ee530b10",
+      "description": "Provide a function to create a NUL-terminated string from unterminated data",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "2b79db9dfef4c06fa0e60fd54a9455fc4eeabad7",
+      "izumi_commit": "e89a6c4c14fbc30f0550f015573e0e8ecf5af7fd",
+      "description": "vfs: don't do RCU lookup of empty pathnames",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "ba6e03f1c2f542aa4bd3f2f205bfc4b5b6a523d9",
+      "izumi_commit": "555b4d016916d9319fe2f8603232ac325ea8503b",
+      "description": "netlink: validate addr_len on bind",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "dc7cee84e115c08b03bd274490587e19643b9416",
+      "izumi_commit": "ccec002810223a445325644183cd8a2dc9c0e495",
+      "description": "netlink: Queue the kernel socket after setting the flag",
+      "classification": "Compatibility/correctness/security dependency; not a complete CVE or SPL coverage claim",
+      "adaptation": "applicable and missing",
+      "validation": "Full ARM ROM build 22 passed; actual kernel mirror verified; host interface and static policy/ABI tests passed; package CRC/signature/partition limits passed. Hardware pending."
     }
   ],
   "reported_spl_changed": false,
@@ -11306,6 +11706,14 @@
       "sha256": "52fbf65d0bd18ae70056911c81668b45589103c183069cc649021344a2428ab9",
       "evidence": "rom-install-fix2-audit.json; updater-enosys-validation.json; INSTALLER-GETENTROPY-FIX.txt",
       "hardware_validated": false
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "JF generic Android 11 compatibility audit and first-stage O_PATH discovery fix",
+      "result": "Build 22 passed. Host ASan/UBSan interface tests and actual policy/UID ABI checks passed. ZIP CRC/signature and capacities verified; only boot.img changed from install-fix2; TAR matches that boot image. Hardware pending.",
+      "evidence": "JF-ANDROID11-COMPATIBILITY.txt; jf-android11-compat-audit.json; android11-interface-regression.txt; kernel-policy-map-check.txt",
+      "hardware_validated": false,
+      "sha256": "018ead6fc9d4ddf5a8c50db1a4b64180536d6a838c8659a65b713f4bb372d8d1"
     }
   ]
 }

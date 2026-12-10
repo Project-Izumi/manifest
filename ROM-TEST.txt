@@ -4,14 +4,18 @@ Project Izumi d2vzw — ROM test using official TWRP
 Recovery development is deferred at the owner's request. Use the known-working
 official TWRP 3.6.2_9-0. No Izumi recovery test is required to install this ROM.
 
-ROM: Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip
-Size: 629,043,115 bytes
-SHA256: 52fbf65d0bd18ae70056911c81668b45589103c183069cc649021344a2428ab9
+ROM: Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-boot-fix3.zip
+Size: 629,044,871 bytes
+SHA256: 018ead6fc9d4ddf5a8c50db1a4b64180536d6a838c8659a65b713f4bb372d8d1
 
-This build retains the SDCC regulator fix, adds upstream kernel getrandom
-backports, and fixes the installer libc ENOSYS abort under official TWRP. The
-later recovery reboot has not been diagnosed and does not establish whether
-this ROM will boot. Android functionality remains untested.
+If install-fix2 is still installed, use BOOT-FIX3-TEST.txt instead: the boot-only
+Odin TAR applies all changes without another sideload or wipe.
+
+This candidate fixes O_PATH/fstat platform-device discovery and includes the
+reviewed generic jf Android 11 compatibility backports. It retains the SDCC
+regulator and installer/getrandom fixes. install-fix2 reached first-stage init
+but failed to find the system by-name link and requested a bootloader reboot.
+boot-fix3 still requires hardware testing; recovery remains deferred.
 
 The ZIP directly writes only system and boot, contains no recovery or firmware
 payload, and does not replace TWRP. Keep unlocked I535VRALE6 and I535VRBMF1 modem.
@@ -22,7 +26,7 @@ Keep a matching Boot/System/Data backup and important files on external SD/PC.
 Preserve existing EFS/NV backups; this test does not require restoring them.
 Confirm official TWRP mounts internal storage and external SD and has working ADB.
 In Windows Command Prompt, verify the downloaded ZIP:
-  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip SHA256
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-boot-fix3.zip SHA256
 
 2. Install from official TWRP
 Use Advanced Wipe: System, Data, Cache and Dalvik/ART Cache ONLY. This removes
@@ -30,7 +34,7 @@ the old OS and application data. Keep Internal Storage, Micro SDcard and all
 firmware/EFS/NV partitions untouched. Do not Format Data to bypass a mount error.
 
 Install the ZIP from external SD, or select ADB Sideload and run:
-  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-boot-fix3.zip
 Save the installation log before reboot:
   adb pull /tmp/recovery.log izumi-rom-install.log
 If installation fails, stop and keep the log; do not reboot into an incomplete OS.

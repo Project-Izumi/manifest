@@ -1,3 +1,8 @@
+CURRENT CHECKPOINT (2026-12-10): use BOOT-FIX3-TEST.txt for the installed
+install-fix2 ROM, or ROM-TEST.txt for fresh installation. Recovery engineering
+is deferred after failed hardware tests; retain official TWRP 3.6.2_9-0.
+The original combined-test procedure below is historical and superseded.
+
 CURRENT PLAN: use official TWRP and follow ROM-TEST.txt. Izumi recovery work
 is deferred at the owner's request; recovery experiments below are historical.
 

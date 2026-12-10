@@ -1,0 +1,778 @@
+{
+  "target": "d2vzw",
+  "scope": "targeted generic Android 11 compatibility and adjacent correctness/security dependencies; not exhaustive kernel CVE certification",
+  "reference_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+  "reference_head": "5db762d02710cb2661ea3bb0cd004855212f8138",
+  "comparison_snapshots": {
+    "origin/lineage-17.1": "d0c93256fc0afce848cbf1c6a5424a4b587bae3c",
+    "origin/cm-14.1": "9471a13fc39d70b4a56b274a3097f5e98d793f6b",
+    "306346d9^": "ff3d7a4e8edc9b8acc9382de1f194a9799f6f54f"
+  },
+  "history_note": "2694 available lineage-18.1 history entries screened. Shallow histories: comparison is pinned tree-to-tree diff, not a claimed complete merge-base range. cm-14.1 tip includes a 2026 compiler fix despite representing the older Android platform. lineage-17.1 tip is dated 2021-04-20; pre-Binder-import snapshot is 2020-11-04.",
+  "initial_d2_head": "8fa77c289e86ada4d0a38f2fa90a913b83c437b9",
+  "integrated_d2_head": "b41c2dae7f17d8d16e9aea23b2b2b3f12eede2c3",
+  "decisions": [
+    {
+      "subject": "UPSTREAM: capabilities: ambient capabilities",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "58319057b7847667f0c9585b9de0e8932b0fdb08",
+      "izumi_commit": "fe2aeef6f2accd14f7533e5319938547535ea0bb",
+      "changed_files": [
+        "fs/proc/array.c",
+        "include/linux/cred.h",
+        "include/linux/prctl.h",
+        "security/commoncap.c",
+        "security/keys/process_keys.c"
+      ]
+    },
+    {
+      "subject": "BACKPORT: commoncap: don't alloc the credential unless needed in cap_task_prctl",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "6d6f3328422a3bc56b0d8dd026a5de845d2abfa7",
+      "izumi_commit": "828c95d8def9f7599707579c0173df7f89b0bc59",
+      "changed_files": [
+        "security/commoncap.c"
+      ]
+    },
+    {
+      "subject": "CAPABILITIES: remove undefined caps from all processes",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "3fee5f5ce1dcfa11415e85565994c7ef8c942014",
+      "izumi_commit": "ef008d025e370cd6c5303b8ebc8a3fe47e483c96",
+      "changed_files": [
+        "fs/proc/array.c",
+        "include/linux/capability.h",
+        "kernel/auditsc.c",
+        "kernel/capability.c",
+        "security/commoncap.c"
+      ]
+    },
+    {
+      "subject": "PM: Rename CAP_EPOLLWAKEUP to CAP_BLOCK_SUSPEND",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "configuration",
+      "upstream_commit": "08b01e731ead41e14f1380c0143666d35947e232",
+      "izumi_commit": "e3fb26c0b4e48cda923220e23f817b6a60595cc6",
+      "changed_files": [
+        "fs/eventpoll.c",
+        "include/linux/capability.h",
+        "include/linux/eventpoll.h"
+      ]
+    },
+    {
+      "subject": "selinux: Remove unused permission definitions",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "04443ac48158d34234c8a303ffc905c6bcd8a69e",
+      "izumi_commit": "e2beb0b458be418d8503bb4e2432e0c13aee4119",
+      "changed_files": [
+        "security/selinux/include/classmap.h"
+      ]
+    },
+    {
+      "subject": "selinux: update netlink socket classes",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "774e8411958080dd90650a591e75822573702132",
+      "izumi_commit": "77f50a9e7c35ca9abf14c606fdd2e4c200e5864a",
+      "changed_files": [
+        "security/selinux/hooks.c",
+        "security/selinux/include/classmap.h"
+      ]
+    },
+    {
+      "subject": "selinux: fix off-by-one in setprocattr",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "53c3c418854d4c619be5d15bce85376b96142ff4",
+      "izumi_commit": "333ed974903bcc5cb72cf8d40d6e9b136a074a8f",
+      "changed_files": [
+        "security/selinux/hooks.c"
+      ]
+    },
+    {
+      "subject": "selinux: skip bounded transition processing if the policy isn't loaded",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "76fa55f34f9b1fc5f931e500a2d388a29f802c0d",
+      "izumi_commit": "2c8935a926240a56f43064c382303b537a70d979",
+      "changed_files": [
+        "security/selinux/ss/services.c"
+      ]
+    },
+    {
+      "subject": "selinux: ensure the context is NUL terminated in security_context_to_sid_core()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "85d755e64de17291bd9c847bbb131140e662d9b0",
+      "izumi_commit": "f98c8e3f11b1ef8f32ce525291a5122a7c61855c",
+      "changed_files": [
+        "security/selinux/ss/services.c"
+      ]
+    },
+    {
+      "subject": "selinux: check for address length in selinux_socket_bind()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "abb198f4c916f4193baacfa6c78c33ea3bc45562",
+      "izumi_commit": "f77fad01f4c55f0677f9c7e52c13afb9b645f1b8",
+      "changed_files": [
+        "security/selinux/hooks.c"
+      ]
+    },
+    {
+      "subject": "selinux: KASAN: slab-out-of-bounds in xattr_getsecurity",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "a25c1762fd9c40b545bc92c806f511b4caa5498d",
+      "izumi_commit": "6420c27cc2f311d16eb320a2095377929d9ae162",
+      "changed_files": [
+        "security/selinux/ss/services.c"
+      ]
+    },
+    {
+      "subject": "selinux: fix GPF on invalid policy",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "46926150f53dad6dd95a83e783acbf26c2717475",
+      "izumi_commit": "f534adb4d480ea17917e447ac1d4245eb8f95e68",
+      "changed_files": [
+        "security/selinux/ss/policydb.c"
+      ]
+    },
+    {
+      "subject": "UPSTREAM: seccomp: cap SECCOMP_RET_ERRNO data to MAX_ERRNO",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "580c57f1076872ebc2427f898b927944ce170f2d",
+      "izumi_commit": "bceaea0cf33b333a9bac07510fee2c8862b7fb7a",
+      "changed_files": [
+        "kernel/seccomp.c"
+      ]
+    },
+    {
+      "subject": "UPSTREAM: seccomp: always propagate NO_NEW_PRIVS on tsync",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "f9953176e050c24bbd87a5e6f25c0a7540e6a020",
+      "izumi_commit": "6be50b8c69aaae213e98f797dd43d34d4f26b889",
+      "changed_files": [
+        "kernel/seccomp.c"
+      ]
+    },
+    {
+      "subject": "ashmem: use vfs_llseek()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "87dee4dda984d91d78de9bbd6111fa0c28a95c92",
+      "izumi_commit": "bc51c1a554fb5962c7c5e329f5ef9877f562625c",
+      "changed_files": [
+        "drivers/staging/android/ashmem.c"
+      ]
+    },
+    {
+      "subject": "staging: android: ashmem: lseek failed due to no FMODE_LSEEK.",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "6c8d409129bbebe36cde9f8e511011756216163a",
+      "izumi_commit": "d3c148b2fbddf0ad474656917da03142c4880507",
+      "changed_files": [
+        "drivers/staging/android/ashmem.c"
+      ]
+    },
+    {
+      "subject": "staging: android: ashmem: Fix lockdep issue during llseek",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "2a508d59671fa82c0e6cb0ae3bccaae5b978c8a4",
+      "izumi_commit": "2013f435dc95ed55ded7e53d5a0a5ec3d1430213",
+      "changed_files": [
+        "drivers/staging/android/ashmem.c"
+      ]
+    },
+    {
+      "subject": "BACKPORT: futex: Prevent overflow by strengthen input validation",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "c7b1b0884a8509a15277cfa9e557ae9758745fe6",
+      "izumi_commit": "f4d70e367055a156bb509da46bbdccf6ef4e46fe",
+      "changed_files": [
+        "kernel/futex.c"
+      ]
+    },
+    {
+      "subject": "futex: Ensure that futex address is aligned in handle_futex_death()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "8d9e561374d7e2c2f582e4277827629353988ec2",
+      "izumi_commit": "1ff112ce8707afea5d3fc606935212e08087d8cb",
+      "changed_files": [
+        "kernel/futex.c"
+      ]
+    },
+    {
+      "subject": "futex: Move futex_init() to core_initcall",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "9dc9acc6b6d13efca364f8967e9a6f5045619131",
+      "izumi_commit": "d5a6b1fa5e6cfe9516ef21336f50e963fbc3c48d",
+      "changed_files": [
+        "kernel/futex.c"
+      ]
+    },
+    {
+      "subject": "futex: Replace barrier() in unqueue_me() with READ_ONCE()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "167e3b8469a3987bdc5627b99cf5695c59ecf6d7",
+      "izumi_commit": "ca9e3411dbe4addfe5cfa6977e5135b540351d81",
+      "changed_files": [
+        "kernel/futex.c"
+      ]
+    },
+    {
+      "subject": "UPSTREAM: timerfd: Protect the might cancel mechanism proper",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "1e38da300e1e395a15048b0af1e5305bd91402f6",
+      "izumi_commit": "a848516db526ee6b2b825a7dfec4ea13aac60233",
+      "changed_files": [
+        "fs/timerfd.c"
+      ]
+    },
+    {
+      "subject": "net: Set sk_prot_creator when cloning sockets to the right proto",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "68baa40362d9b757b6d35dae930d63a6d2c29f47",
+      "izumi_commit": "c85f2a21ecf96426394802facbab36951334669a",
+      "changed_files": [
+        "net/core/sock.c"
+      ]
+    },
+    {
+      "subject": "net: socket: fix recvmmsg not returning error from sock_error",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "9bc1f89d012de9738ee38ec5b9b9d685d0ff2f0e",
+      "izumi_commit": "6bfd114f02f9182ea62cdc6019e965d8d7e47630",
+      "changed_files": [
+        "net/socket.c"
+      ]
+    },
+    {
+      "subject": "sock-diag: Report shutdown for inet and unix sockets (v2)",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "9d019d2af6856213e90b7c6da3042d59dcb93caa",
+      "izumi_commit": "008b626ae352e78dfffb408a885d017c51dcf447",
+      "changed_files": [
+        "include/linux/inet_diag.h",
+        "include/linux/unix_diag.h",
+        "net/ipv4/inet_diag.c",
+        "net/unix/diag.c"
+      ]
+    },
+    {
+      "subject": "net: diag: support SOCK_DESTROY for UDP sockets",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "0155d4d40c081c2e10cf23ee9aeabd63f7a58c34",
+      "izumi_commit": "a18a03623a1088fc6f06b2e64ba2135fbc7fb8ec",
+      "changed_files": [
+        "include/net/udp.h",
+        "net/ipv4/udp.c",
+        "net/ipv4/udp_diag.c",
+        "net/ipv6/udp.c"
+      ]
+    },
+    {
+      "subject": "rcu: Avoid invoking RCU core on offline CPUs",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "d2dccdfd44e9c6c9ced591ef4d539256664a9d2b",
+      "izumi_commit": "53d7790692b41894468a1875a21e2f24a714f7de",
+      "changed_files": [
+        "kernel/rcutree.c"
+      ]
+    },
+    {
+      "subject": "locking/rtmutex: Prevent dequeue vs. unlock race",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "4435174cc4ac7de17c670c15dc618ccb52aa006c",
+      "izumi_commit": "73f69718106cb587feaa2a02ccd9f6f6533c88b4",
+      "changed_files": [
+        "kernel/rtmutex.c"
+      ]
+    },
+    {
+      "subject": "locking/rtmutex: Use READ_ONCE() in rt_mutex_owner()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "synchronization and timers",
+      "upstream_commit": "f6b2740c8fb612ada5bf902ec48ae4602bfd7adc",
+      "izumi_commit": "33e3590d8926f1b6cfb13fc953e625f863c22837",
+      "changed_files": [
+        "kernel/rtmutex_common.h"
+      ]
+    },
+    {
+      "subject": "vmpressure: change vmpressure::sr_lock to spinlock",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "5ee8c86aa34c92ebf1b3bc424fd81865bdfd2292",
+      "izumi_commit": "369d57c8d46b9519ad0a5055475767d9f3f9bdfc",
+      "changed_files": [
+        "include/linux/vmpressure.h",
+        "mm/vmpressure.c"
+      ]
+    },
+    {
+      "subject": "vmpressure: do not check for pending work to prevent from new work",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "5a6f84b26ddb7722015bbd48dbc43964cfb66829",
+      "izumi_commit": "121caea3678b194c8825e018d1e17326db93fa73",
+      "changed_files": [
+        "mm/vmpressure.c"
+      ]
+    },
+    {
+      "subject": "mm/vmpressure.c: fix race in vmpressure_work_fn()",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "02f7c12b88a1eb1727f94ac536f09848dfc8f596",
+      "izumi_commit": "0646a8d00bbb97f6c59ab97dcc4aca6d79dd754f",
+      "changed_files": [
+        "mm/vmpressure.c"
+      ]
+    },
+    {
+      "subject": "net: accept Android 11 UID range routing attributes on d2",
+      "classification": "applicable but requiring adaptation",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "003d9b476b32de7c0ee3a4d84d7adafaeb374728",
+      "izumi_commit": "78ee03e5e5274d7b8106f36efd7ee10d5ae6e8b4",
+      "changed_files": [
+        "include/linux/fib_rules.h",
+        "include/net/fib_rules.h",
+        "net/core/fib_rules.c"
+      ]
+    },
+    {
+      "subject": "d2: enable netd socket diagnostics and controlled socket destruction",
+      "classification": "applicable but requiring adaptation",
+      "action": "integrated",
+      "group": "configuration",
+      "upstream_commit": "ac980a6944961ecec8a311e0858b7c36bc555e92",
+      "izumi_commit": "8e0877dd525b090dd4d9c1096dd0b7d2ad9cd8fa",
+      "changed_files": [
+        "arch/arm/configs/lineageos_d2_defconfig"
+      ]
+    },
+    {
+      "subject": "netfilter: remove ip_queue support",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "security and service credentials",
+      "upstream_commit": "8cdc4e6aaf9297109c1fe61d0fdadf3dd6af259d",
+      "izumi_commit": "9df1a1f2fef59866ef3baff71a9865221aebb755",
+      "changed_files": [
+        "Documentation/ABI/removed/ip_queue",
+        "include/linux/netfilter_ipv4/Kbuild",
+        "include/linux/netfilter_ipv4/ip_queue.h",
+        "include/linux/netlink.h",
+        "net/ipv4/netfilter/Kconfig",
+        "net/ipv4/netfilter/Makefile",
+        "net/ipv4/netfilter/ip_queue.c",
+        "net/ipv6/netfilter/Kconfig",
+        "net/ipv6/netfilter/Makefile",
+        "net/ipv6/netfilter/ip6_queue.c",
+        "security/selinux/nlmsgtab.c"
+      ]
+    },
+    {
+      "subject": "Provide a function to create a NUL-terminated string from unterminated data",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "memory and allocation helpers",
+      "upstream_commit": "9c87da1431ab21d38d47cd137bb4a97dd6f50d3a",
+      "izumi_commit": "9daa8f065a19db73b0bcf7664af7f612ee530b10",
+      "changed_files": [
+        "include/linux/string.h",
+        "mm/util.c"
+      ]
+    },
+    {
+      "subject": "vfs: don't do RCU lookup of empty pathnames",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "VFS semantics",
+      "upstream_commit": "2b79db9dfef4c06fa0e60fd54a9455fc4eeabad7",
+      "izumi_commit": "e89a6c4c14fbc30f0550f015573e0e8ecf5af7fd",
+      "changed_files": [
+        "fs/namei.c"
+      ]
+    },
+    {
+      "subject": "netlink: validate addr_len on bind",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "ba6e03f1c2f542aa4bd3f2f205bfc4b5b6a523d9",
+      "izumi_commit": "555b4d016916d9319fe2f8603232ac325ea8503b",
+      "changed_files": [
+        "net/netlink/af_netlink.c"
+      ]
+    },
+    {
+      "subject": "netlink: Queue the kernel socket after setting the flag",
+      "classification": "applicable and missing",
+      "action": "integrated",
+      "group": "network interfaces",
+      "upstream_commit": "dc7cee84e115c08b03bd274490587e19643b9416",
+      "izumi_commit": "ccec002810223a445325644183cd8a2dc9c0e495",
+      "changed_files": [
+        "net/netlink/af_netlink.c"
+      ]
+    },
+    {
+      "upstream_commits": [
+        "450e725df1e39c2fe085e5e499d3a187773467e5"
+      ],
+      "subjects": [
+        "vfs: make O_PATH file descriptors usable for 'fstat()'"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "Current first-stage fix changes vfs_fstat to fget_raw_light so O_PATH descriptors work with Bionic realpath.",
+      "evidence": "fs/stat.c; host first-stage-realpath regression; owner mmcblk0p14 uevent"
+    },
+    {
+      "upstream_commits": [
+        "306346d919bce723803046730eb6cc7322a86a7f",
+        "6b7338caa7cd9a183cac6b5c2158ed29e199b68f",
+        "d61c374de9b4694ccd160c0c3b4d3697eec6ef0d"
+      ],
+      "subjects": [
+        "binder: Import from aosp-common/android-4.19-q",
+        "binder: Make modifications for building with 3.4 kernel",
+        "binder/lmk: Remove count/scan API usage"
+      ],
+      "classification": "already present",
+      "action": "retained with existing d2 adaptations",
+      "reason": "Binder android-4.19-q snapshot already imported; old shrinker API, global UID and fd lifetime helpers adapted in prior commits.",
+      "evidence": "drivers/android; 7226481da, 016450ca0, 3f6aa10a7; previous Binder build records"
+    },
+    {
+      "upstream_commits": [
+        "e0b68828349ba9e542b0623682cb414a3b613bb9",
+        "c1e1c12f8d3748e69e29a5f695ab963e3abcb8b3"
+      ],
+      "subjects": [
+        "BACKPORT: ARM: 8091/2: add get_user() support for 8 byte types",
+        "BACKPORT: partial: mm, oom_reaper: do not mmput synchronously from the oom reaper context"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "ARM 8-byte get_user and asynchronous mmput prerequisites were integrated with Binder.",
+      "evidence": "daf64ea63, ff778d126"
+    },
+    {
+      "upstream_commits": [
+        "4dc3c1523b9d668e3e633403be66048f418857ed",
+        "9dcede8b81b5a8a18db91424b0ff902724d1209b",
+        "a559847f65621b5b23e9df344882719cb528b168"
+      ],
+      "subjects": [
+        "BACKPORT: ARM: wire up getrandom syscall",
+        "BACKPORT: random: Wake up all getrandom(2) callers when pool is ready",
+        "BACKPORT: random: introduce getrandom(2) system call"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "getrandom implementation, all-waiter wakeup and ARM syscall 384 are in install-fix2.",
+      "evidence": "6c77cbcf6, 4bb6983cb, d95fbdce1; prior updater ENOSYS regression"
+    },
+    {
+      "upstream_commits": [
+        "570aa968a6a8c5817f1385f2b2e9e3b58ffd88df",
+        "5a57aba37eafa34bec7ff67e7254ace5d675951b"
+      ],
+      "subjects": [
+        "staging: android: ashmem: fix a race condition in ASHMEM_SET_SIZE ioctl",
+        "staging: android: ashmem: Fix mmap size validation"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "Ashmem SET_SIZE serialization and mapping bounds fixes predate this audit.",
+      "evidence": "024c8e6b0, b83262ec1; reverse-patch evidence"
+    },
+    {
+      "upstream_commits": [
+        "e3cca6c991e97070432fb12a7f416be318ffa808"
+      ],
+      "subjects": [
+        "selinux: enable genfscon labeling for sysfs and pstore files"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "sysfs/pstore genfscon labeling already exists; do not replace it with broader access.",
+      "evidence": "security/selinux/hooks.c; reverse-patch evidence"
+    },
+    {
+      "upstream_commits": [
+        "b801313035079d5b3091c715919389df5170d5ae",
+        "bea17c4e2e2ecd9fb6905011ff718f479a93a27f"
+      ],
+      "subjects": [
+        "net: diag: Support destroying TCP sockets.",
+        "net: diag: Support SOCK_DESTROY for inet sockets."
+      ],
+      "classification": "already present",
+      "action": "enabled in this audit",
+      "reason": "TCP socket destroy and core permission checks exist; configuration previously disabled them. UDP support added separately.",
+      "evidence": "net/core/sock_diag.c CAP_NET_ADMIN; nlmsgtab SOCK_DESTROY_BACKPORT => nlmsg_write; INET_DIAG_DESTROY=y"
+    },
+    {
+      "upstream_commits": [
+        "3ca4e524d1b5ff20ed1ece7e14fa76b9fabac35b",
+        "7c4977cb11bf55b22ffc39096ade2bcc47d7eb06"
+      ],
+      "subjects": [
+        "timerfd: support CLOCK_BOOTTIME clock",
+        "timerfd: add alarm timers"
+      ],
+      "classification": "already present",
+      "action": "retained",
+      "reason": "CLOCK_BOOTTIME and alarm timer support already exists in d2.",
+      "evidence": "fs/timerfd.c handles BOOTTIME/REALTIME_ALARM/BOOTTIME_ALARM"
+    },
+    {
+      "upstream_commits": [
+        "b4266fa8c446f2862874136c02151acedcfabe24"
+      ],
+      "subjects": [
+        "Add define for O_TMPFILE"
+      ],
+      "classification": "already present",
+      "action": "retain fallback",
+      "reason": "O_TMPFILE constant is present, not a claim of filesystem implementation. Bionic tmpfile falls back to legacy creation on failure.",
+      "evidence": "f94e64240; bionic/libc/bionic/tmpfile.cpp __tmpfile_dir"
+    },
+    {
+      "upstream_commits": [
+        "36ecd36293dcb42084a0c7951c6ddeb54076617e",
+        "a61e59d3e40b76c80c3fb16fc7fbbf0efb81445e",
+        "a29b22a2550e087e3023a8ac79d2aeb8fe7fd81d",
+        "36e2ccc8486b47516aadf5c2b7a855769432c57b",
+        "35c28b58b89c17b52d77702a4e4a6f5f6d128d79",
+        "a26e08cc5df0da24fed33a94edfa87a7eb8bc50f",
+        "eaf9251f6423210ca50a535e2c0d9371d1b984c8"
+      ],
+      "subjects": [
+        "shm: add sealing API",
+        "shm: add memfd_create() syscall",
+        "ARM: wire up memfd_create syscall",
+        "shm: wait for pins to be released when sealing",
+        "memfd: Fix locking when tagging pins",
+        "memfd: Use radix_tree_deref_slot_protected to avoid the warning.",
+        "BACKPORT: mm: Add an F_SEAL_FUTURE_WRITE seal to memfd"
+      ],
+      "classification": "applicable but requiring adaptation",
+      "action": "deferred optional feature; no pretend syscall",
+      "reason": "Memfd needs the S4 tmpfs fallocate/seek/radix-tree and sealing/pin-accounting series. Prior clean trial documented missing prerequisites. Do not import partial sealing or advertise TARGET_HAS_MEMFD_BACKPORT. libcutils checks vendor compatibility and sys.use_memfd (default false), then syscall/seal availability; existing ashmem remains supported.",
+      "evidence": "KERNEL-BRINGUP.txt; system/core/libcutils/ashmem-dev.cpp lines 92-175"
+    },
+    {
+      "upstream_commits": [
+        "4816f874beb3bafca0f553109aa9ba0be99a6470",
+        "4524f5871ba586ce353f0a7118b9416e7f076eba",
+        "dc217c85e13e701ca1ee844aee398e5b44c9d3d0"
+      ],
+      "subjects": [
+        "CHROMIUM: module: add syscall to load module from fd",
+        "CHROMIUM: finit_module: add syscall to asm-generic",
+        "CHROMIUM: finit_module: add syscall to ARM"
+      ],
+      "classification": "applicable but requiring adaptation",
+      "action": "deferred; no installed kernel modules",
+      "reason": "The jf finit_module backport exposes an older two-argument ABI and touches the full module loader; upstream flags and loader validation need a separate coherent port. Current ROM ships no .ko files and retains built-in S3 drivers, so libmodprobe is not required for this boot configuration.",
+      "evidence": "arch/arm/kernel/calls.S; kernel/module.c; system/core/libmodprobe/libmodprobe_ext.cpp; system image .ko inventory empty"
+    },
+    {
+      "upstream_commits": [
+        "7619386869469b7046b9997aa7a1da78c823c911"
+      ],
+      "subjects": [
+        "net: inet: Support UID-based routing in IP protocols."
+      ],
+      "classification": "already present",
+      "action": "retain d2 flow lookup semantics",
+      "reason": "d2 already propagates global UID through routing flows/cache. Replacing this with the jf user-namespace implementation is unnecessary. The actual modern netlink attribute mismatch was adapted in 78ee03e5e.",
+      "evidence": "include/net/flow.h; net/ipv4/route.c; net/core/fib_rules.c"
+    },
+    {
+      "upstream_commits": [
+        "e76eeb837122a0730f23ef195be91ec6e0c00326"
+      ],
+      "subjects": [
+        "net: socket: don't set sk_uid to garbage value in ->setattr()"
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "not applied",
+      "reason": "This patch repairs a sk_uid cache introduced in jf; d2 uses its existing socket-inode UID path and lacks the faulty sockfs_setattr sk_uid assignment.",
+      "evidence": "net/socket.c; include/net/sock.h sock_i_uid"
+    },
+    {
+      "upstream_commits": [
+        "233a608b944f0f682bb90d249910e9f5c31093f2"
+      ],
+      "subjects": [
+        "BACKPORT: futex: Remove requirement for lock_page() in get_futex_key()"
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "retain existing page lock",
+      "reason": "This is a futex page-lock elision optimization, not a missing syscall. Existing locked path is retained rather than importing new page/inode lifetime assumptions. Validation and robust-futex correctness fixes are integrated separately.",
+      "evidence": "kernel/futex.c get_futex_key"
+    },
+    {
+      "upstream_commits": [
+        "3c641f5e4361b38ca36c25390a04b5530bb53277"
+      ],
+      "subjects": [
+        "sched: Fix init NOHZ_IDLE flag"
+      ],
+      "classification": "applicable but requiring adaptation",
+      "action": "deferred scheduler topology change",
+      "reason": "JF NOHZ domain accounting differs from d2; not required for the Android userspace ABI. Keep d2 scheduler/domain behavior during bring-up; RCU offline-CPU and rtmutex/futex correctness fixes are integrated.",
+      "evidence": "kernel/sched/fair.c; include/linux/sched.h"
+    },
+    {
+      "upstream_commits": [
+        "2ca047d6b9bf5740abe5e9aab342815b194b5f1a",
+        "1a0dd33ce45acd80b38d2e4be26f6d391b43bc9c",
+        "cad4277e2224a979a0e8ab7454ac2308bb3dac7f"
+      ],
+      "subjects": [
+        "fuse: bump version for READDIRPLUS",
+        "fuse: implement NFS-like readdirplus support",
+        "fuse: add FALLOCATE operation"
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "retain negotiated FUSE protocol for this checkpoint",
+      "reason": "JF upgrades FUSE 7.18 to 7.22 with readdirplus, fallocate and async I/O series. These are negotiated optional operations, not safe stand-alone cherry-picks. Keep existing sdcardfs and FUSE protocol; storage runtime remains unvalidated.",
+      "evidence": "include/linux/fuse.h; system/vold/model/EmulatedVolume.cpp; FUSE INIT negotiation"
+    },
+    {
+      "upstream_commits": [
+        "1d8a8b5e91c49016cbbdd015b2c289e208c7fcb1",
+        "d3977614a6e1621ada206009e11908f64078507a",
+        "1d5da039e90e9561ce94ea74697e33e2532d1e05"
+      ],
+      "subjects": [
+        "userns: Store uid and gid types in vfs structures with kuid_t and kgid_t types",
+        "userns: Allow unprivileged users to create new namespaces",
+        "Revert \"fuse: Add support for shortcircuited read/write for files\""
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "not applied",
+      "reason": "User namespaces and wholesale kuid/kgid conversion are not enabled/required for d2. JF FUSE shortcircuit revert targets code absent in d2. Do not expand unprivileged namespaces or copy that unrelated conversion.",
+      "evidence": "CONFIG_USER_NS=n; d2 global UID types; no fs/fuse/shortcircuit.c"
+    },
+    {
+      "upstream_commits": [
+        "06499980100e813e533fa00ed6b82c20c6989612",
+        "cf12bf042647c362315997fea92841bcfaa768e7"
+      ],
+      "subjects": [
+        "firmware: teach the kernel to load firmware files directly from the filesystem",
+        "bcmdhd: Don't download firmware on driver load"
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "retain S3 firmware path",
+      "reason": "JF firmware direct-loading/caching series and Broadcom firmware-on-load changes alter device behavior. No demonstrated Android ABI dependency for d2; retain its firmware loader and board driver timing.",
+      "evidence": "drivers/base/firmware_class.c; d2 Broadcom driver; no firmware payload changes"
+    },
+    {
+      "upstream_commits": [
+        "46d9ceddcee72ecdcf7bd0f26df268ba066c21ab",
+        "d1745f7a80292b8a8e29dc314f9b7b398acbc620",
+        "11fc4e9d17bbae42c9827acf6bc60dfb2cff0bcc",
+        "045b0e73b5f25d65a3b2b1e854bddc88c4738c5c",
+        "b9260bd1ea7ed5cfcd6b5279d5d5e37b5a9c932e",
+        "5db762d02710cb2661ea3bb0cd004855212f8138"
+      ],
+      "subjects": [
+        "msm: kgsl: Merge with android-msm-flo-3.4-marshmallow-mr1",
+        "msm: kgsl: Move the sources out of msm2 and into msm",
+        "misc: Remove pmem driver completely",
+        "msm: remove fmem support",
+        "gpu: ion: Remove code for reusable heap",
+        "arch: arm: configs: jf_recovery: Cut this down HARD"
+      ],
+      "classification": "unnecessary or specific to S4 hardware",
+      "action": "excluded",
+      "reason": "S4 GPU moves/merges, PMEM/fmem removal, ION heap removal and recovery trimming must not be transplanted into d2 Adreno 225 and legacy multimedia/board support.",
+      "evidence": "No arch/arm/mach-msm, drivers/gpu, sound, modem, mmc, or board partition source changed by this audit"
+    }
+  ],
+  "protected_source_paths_unchanged": [
+    "arch/arm/mach-msm/",
+    "drivers/gpu/",
+    "drivers/mmc/",
+    "drivers/video/",
+    "sound/"
+  ],
+  "config_changes": [
+    "INET_UDP_DIAG=y",
+    "INET_DIAG_DESTROY=y"
+  ],
+  "policy_grants_added": false,
+  "selinux_permissive_workaround": false,
+  "reported_spl_changed": false,
+  "hardware_validated": false,
+  "remaining_interfaces": {
+    "membarrier": "Not supplied by jf; ART checks support and retains fallback. No syscall stub pretending success.",
+    "eBPF": "Not supplied by this legacy kernel; Lineage BpfUtils isBpfSupported gates on kernel 4.9, netd uses legacy path.",
+    "PSI/memcg": "No blanket MM/controller port. lmkd detects and uses existing in-kernel LMK; vmpressure races repaired.",
+    "O_TMPFILE": "Constant only; Bionic fallback retained.",
+    "recovery": "Deferred; no recovery source mirror or image rebuilt."
+  }
+}
