@@ -1,0 +1,99 @@
+Official d2vzw TWRP shipping baseline — source/image investigation
+2026-12-10. Recovery development remains deferred; no image built or flashed.
+
+Reference: official twrp-3.6.2_9-0-d2vzw.img, owner-confirmed working.
+SHA256: 33e7491591bdae7083b1c96a47ba40da2cf4b09b3f27bdcb378ee129af520684
+Official download page: https://dl.twrp.me/d2vzw/twrp-3.6.2_9-0-d2vzw.img.html
+
+Evidence extracted from the actual shipping image:
+- Platform properties: Android 5.1.1 / SDK 22 / CM 12.1, cm_d2vzw-eng, LMY49J.
+  Built 2022-05-31; incremental 9bcf62991e. The _9 suffix in the TWRP filename
+  does not establish an Android 9 base for this particular device artifact.
+- TWRP binary: version 3.6.2_9-0 and embedded revision 395f4387, matching
+  TeamWin/android_bootable_recovery commit 395f4387a85ffc3f859a084ab69fb549563c5470.
+  That commit's variables.h declares 3.6.2_9 and theme version 5.
+- Kernel banner: Linux 3.4.109-cyanogenmod-g2cf3722b181, GCC 4.8,
+  #1 SMP PREEMPT Tue May 31 23:41:58 UTC 2022.
+- Embedded kernel revision matches LineageOS/android_kernel_samsung_d2
+  2cf3722b181abbe05b0a0ffcd03472d7bf106489, also the retrieved cm-12.1 head.
+- Every explicitly specified option in that source's cyanogen_d2_defconfig
+  matches the shipping kernel's embedded .config (zero explicit mismatches).
+  Full extracted configuration is saved as twrp-known-good-kernel.config.
+- Kernel compression XZ; ramdisk compression gzip. Kernel RD_GZIP=y,
+  RD_LZMA=y, RD_XZ=n. Kernel compression and ramdisk compression are separate.
+- Image 10,268,672 bytes; kernel 4,358,912; compressed ramdisk 5,906,364;
+  uncompressed ramdisk 14,199,552. Physical partition 10,485,760 bytes.
+- Page 2048; base 0x80200000; kernel 0x80208000; ramdisk 0x81700000;
+  tags 0x80200100; ramdisk offset 0x01500000.
+- Cmdline: androidboot.hardware=qcom user_debug=31 zcache androidboot.bootdevice=msm_sdcc.1
+- Stock /etc/recovery.fstab exactly matches the TeamWin d2-common twrp.fstab.
+  Boot p7, recovery p18, system p14, userdata p15, cache p17; /misc uses fota.
+  Data reserves 16384 bytes; SD/USB-OTG use their existing block device fallbacks.
+- Kernel includes camera, KGSL, audio, WLAN and other normal d2 drivers.
+  It is not the driver-trimmed Izumi recovery profile. It has Android RAM console,
+  no pstore, no seccomp, and no getrandom syscall. These are historical facts,
+  not a recommendation to remove protections from the Android 11 ROM.
+- The NE1 fingerprint in recovery properties is an inherited identity string;
+  it is not evidence that NE1 firmware is required. Owner's unlocked LE6/MF1
+  setup boots this official recovery and remains the project hardware baseline.
+
+Recovered upstream device configuration chain:
+  TeamWin/android_device_samsung_d2vzw @ 08f4ec98eb14b348598e564ca51999cd8fc48a49
+    -> TeamWin/android_device_samsung_d2-common @ d263a8e0be9f067845a550dd849352041a42b452
+    -> LineageOS/android_device_samsung_msm8960-common cm-12.1
+       @ e7992bf31ed2cc2364969b9acefa0b7087b49c09
+    -> LineageOS/android_device_samsung_qcom-common cm-12.1
+       BoardConfig blob c76beba395c9c26990663079f6f6b5dfdc1bb0ba
+    -> hardware/samsung and kernel/samsung/d2 dependencies.
+The direct TeamWin msm8960-common and kernel repository URLs were unavailable;
+CM/Lineage common sources satisfy the named dependency chain. Exact device/common
+checkout revisions used by the release server are not encoded in the image, so
+these retrieved reference heads must not be called a complete shipping manifest.
+
+Relevant combined BoardConfig values:
+  TARGET_ARCH=arm; TARGET_ARCH_VARIANT=armv7-a-neon; TARGET_CPU_VARIANT=krait
+  TARGET_KERNEL_SOURCE=kernel/samsung/d2
+  TARGET_KERNEL_CONFIG=cyanogen_d2_defconfig
+  RECOVERY_VARIANT=twrp; TW_THEME=portrait_hdpi
+  TARGET_RECOVERY_PIXEL_FORMAT=RGBX_8888
+  RECOVERY_GRAPHICS_USE_LINELENGTH=true
+  RECOVERY_SDCARD_ON_DATA=true; BOARD_HAS_NO_REAL_SDCARD=true
+  TW_NO_REBOOT_BOOTLOADER=true; TW_HAS_DOWNLOAD_MODE=true
+  TW_INCLUDE_CRYPTO=true; TARGET_USERIMAGES_USE_F2FS=true
+  TARGET_RECOVERY_DEVICE_DIRS includes device/samsung/qcom-common
+  TARGET_USE_CUSTOM_LUN_FILE_PATH=/sys/devices/platform/msm_hsusb/gadget/lun%d/file
+  BOARD_HAL_STATIC_LIBRARIES=libhealthd.qcom
+  BOARD_HAS_NO_MISC_PARTITION=true (inherited flag; shipped fstab still maps fota)
+  BOARD_BOOTIMAGE_PARTITION_SIZE=10485760
+  BOARD_RECOVERYIMAGE_PARTITION_SIZE=10485760
+  BOARD_SYSTEMIMAGE_PARTITION_SIZE=1572864000
+  BOARD_USERDATAIMAGE_PARTITION_SIZE=13140754432
+  BOARD_FLASH_BLOCK_SIZE=131072
+
+Material differences from Izumi's failed recovery build:
+- Shipping base is SDK 22/CM 12.1, ours SDK 28/Android 9.
+- Shipping kernel is 3.4.109/cm-12.1, ours 3.4.112/cm-14.1 plus bring-up work.
+- Shipping kernel compiler reports GCC 4.8, ours GCC 4.9.
+- Shipping ramdisk is 14.2 MB before gzip, ours 26.8 MB before XZ/ARM-Thumb.
+- Shipping retains normal drivers; ours uses a recovery-only reduction fragment.
+- Full configurations differ in 493 symbols, including version-dependent symbols
+  and automatically selected dependencies; this is not 493 proven defects.
+- Shipping TWRP core revision is 395f4387; ours is a later 3.7.0_9 source base.
+These differences explain why official support does not validate our build.
+They do NOT identify the cause of the later header-visible reboot.
+
+For the eventual revisit:
+1. Keep ROM bring-up and this recovery reference separate.
+2. Reproduce the known-working CM 12.1/kernel/TWRP combination before changes.
+   Use the extracted full kernel config as the authoritative comparison target.
+3. Resolve the remaining release-build inputs: complete platform manifest,
+   exact compiler binary/revision, vendor/shared-library pins and local overrides.
+   Matching source identifiers alone is not a byte-identical reproduction claim.
+4. Validate boot, touch, storage, ADB, sideload and backup/restore first.
+5. Apply the minimal theme as a resource-only change, keeping the proven kernel
+   and functional ramdisk components fixed for the first comparison.
+6. Retain the actual 10 MiB limit and deliver recovery-only Odin TARs.
+
+Evidence: twrp-shipping-image-inspection.json, twrp-shipping-upstream.json,
+twrp-shipping-vs-upstream-defconfig.json, twrp-shipping-vs-izumi-config.json,
+and twrp-known-good-kernel.config. Binary reference remains local only.

@@ -1,0 +1,17 @@
+{
+  "image_sha256": "33e7491591bdae7083b1c96a47ba40da2cf4b09b3f27bdcb378ee129af520684",
+  "image_bytes": 10268672,
+  "kernel_bytes": 4358912,
+  "ramdisk_bytes": 5906364,
+  "ramdisk_compression": "gzip",
+  "kernel_version_strings": [
+    "Linux version 3.4.109-cyanogenmod-g2cf3722b181 (jenkins@c67cb60a4d08) (gcc version 4.8 (GCC) ) #1 SMP PREEMPT Tue May 31 23:41:58 UTC 2022"
+  ],
+  "kernel_address": "0x80208000",
+  "ramdisk_address": "0x81700000",
+  "tags_address": "0x80200100",
+  "page_bytes": 2048,
+  "cmdline": "androidboot.hardware=qcom user_debug=31 zcache androidboot.bootdevice=msm_sdcc.1",
+  "ramdisk_entries": 3101,
+  "ramdisk_uncompressed_bytes": 14199552
+}

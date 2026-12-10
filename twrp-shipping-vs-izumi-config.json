@@ -1,0 +1,2467 @@
+[
+  {
+    "symbol": "CONFIG_ANDROID_BINDER_DEVICES",
+    "official": "absent",
+    "izumi": "\"binder,hwbinder,vndbinder\""
+  },
+  {
+    "symbol": "CONFIG_ANDROID_BINDER_IPC_SELFTEST",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_ARCH_MMAP_RND_BITS",
+    "official": "absent",
+    "izumi": "8"
+  },
+  {
+    "symbol": "CONFIG_ARCH_MMAP_RND_BITS_MAX",
+    "official": "absent",
+    "izumi": "16"
+  },
+  {
+    "symbol": "CONFIG_ARCH_MMAP_RND_BITS_MIN",
+    "official": "absent",
+    "izumi": "8"
+  },
+  {
+    "symbol": "CONFIG_ATH6K_LEGACY_EXT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_ATH_COMMON",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM43241",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM4330",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM4334",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM4335",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM4339",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCM4354",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCMDHD_FW_PATH",
+    "official": "\"/system/etc/wifi/bcmdhd_sta.bin\"",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BCMDHD_NVRAM_PATH",
+    "official": "\"/system/etc/wifi/nvram_net.txt\"",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BINARY_PRINTF",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_BLK_DEV_IO_TRACE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRANCH_PROFILE_NONE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRCMFMAC",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_802_3",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_AMONG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_ARP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_ARPREPLY",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_BROUTE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_DNAT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_IP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_IP6",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_LIMIT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_LOG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_MARK",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_MARK_T",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_NFLOG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_PKTTYPE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_REDIRECT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_SNAT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_STP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_T_FILTER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_T_NAT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_ULOG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_EBT_VLAN",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_NETFILTER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BRIDGE_NF_EBTABLES",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BROADCOM_WIFI",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BROADCOM_WIFI_RESERVED_MEM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_BT_BCM4334",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_BT_BNEP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIBCM203X",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIBFUSB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIBPA10X",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIBTSDIO",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIBTUSB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCISMD",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART_ATH3K",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART_BCSP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART_H4",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART_IBS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIUART_LL",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HCIVHCI",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_HIDP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_MRVL",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_MSM_SLEEP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_BT_RFCOMM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_CC_OPTIMIZE_FOR_SIZE",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_CONFIGFS_FS",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_CONTEXT_SWITCH_TRACER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_CPU_FREQ_LIMIT",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_CPU_FREQ_SWITCH_PROFILER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_DB8131M",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_DECOMPRESS_XZ",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_DLM",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_DVB_CORE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_ENABLE_DEFAULT_TRACERS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_EVENT_POWER_TRACING_DEPRECATED",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_EVENT_TRACING",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_DTV",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_EXT_INTERFACE_COMMON",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_3D",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_AS_PRIMARY",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_COMMON",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_MHL_8334",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_MHL_9244",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_MSM_PANEL",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_MSM_PANEL_CEC_SUPPORT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FB_MSM_HDMI_MSM_PANEL_DVI_SUPPORT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_FTRACE",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_FUNCTION_TRACER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HAVE_ARCH_MMAP_RND_BITS",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_HID_ELECOM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HID_MAGICMOUSE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HID_PRODIKEYS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HID_WACOM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HID_WACOM_POWER_SUPPLY",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HID_WIIMOTE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_HOSTAP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IMX072",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IMX074_ACT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_INET_DIAG_DESTROY",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_FILTER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_IPTABLES",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MANGLE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_AH",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_EUI64",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_FRAG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_HL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_IPV6HEADER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_MH",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_OPTS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_RPFILTER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_MATCH_RT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_QUEUE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_RAW",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_SECURITY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_TARGET_HL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_TARGET_REJECT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP6_NF_TARGET_REJECT_SKERR",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IPC_NS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_ARPFILTER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_ARPTABLES",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_ARP_MANGLE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_FILTER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_IPTABLES",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_MANGLE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_MATCH_AH",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_MATCH_ECN",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_MATCH_RPFILTER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_MATCH_TTL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_QUEUE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_RAW",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_SECURITY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_CLUSTERIP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_ECN",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_MASQUERADE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_NETMAP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_REDIRECT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_REJECT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_REJECT_SKERR",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_TTL",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_NF_TARGET_ULOG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_SET",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IP_VS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IRQSOFF_TRACER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_GPIO_CIR",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_IMON",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_JVC_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_LIRC_CODEC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_MCEUSB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_MCE_KBD_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_NEC_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_RC5_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_RC5_SZ_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_RC6_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_REDRAT3",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_SANYO_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_SONY_DECODER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IR_STREAMZAP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_ISDBT_NMI",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_ISX012",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_IWM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_LIBERTAS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_LIBRA_SDIOIF",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_LINE6_USB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_LIRC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_LOCALVERSION",
+    "official": "\"-cyanogenmod\"",
+    "izumi": "\"-Lineage\""
+  },
+  {
+    "symbol": "CONFIG_MEDIA_CONTROLLER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_SUPPORT",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_CUSTOMISE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_MC44S803",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_MT20XX",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_SIMPLE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TDA18271",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TDA827X",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TDA8290",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TDA9887",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TEA5761",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_TEA5767",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_XC2028",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_XC4000",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MEDIA_TUNER_XC5000",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_ACTUATOR",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_ADSPRPC",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_AUDIO_QDSP6",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_MSM_BT_POWER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA_DEBUG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA_FLASH",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA_FLASH_SC628A",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA_SENSOR",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CAMERA_V4L2",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_CPU_FREQ_MAX",
+    "official": "absent",
+    "izumi": "1512000"
+  },
+  {
+    "symbol": "CONFIG_MSM_CPU_FREQ_MIN",
+    "official": "absent",
+    "izumi": "384000"
+  },
+  {
+    "symbol": "CONFIG_MSM_CPU_FREQ_SET_MIN_MAX",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_MSM_GEMINI",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_2D",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_CFF_DUMP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_DISABLE_SHADOW_WRITES",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_PSTMRTMDMP_CP_STAT_NO_DETAIL",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_PSTMRTMDMP_NO_IB_DUMP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_KGSL_PSTMRTMDMP_RB_HEX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_ULTRASOUND",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_V4L2_VIDEO_OVERLAY_DEVICE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_VCAP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_VIDC",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_MSM_VIDC_1080P",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_VIDC_VDEC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_VIDC_VENC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MSM_WFD",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MT9M114",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_MWIFIEX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_ADVANCED",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_DEBUG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_NETLINK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_NETLINK_ACCT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_NETLINK_LOG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_NETLINK_QUEUE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_TPROXY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XTABLES",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_CONNMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_ADDRTYPE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CLUSTER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_COMMENT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CONNBYTES",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CONNLIMIT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CONNMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CONNTRACK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_CPU",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_DCCP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_DEVGROUP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_DSCP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_ECN",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_ESP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_HASHLIMIT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_HELPER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_HL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_IPRANGE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_LENGTH",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_LIMIT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_MAC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_MARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_MULTIPORT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_NFACCT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_OSF",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_OWNER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_PHYSDEV",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_PKTTYPE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_POLICY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_QTAGUID",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_QUOTA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_QUOTA2",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_QUOTA2_LOG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_RATEEST",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_REALM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_RECENT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_SCTP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_SOCKET",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_STATE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_STATISTIC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_STRING",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_TCPMSS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_TIME",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_MATCH_U32",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_AUDIT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_CHECKSUM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_CLASSIFY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_CONNMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_CONNSECMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_CT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_DSCP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_HL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_IDLETIMER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_LED",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_LOG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_MARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_NFLOG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_NFQUEUE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_NOTRACK",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_RATEEST",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_SECMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_TCPMSS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_TEE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_TPROXY",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NETFILTER_XT_TARGET_TRACE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NET_ACT_IPT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NET_DROP_MONITOR",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_AMANDA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_BROADCAST",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_EVENTS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_FTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_H323",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_IPV4",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_IPV6",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_IRC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_MARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_NETBIOS_NS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_PPTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_PROCFS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_PROC_COMPAT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_SANE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_SECMARK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_SIP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_SNMP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_TFTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_TIMEOUT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CONNTRACK_TIMESTAMP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_NETLINK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_NETLINK_TIMEOUT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_PROTO_DCCP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_PROTO_GRE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_PROTO_SCTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_CT_PROTO_UDPLITE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_DEFRAG_IPV4",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_DEFRAG_IPV6",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_AMANDA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_FTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_H323",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_IRC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_NEEDED",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_PPTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_PROTO_DCCP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_PROTO_GRE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_PROTO_SCTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_PROTO_UDPLITE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_SIP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NF_NAT_TFTP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_NOP_TRACER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_OCFS2_FS",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_OPROFILE",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_OV7692",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_PREEMPT_TRACER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_PRISM2_USB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_PROFILE_ALL_BRANCHES",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_PROFILE_ANNOTATED_BRANCHES",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_PROFILING",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_QSEECOM",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_QUP_EXCLUSIVE_TO_CAMERA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_R8712U",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RADIO_ADAPTERS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RC_ATI_REMOTE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RC_CORE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RC_LOOPBACK",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RC_MAP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RD_XZ",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_REGMAP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_REGMAP_I2C",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_REGMAP_SPI",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RING_BUFFER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_RING_BUFFER_BENCHMARK",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5C73M3",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K3L1YX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K4E1",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K4ECGX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K5CCGX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K6A3YX",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_S5K8AAY",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SCHED_TRACER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SDCARD_FS",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_SECCOMP",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_SECCOMP_FILTER",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_SLABINFO",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SLUB_DEBUG",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_SLUB_DEBUG_ON",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_ALOOP",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_ARM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_COMPRESS_OFFLOAD",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_DEBUG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_DRIVERS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_DUMMY",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_DYNAMIC_MINORS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_EMU10K1_SEQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_HRTIMER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_HWDEP",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_JACK",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_MIXER_OSS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_MPU401",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_MTPAV",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_OPL3_LIB_SEQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_OPL4_LIB_SEQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_PCM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_PCM_OSS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_RAWMIDI",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_RAWMIDI_SEQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SBAWE_SEQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SEQUENCER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SERIAL_U16550",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_ALL_CODECS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_CS8427",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_DUAL_AMIC",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_I2C_AND_SPI",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM8960",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM_HOSTLESS_PCM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM_QDSP6V2_INTF",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM_QDSP6_HDMI_AUDIO",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM_QDSP6_INTF",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_MSM_STUB",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_QDSP6",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_QDSP6V2",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_TPA2028D",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_VOICE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_WCD9304",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SOC_WCD9310",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SPI",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_SUPPORT_OLD_API",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_TIMER",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_USB",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_USB_6FIRE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_USB_AUDIO",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_USB_CAIAQ",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_USB_UA101",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_VERBOSE_PRINTK",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SND_VERBOSE_PROCFS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SOC_CAMERA",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SOUND",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_SOUND_OSS_CORE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SOUND_PRIME",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SR030PC50",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_STACK_TRACER",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_SYSVIPC",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_SYSVIPC_SYSCTL",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_TDMB",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_TRACEPOINTS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_TRACING",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_UID_CPUTIME",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_UIO",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_UIO_MSM_SHAREDMEM",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_UIO_PDRV",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_UIO_PDRV_GENIRQ",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_USB_AUDIO",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_ET61X251",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_GSPCA",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_G_WEBCAM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_MIDI_GADGET",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_NET_RNDIS_WLAN",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_PWC",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_S2255",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_SN9C102",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_STKWEBCAM",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_VIDEO_CLASS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_VIDEO_CLASS_INPUT_EVDEV",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_ZD1201",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USB_ZR364XX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_USER_RC_INPUT",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_V4L_MEM2MEM_DRIVERS",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_V4L_PLATFORM_DRIVERS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_V4L_USB_DRIVERS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_CORE",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_DMA_CONTIG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_DMA_SG",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_MEMOPS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_MSM_MEM",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEOBUF2_VMALLOC",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_ADV_DEBUG",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_CAPTURE_DRIVERS",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_CPIA2",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_CX231XX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_DEV",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_EM28XX",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_FIXED_MINOR_RANGES",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_HDPVR",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_HELPER_CHIPS_AUTO",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_IR_I2C",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_MEDIA",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_MHL_TAB_V2",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_MHL_V2",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_PVRUSB2",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_TM6000",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_USBVISION",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_V4L2",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_V4L2_COMMON",
+    "official": "y",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_VIDEO_V4L2_SUBDEV_API",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_WCNSS_CORE",
+    "official": "n",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_WLAN",
+    "official": "y",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_WLAN_REGION_CODE",
+    "official": "100",
+    "izumi": "absent"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_ARM",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_ARMTHUMB",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_BCJ",
+    "official": "n",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_IA64",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_POWERPC",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_SPARC",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_TEST",
+    "official": "absent",
+    "izumi": "n"
+  },
+  {
+    "symbol": "CONFIG_XZ_DEC_X86",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_ZPOOL",
+    "official": "absent",
+    "izumi": "y"
+  },
+  {
+    "symbol": "CONFIG_ZSMALLOC_STAT",
+    "official": "absent",
+    "izumi": "n"
+  }
+]
