@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Development source pins; full platform compatibility is not yet complete. -->
 <manifest>
+  <!-- Retired host; d2vzw deliberately has TARGET_FACE_UNLOCK_SUPPORTED=false. -->
+  <remove-project name="external_faceunlock" />
+  <remove-project name="packages_apps_FaceUnlockService" />
   <remove-project name="frameworks_base" />
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="3aa3099a4deef0d2a49dc30978208048401ae289" />
   <remove-project name="vendor_kasumi" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="96a59e7750832a603c73e58d943611034d06e4ae" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="46121ba6a274195da9b3ffc32fcdff5bb7614b17" />
   <project name="LineageOS/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="e16e7463af1968700faac62c5d8ef3b47fc3e12b" />
-  <project name="LineageOS/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="a7b3e04537f963699db80392bad6c4137bfaa952" />
+  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="54cd50ff52256fc651850f3c7a758001af8b92d7" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
-  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="6dfc2a4a669413d8a3758ce660fcd18b9c9568b4" />
-  <project name="lineageos4microg/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="b9107137de7b3afad5ca3234ddca71d86eb609c1" />
+  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="71571297b6df25357b6192c21af6b67d30e29fcd" />
+  <project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="434297f8334a00e529b1b7087dfc294cc15970d9" />
   <remove-project name="frameworks_av" />
   <project name="Project-Izumi/frameworks_av" path="frameworks/av" remote="github" revision="0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9" />
   <remove-project name="frameworks_native" />
@@ -27,4 +30,22 @@
   <project name="LineageOS/android_external_sonivox" path="external/sonivox" remote="github" revision="83082a72582da67e80dc23220d7e98d5494644dc" />
   <project name="TheMuppets/proprietary_vendor_samsung" path="vendor/samsung" remote="github" revision="a421a47fc343e0ee56a26fa5be996feb7b3f28a8" />
   <project name="LineageOS/android_hardware_samsung" path="hardware/samsung" remote="github" revision="lineage-18.1" />
+  <remove-project name="bionic" />
+  <project name="Project-Izumi/bionic" path="bionic" remote="github" revision="ac0530290b5e79102255c15870f2d6b14c6e98f3" />
+  <remove-project name="system_core" />
+  <project name="Project-Izumi/system_core" path="system/core" remote="github" revision="ef3803acd66896794462817ee7517cd3657f2c3d" />
+  <remove-project name="android_system_netd" />
+  <project name="Project-Izumi/android_system_netd" path="system/netd" remote="github" revision="b3f363deb5287dc3492bbc217ba25930530bb675" />
+  <remove-project name="packages_apps_Settings" />
+  <project name="Project-Izumi/packages_apps_Settings" path="packages/apps/Settings" remote="github" revision="62ad7c38c96908d07280a3c4fdb9ae471e041ef2" />
+  <remove-project name="packages_apps_PermissionController" />
+  <project name="Project-Izumi/packages_apps_PermissionController" path="packages/apps/PermissionController" remote="github" revision="ccbfd9cfffce62cdaefd76b477f06a18b09f177f" />
+  <remove-project name="libcore" />
+  <project name="Project-Izumi/libcore" path="libcore" remote="github" revision="bf503c806a9bdd9c25b216ae5d1b1117aee5f481" />
+  <remove-project name="system_bt" />
+  <project name="Project-Izumi/system_bt" path="system/bt" remote="github" revision="5db24ca7576db98fc5dd40a6b89c2a8236e20c89" />
+  <remove-project name="android_system_vold" />
+  <project name="Project-Izumi/android_system_vold" path="system/vold" remote="github" revision="3fa5d8e5358a5e507a23740cc4e0d09f156b5532" />
+  <remove-project name="packages_services_Telecomm" />
+  <project name="Project-Izumi/packages_services_Telecomm" path="packages/services/Telecomm" remote="github" revision="c8bb38596d9860a775ff9411983ebddf63579218" />
 </manifest>
