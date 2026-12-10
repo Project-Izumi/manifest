@@ -8,7 +8,7 @@
   <remove-project name="vendor_kasumi" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="be711fb4242b624e29f0f8c2c20d3c692f9908af" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="72ac5e44c64268dbff7e7d992e529e3c1e80afed" />
-  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="79773a6289ade66328457570155ca8866e9b1bc4" />
+  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="01ebbd95e85bdcb151b4d9b27299caa174db4d71" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="0ffc7706c94a44578f9f8c401185863c51cb0e9d" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
   <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="f9ad55885ff1f0c81f3b779372ed8058281ebf71" />
@@ -50,7 +50,7 @@
   <remove-project name="platform/external/skia" />
   <project name="LineageOS/android_external_skia" path="external/skia" remote="github" revision="246118bdf77aa7713793e729dada73ec7076dac0" />
   <remove-project name="platform/system/apex" />
-  <project name="LineageOS/android_system_apex" path="system/apex" remote="github" revision="fcc426eb059b2111abfa904a154c3c63f5975ff7" />
+  <project name="system_apex" path="system/apex" remote="izumi" revision="311a6733050bf8588555ae1e123e0ecf63e19c95" />
   <remove-project name="platform/system/libfmq" />
   <project name="LineageOS/android_system_libfmq" path="system/libfmq" remote="github" revision="19c77ec23cfb09b28a0fe7d38b3677b94a555a35" />
   <remove-project name="android_external_sqlite" />

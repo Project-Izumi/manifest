@@ -1,0 +1,20 @@
+{
+  "system_sparse_bytes": 1490637272,
+  "system_expanded_bytes": 1572864000,
+  "system_capacity_bytes": 1572864000,
+  "filesystem_free_bytes": 58736640,
+  "ext4_feature_compat": "0x28",
+  "ext4_feature_incompat": "0x42",
+  "ext4_feature_ro_compat": "0x7b",
+  "boot_bytes": 4988928,
+  "boot_capacity_bytes": 10485760,
+  "boot_sha256": "7fd00568096bd01438390253bb018378ae0003cf6dd9ba5d28f03f65717f4290",
+  "first_stage_init_elf": true,
+  "first_stage_fstab": "# Android 11 first-stage mount. Keep recovery/data/radio mounts in fstab.qcom.\n# Android's image builder places root and /system together in system.img.\n/dev/block/platform/msm_sdcc.1/by-name/system /system ext4 ro,errors=panic wait,first_stage_mount\n",
+  "hardware_validated": false,
+  "startup_wav_byte_exact": true,
+  "microg_modules_present": true,
+  "bundled_su_present": false,
+  "unhydrated_lfs_pointers": 0,
+  "regular_files_scanned_for_lfs": 3176
+}

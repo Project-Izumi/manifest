@@ -1,5 +1,5 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Kernel and first-stage mount adaptations compile,Cold boot to Android; boot loop and recovery fallback,NOT TESTED
+Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED
 Binder / IPC,MSM8960 kernel backport compiled; policy version 30 supported,Service startup and Binder stress,NOT TESTED
 SELinux,Neverallow and file-context checks enabled; hardware services enforcing,getenforce and AVC review,NOT TESTED
 Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",NOT TESTED
@@ -16,9 +16,9 @@ Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proxi
 Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",NOT TESTED
 Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,NOT TESTED
 LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
-EFS / NV preservation,No firmware/provisioning images selected for installation,Confirm package write list and unchanged provisioning,NOT TESTED
+EFS / NV preservation,Final ZIP write list audited: system and boot; no firmware or recovery payload,Confirm unchanged provisioning after clean install,NOT TESTED
 Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",NOT TESTED
 ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
-TWRP,"10,049,536-byte unthemed candidate fits measured partition",Display/touch/ADB/storage/backup/restore/install; theme follows validation,NOT TESTED
+TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,NOT TESTED

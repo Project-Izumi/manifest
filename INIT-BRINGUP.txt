@@ -18,7 +18,7 @@ BOARD_BUILD_SYSTEM_ROOT_IMAGE setting: it suppresses the required ramdisk init.
 
 This adaptation is committed in sources/d2-common. It is synchronized to the Android worktree. The built boot.img was inspected: its XZ ramdisk contains an ELF first-stage
 init and fstab.qcom with the read-only system first_stage_mount entry. The image
-is 4,986,880 bytes, within the measured 10,485,760-byte boot partition.
+is 4,988,928 bytes, within the measured 10,485,760-byte boot partition.
 Physical boot validation remains pending. No boot success is claimed.
 
 Android 11 init no longer defines net_bt_stack, location, qcom_oncrpc or

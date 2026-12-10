@@ -888,7 +888,7 @@
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="c8b8bf7f2791e9eb74395fdee78e684b56635330" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="be711fb4242b624e29f0f8c2c20d3c692f9908af" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="72ac5e44c64268dbff7e7d992e529e3c1e80afed" />
-  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="79773a6289ade66328457570155ca8866e9b1bc4" />
+  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="01ebbd95e85bdcb151b4d9b27299caa174db4d71" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="0ffc7706c94a44578f9f8c401185863c51cb0e9d" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
   <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="f9ad55885ff1f0c81f3b779372ed8058281ebf71" />
@@ -912,7 +912,7 @@
   <project name="Project-Izumi/android_system_vold" path="system/vold" remote="github" revision="3fa5d8e5358a5e507a23740cc4e0d09f156b5532" />
   <project name="Project-Izumi/packages_services_Telecomm" path="packages/services/Telecomm" remote="github" revision="c8bb38596d9860a775ff9411983ebddf63579218" />
   <project name="LineageOS/android_external_skia" path="external/skia" remote="github" revision="246118bdf77aa7713793e729dada73ec7076dac0" />
-  <project name="LineageOS/android_system_apex" path="system/apex" remote="github" revision="fcc426eb059b2111abfa904a154c3c63f5975ff7" />
+  <project name="system_apex" path="system/apex" remote="izumi" revision="311a6733050bf8588555ae1e123e0ecf63e19c95" />
   <project name="LineageOS/android_system_libfmq" path="system/libfmq" remote="github" revision="19c77ec23cfb09b28a0fe7d38b3677b94a555a35" />
   <project name="Project-Izumi/android_external_sqlite" path="external/sqlite" remote="github" revision="18c54740001984b0c6f91eac29b0ea78dcd3516c" />
   <project name="Project-Izumi/android_external_libpng" path="external/libpng" remote="github" revision="21994b27cfd8d5cc2c940fd4cd76a3f17a90ed5e" />

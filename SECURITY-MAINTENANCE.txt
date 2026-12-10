@@ -11,7 +11,7 @@ Izumi's security-integration.json records the actual compared upstream and
 integrated source revisions across repositories, including October 2026 changes.
 Its imported-commit list includes maintenance commits as well as security fixes;
 the count is not a CVE count or evidence of full bulletin coverage. Full ROM
-compilation and runtime validation remain separate requirements. The retained
+compilation and package checks passed; runtime validation remains pending. The retained
 2024-02-05 platform SPL does not certify the legacy kernel or proprietary blobs.
 
 Repeatable procedure:

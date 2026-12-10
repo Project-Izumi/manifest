@@ -1,0 +1,15 @@
+{
+  "image": "android/out/target/product/d2vzw/Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip",
+  "bytes": 629040985,
+  "sha256": "618917691e1dccb47326d61763cb2a2621379ba15a6a136f9f0f8da3bafb068c",
+  "zip_crc_verified": true,
+  "whole_file_signature_verified_against_android_development_testkey": true,
+  "partition_references": [
+    "boot",
+    "system"
+  ],
+  "automatic_recovery_install": false,
+  "firmware_payloads": false,
+  "clean_install_required": true,
+  "hardware_validated": false
+}

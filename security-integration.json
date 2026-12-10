@@ -9925,12 +9925,12 @@
     }
   ],
   "reported_spl_changed": false,
-  "status": "source-integrations-recorded-full-build-and-hardware-validation-in-progress",
+  "status": "full-build-and-package-checks-passed-hardware-validation-pending",
   "limitations": [
     "Imported upstream ranges include non-security maintenance commits; their presence does not certify complete coverage of a newer Android security bulletin.",
     "Kernel 3.4 security auditing is incomplete; two applicable ashmem backports are recorded, while modern memfd/sealing dependencies remain a documented blocker.",
     "Proprietary GPU, radio and firmware security coverage is unverified. The reported platform SPL remains unchanged.",
-    "Full Android build and physical device testing are in progress; successful focused builds are not hardware validation."
+    "Full Android build and package checks passed; physical-device testing remains pending. Compilation is not hardware validation."
   ],
   "comparisons": [
     {
@@ -11251,6 +11251,22 @@
       "result": "Recovery build passed; 10049536 bytes within measured 10485760-byte partition; original kernel decoder reproduced CPIO under host ASan/UBSan",
       "sha256": "d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c",
       "evidence": "records/recovery-build-19.log; recovery-xz-decoder-test.txt; recovery-image-audit.json",
+      "hardware_validated": false
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Complete Android 11 ROM and installer",
+      "result": "Build passed; ZIP CRC and whole-file development signature verified; system/boot image capacities and first-stage init checked; no firmware or recovery payload",
+      "sha256": "618917691e1dccb47326d61763cb2a2621379ba15a6a136f9f0f8da3bafb068c",
+      "evidence": "records/rom-build-15.log; rom-package-audit.json; rom-image-audit.json",
+      "hardware_validated": false
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Minimalist Izumi TWRP theme",
+      "result": "Committed-source build passed; 10051584 bytes with 434176-byte headroom; functional XML controls preserved; kernel decoder host check passed",
+      "sha256": "d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2",
+      "evidence": "records/recovery-build-21.log; RECOVERY-THEME.txt",
       "hardware_validated": false
     }
   ]

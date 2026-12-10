@@ -1,0 +1,131 @@
+Project Izumi d2vzw — first ROM and recovery hardware checkpoint
+
+This is an UNTESTED Android 11 bring-up build for SCH-I535/d2vzw only.
+Compilation and host checks passed; no phone functionality is claimed yet.
+The known firmware baseline remains unlocked I535VRALE6 and modem I535VRBMF1.
+No firmware or bootloader upgrade is required or included. MF1 is the hard ceiling.
+
+Files and SHA256
+
+Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip
+629,040,985 bytes
+618917691e1dccb47326d61763cb2a2621379ba15a6a136f9f0f8da3bafb068c
+
+Izumi-TWRP-d2vzw-themed-untested-20261210.img
+10,051,584 bytes
+d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2
+
+The previous unthemed XZ candidate remains available for comparison:
+Izumi-TWRP-d2vzw-untested-20261210.img
+10,049,536 bytes
+d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c
+
+The ROM ZIP passed CRC and whole-file signature verification against Android's
+development test certificate. It directly updates only system and boot, plus
+removes /data/system/package_cache. It contains no firmware or recovery image
+and does not automatically replace recovery. Use a clean install: its inherited
+addon backup hooks must not preserve files from an unrelated previous ROM.
+
+Boot image: 4,988,928 bytes / 10,485,760 capacity.
+Expanded system image: 1,572,864,000 bytes / 1,572,864,000 capacity.
+The ext4 filesystem has 58,736,640 bytes free. Sparse/download size is not the
+partition size. Themed recovery leaves 434,176 bytes free in its own partition.
+
+1. Prepare and back up using your currently working TWRP 3.6.2_9-0
+
+Keep your working Odin setup and twrp-3.6.2_9-0-d2vzw-recovery-only.tar on the PC.
+That TAR contains only the official recovery.img, whose SHA256 is:
+33e7491591bdae7083b1c96a47ba40da2cf4b09b3f27bdcb378ee129af520684.
+The TAR has a separate checksum file. Do not substitute a full firmware package.
+
+Back up Boot, System and Data to external SD in the current TWRP, then copy the
+backup and important internal-storage files to the PC. This first ROM install
+requires wiping System and application data; do not proceed without the backup.
+
+In Windows Command Prompt, save the current recovery and radio state read-only:
+  adb devices
+  adb shell "mkdir -p /external_sd/izumi-safety"
+  adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/recovery of=/external_sd/izumi-safety/recovery.img bs=4096"
+  adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/efs of=/external_sd/izumi-safety/efs.img bs=4096"
+  adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/modemst1 of=/external_sd/izumi-safety/modemst1.img bs=4096"
+  adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/modemst2 of=/external_sd/izumi-safety/modemst2.img bs=4096"
+  adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/fsg of=/external_sd/izumi-safety/fsg.img bs=4096"
+  adb pull /external_sd/izumi-safety
+Keep these backups private. These commands read block devices; they do not
+write firmware, EFS or NV partitions. Confirm the files copied successfully.
+
+2. Verify and stage both candidates
+
+From the folder containing the downloads:
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip SHA256
+  certutil -hashfile Izumi-TWRP-d2vzw-themed-untested-20261210.img SHA256
+Compare with the hashes above, then:
+  adb push Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip /external_sd/
+  adb push Izumi-TWRP-d2vzw-themed-untested-20261210.img /external_sd/
+
+3. Test recovery first, during the same test session
+
+In current TWRP: Install -> Install Image/Images -> select the themed .img ->
+select RECOVERY, then swipe. Do not select Boot or System. Reboot -> Recovery.
+Check the Izumi header, Japanese glyphs, star icons, readability and touch at
+all screen edges. Check ADB, internal storage and external SD before any wipe.
+If recovery is unusable, use the fallback below and stop this candidate test.
+
+Check MTP and enter/cancel ADB Sideload without sending a ZIP. Make a Boot backup
+on external SD and restore that exact backup to test the backup/restore path
+while the existing ROM is still installed. Save /tmp/recovery.log first if an
+operation fails. Do not restore EFS/NV as part of routine testing.
+
+4. Install the ROM
+
+In the verified working recovery, Advanced Wipe: select ONLY System, Data,
+Cache and Dalvik/ART Cache. This erases the current OS and application data.
+Do not select Internal Storage, Micro SDcard, EFS or any firmware partition.
+Do not use Format Data simply to work around an unexplained mount error.
+
+Install the Izumi ZIP from external SD and save the install log. Alternatively,
+enter ADB Sideload and run:
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw.zip
+Use one installation method. Install no GApps, root package or extra kernel for
+the first test; microG is already included. Reboot System after successful install.
+
+5. First boot and diagnostics
+
+Observe the display, animation, startup audio and whether Android reaches setup.
+Do not assume silence or animation alone identifies the failing component.
+Allow up to about ten minutes for the initial diagnostic observation; this is
+not a boot delay added to the ROM. If stuck or rebooting, collect logs and return
+to recovery instead of repeatedly reflashing.
+
+If Android reaches setup, enable Developer options -> USB debugging and authorize
+the PC. Run collect-izumi-logs.cmd from Windows. It creates izumi-diagnostics and
+does not flash or wipe anything. Rename that folder before collecting another run.
+For a boot failure, run the collector in recovery immediately; it also attempts
+/proc/last_kmsg, /sys/fs/pstore and /tmp/recovery.log. Missing files or denied reads
+are recorded and do not indicate success. If ADB never appears, report exactly
+what the screen and reboot behavior show, then collect recovery logs.
+
+First report: recovery boot/display/touch/storage/ADB, ZIP install result, Android
+boot/setup, getenforce, USB/ADB and the bootloader/baseband properties. Keep full
+logs local and share relevant errors/AVCs; do not upload EFS/NV or ROM backups.
+
+After basic boot works, check Wi-Fi, Bluetooth, GNSS, camera, sensors, audio,
+charging/suspend, microG self-check and radio/subscription behavior. Test startup
+sound enabled/disabled across reboot, early animation exit and offline charging.
+Recovery must remain silent. Do not reformat an SD card if it is missing in
+Android: filesystem support, including exFAT, is still a bring-up item.
+
+6. Fallback
+
+If Android fails but recovery works, save logs, restore the saved matching Boot,
+System and Data backup, then reboot the prior ROM. Do not flash firmware to fix
+an Izumi userspace or kernel failure.
+
+If the new recovery cannot boot or touch is unusable, power down and enter
+Samsung Download Mode with Volume Down + Home + Power; confirm with Volume Up.
+In your working Odin setup, use ONLY the known-good recovery-only TAR in AP/PDA.
+Re-Partition OFF, Auto Reboot OFF, no PIT, and no BL/CP/CSC selections. After PASS,
+boot directly into recovery with Volume Up + Home + Power. Then restore the ROM
+backup if needed. This recovery-only fallback preserves the unlocked boot chain
+and MF1 modem. The official device instructions are:
+https://twrp.me/samsung/samsunggalaxys3verizon.html

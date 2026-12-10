@@ -5,9 +5,9 @@ Kasumi and LineageOS 18.1. The initial and current target is SCH-I535 (`d2vzw`).
 Original upstream licenses, contributors and Kasumi attribution are retained.
 See README.kasumi.mkdn for the original foundation documentation.
 
-**Development source: the complete Android 11 ROM is still building. An unthemed
-TWRP candidate has built and fits the measured recovery partition; neither build
-is hardware-validated. Do not flash a raw kernel as a boot image.**
+**The initial Android 11 ROM and minimalist Izumi TWRP have built successfully
+and fit the owner's measured partitions. Both are untested on hardware. Follow
+HARDWARE-TEST.txt for the first combined test and fallback.**
 
 The source-level security integration ledger is in security-integration.json.
 It distinguishes imported commits from build/runtime validation. The reported
@@ -25,14 +25,12 @@ repo sync -c --no-clone-bundle --no-tags -j6
 All 873 source projects in the default manifest are pinned to exact commits in
 baseline.xml. The original include structure is retained as foundation.xml for
 maintenance, with Izumi overrides in snippets/izumi.xml. This
-is a source snapshot, not a validated release: compilation and hardware testing
-remain in progress.
+is a source snapshot with successful compilation and package checks; physical
+boot and hardware validation remain pending.
 
-The lunch target is `izumi_d2vzw-userdebug`. The platform tree has synchronized,
-and full compilation is in progress after focused kernel and native module
-builds. Run `source build/envsetup.sh`, `lunch izumi_d2vzw-userdebug`, then
-`m -j8 izumi`. Remaining compatibility work prevents treating this as a
-supported build.
+The lunch target is `izumi_d2vzw-userdebug`. Run `source build/envsetup.sh`,
+`lunch izumi_d2vzw-userdebug`, then `m -j8 izumi`. The first complete build passed
+on 2026-12-10. Runtime compatibility work prevents treating it as a supported ROM.
 
 Kasumi's `reposync auto` and `play live` helpers were inspected. The former uses
 force-sync and disables repo verification; the latter cleans by default and
@@ -47,13 +45,19 @@ uses twice the CPU count. Use explicit commands during development instead.
 - Native bootanimation audio and persistent sound toggle are required, default
   on. The owner-supplied startup.wav is bundled in vendor/izumi. Native playback
   integration is present; hardware speaker routing remains unverified.
-- Existing online Lucky Star artwork only; no generated artwork.
+- Existing online Lucky Star artwork and simple geometric recovery stars;
+  no ImageGen artwork.
 - No archived WSL disk was accessed. This is independent of Project Kousaka.
 
-Read DEVICE-CONSTRAINTS.txt before any hardware work. Unlocking and installation
-instructions will be provided with a concrete recovery/ROM testing checkpoint.
+Read DEVICE-CONSTRAINTS.txt and HARDWARE-TEST.txt before hardware work.
 Recovery installation is separate: the ROM opts out of automatic recovery
 replacement and rejects stale recovery installer payloads.
+
+The ROM ZIP is 629,040,985 bytes. Its CRC and whole-file development signature
+were verified, and its partition references are limited to system and boot.
+The themed recovery is 10,051,584 bytes, leaving 434,176 bytes of headroom.
+See RECOVERY-THEME.txt, rom-package-audit.json and rom-image-audit.json for details.
+Hardware status is tracked separately in HARDWARE-MATRIX.csv.
 
 See SECURITY-MAINTENANCE.txt and tools/ for repeatable upstream integration.
 Run maintenance tools from the workspace root, or pass `--workspace`.
@@ -64,3 +68,10 @@ nested Kasumi manifest checkout. Platform build copyfiles/linkfiles are retained
 canonical Izumi source commits; publish those commits before publishing the lock.
 The build host here is Ubuntu 26.04/WSL2 with older ncurses compatibility libraries
 and the Android-provided Python runtimes. Host adaptations are separate commits.
+
+Build repairs include a packaged Android mke2fs configuration for APEX generation
+(copied from system/extras/ext4_utils/mke2fs.conf), avoiding modern host defaults
+unsupported by the Android toolchain. The unused legacy root/initlogo.rle copy
+is removed; no SELinux check was disabled to work around its missing label.
+The ARM WebView Git LFS object must be hydrated: its pinned APK is 98,976,335 bytes,
+SHA256 e41069f9a959f2a79f2a5bbcf8db3a38b6d4dfd98f9b6df4990715fcc38fffba.
