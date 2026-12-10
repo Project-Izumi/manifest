@@ -1,0 +1,76 @@
+Project Izumi d2vzw recovery hardware checkpoint — 2026-12-10
+
+Candidate: Izumi-TWRP-d2vzw-untested-20261210.img
+SHA256: d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c
+Size: 10,049,536 bytes. Your measured recovery partition is 10,485,760 bytes,
+/dev/block/mmcblk0p18 (by-name/recovery). This candidate has compiled, passed
+the size check, and has correct d2 addresses/header. It has NOT booted on hardware.
+It is intentionally unthemed until basic recovery functions are verified.
+
+This test installs recovery only. Keep the current ROM, unlocked LE6 bootloader,
+MF1 modem, EFS/NV and provisioning. No factory reset or firmware update is needed.
+
+Prepare the fallback before installing
+
+1. Keep your known-good TWRP 3.6.2_9-0 image and working Odin setup available on
+   the PC. The accompanying twrp-3.6.2_9-0-d2vzw-recovery-only.tar contains ONLY
+   recovery.img, byte-identical to TeamWin's published image:
+   SHA256 33e7491591bdae7083b1c96a47ba40da2cf4b09b3f27bdcb378ee129af520684.
+   The TAR has its own .sha256sum file. Source/download reference:
+   https://twrp.me/samsung/samsunggalaxys3verizon.html
+
+2. Boot the currently working TWRP and verify that the PC sees it:
+   adb devices
+   adb shell getprop ro.twrp.version
+
+3. Back up Boot, System and Data to the external SD in the current TWRP. Copy
+   the backup to the PC. Also save the exact currently installed recovery:
+   adb shell "dd if=/dev/block/platform/msm_sdcc.1/by-name/recovery of=/external_sd/d2vzw-known-good-recovery.img bs=4096"
+   adb pull /external_sd/d2vzw-known-good-recovery.img
+   These commands read the recovery partition; they do not write a block device.
+
+Install the candidate using the current TWRP
+
+4. In Windows Command Prompt, with the downloaded candidate in the current folder:
+   certutil -hashfile Izumi-TWRP-d2vzw-untested-20261210.img SHA256
+   Confirm the hash above, then:
+   adb push Izumi-TWRP-d2vzw-untested-20261210.img /external_sd/
+
+5. In TWRP choose Install, Install Image/Images, the candidate .img, then
+   RECOVERY as the destination. Do not select Boot or System. Swipe to flash.
+   This is the installation method documented by TeamWin for existing TWRP.
+   Choose Reboot -> Recovery to test it immediately.
+
+Check and collect
+
+6. Check display orientation/brightness, touch across all screen edges, ADB,
+   internal storage and the external SD. Mount System read-only for inspection.
+   Do not format or wipe anything as part of this initial test.
+
+7. From the PC, save:
+   adb shell getprop > izumi-recovery-properties.txt
+   adb shell dmesg > izumi-recovery-dmesg.txt
+   adb pull /tmp/recovery.log izumi-recovery.log
+   adb shell "mount; cat /proc/partitions; ls -l /dev/block/platform/msm_sdcc.1/by-name" > izumi-recovery-storage.txt
+
+8. Check USB MTP visibility. Enter Advanced -> ADB Sideload, verify that
+   `adb devices` reports sideload, then cancel without sending a package.
+   Installation through sideload will be tested with the actual Izumi ROM ZIP.
+   Make a small Boot backup to external SD and verify completion. A restore test
+   of that exact backup should precede declaring backup/restore supported.
+   Reboot the existing ROM and check that the bootloader/baseband still report
+   I535VRALE6 and I535VRBMF1.
+
+If the candidate cannot boot or has unusable touch
+
+9. If ADB works, collect logs before restoring. Otherwise use the established
+   Samsung Download Mode/Odin recovery path: power down, hold Volume Down +
+   Home + Power, then confirm Download Mode with Volume Up. Use ONLY the known-
+   good recovery-only TAR in Odin's AP/PDA slot. Keep Re-Partition OFF, supply
+   no PIT, and do not populate BL/CP/CSC. Keep Auto Reboot OFF; after PASS, boot
+   directly into recovery with Volume Up + Home + Power. This restores recovery
+   without replacing the unlocked boot chain or MF1 modem.
+
+Report whether recovery boots, display/touch work, storage mounts, ADB/MTP work,
+and backup completes. Share relevant error/AVC excerpts from the logs; keep ROM
+backups and any EFS/NV backups private. No Izumi ROM has been installed by this test.

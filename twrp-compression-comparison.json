@@ -1,0 +1,22 @@
+{
+  "lzma_bytes": 6969386,
+  "xz_bytes": 6969140,
+  "xz_saved_bytes": 246,
+  "dictionary_bytes": 33554432,
+  "same_uncompressed_ramdisk": true,
+  "xz_arm_bytes": 7077312,
+  "xz_armthumb_bytes": 6875836,
+  "xz_armthumb_saved_bytes": 93550,
+  "uncompressed_sha256": "04c7f5eb24b688a0d9df9b04c965f169c371f55a7dc9deddfa12634b6197c1bf",
+  "host_kernel_decoder_test": "PASS: original Linux 3.4 XZ_DYNALLOC, ARM-Thumb, ASan/UBSan; exact CPIO match",
+  "hardware_validated": false,
+  "plain_xz_image_bytes": 10145792,
+  "lzma_image_bytes": 10139648,
+  "plain_xz_image_saved_bytes": -6144,
+  "note": "Raw compressor comparison uses one identical CPIO. Complete images also differ in kernel decoder and build metadata.",
+  "final_xz_armthumb_image_bytes": 10049536,
+  "final_xz_armthumb_image_sha256": "d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c",
+  "final_xz_armthumb_image_saved_bytes": 90112,
+  "final_partition_margin_bytes": 436224,
+  "final_cpio_sha256": "7a473ba85ac8f6bcf8d373e689b2c964b23000537310ce13b41ed8d2143f4b25"
+}

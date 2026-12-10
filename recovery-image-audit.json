@@ -1,0 +1,27 @@
+{
+  "image": "out/releases/Izumi-TWRP-d2vzw-untested-20261210.img",
+  "sha256": "d31917119962a5b25eeabde437f68405481b6629929dbb9e51c79b93d40d4e2c",
+  "bytes": 10049536,
+  "source_partition_limit": 10485760,
+  "margin_bytes": 436224,
+  "kernel_bytes": 3173096,
+  "ramdisk_bytes": 6871372,
+  "page_bytes": 2048,
+  "kernel_address": "0x80208000",
+  "ramdisk_address": "0x81700000",
+  "tags_address": "0x80200100",
+  "android_version": [
+    9,
+    0,
+    0
+  ],
+  "physical_capacities_verified": true,
+  "hardware_validated": false,
+  "physical_recovery_bytes": 10485760,
+  "ramdisk_compression": "XZ",
+  "ramdisk_filter": "ARM-Thumb",
+  "ramdisk_check": "CRC32",
+  "dictionary_bytes": 33554432,
+  "host_kernel_decoder_verified": true,
+  "build_log": "records/recovery-build-19.log"
+}

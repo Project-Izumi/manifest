@@ -1,0 +1,39 @@
+Izumi recovery source reproduction
+
+Create a separate checkout (do not reuse the Android 11 output directory):
+  repo init -u https://github.com/Project-Izumi/manifest -b izumi-11 -m recovery.xml --depth=1
+  repo sync -c --no-clone-bundle --no-tags -j6
+  python3 .repo/manifests/tools/bootstrap_recovery_python.py
+  export PATH="$PWD/.izumi-host-bin:$PATH"
+  export ALLOW_MISSING_DEPENDENCIES=true
+  source build/envsetup.sh
+  lunch omni_d2vzw-eng
+  m -j4 recoveryimage
+
+The minimal TWRP manifest omits full-OS modules; ALLOW_MISSING_DEPENDENCIES is
+required by that upstream manifest. All dependencies of recoveryimage must
+still build. The 228 project revisions in recovery.xml are pinned, including
+Izumi's TWRP, host-locale and compression changes and the attributed d2 kernel.
+
+This old build requires Python 2 for kernel headers and packaging. The bootstrap
+script fetches a pinned Android py2-cmd and its matching libc++.so, verifies both
+SHA-256 hashes, and creates private python/python2/python2.7 aliases. It tests
+Python 2.7 and zlib before returning. --source accepts an existing identical
+Android 11 py2-cmd and adjacent lib64 instead of downloading. No system Python
+is replaced. The old prebuilts/python/linux-x86/2.7.5 tree is missing zlib.
+Newer host distributions also need the old ncurses/tinfo compatibility libraries.
+
+Output: out/target/product/d2vzw/recovery.img. Verify its byte count against
+10,485,760 before installation. Hardware test instructions are in RECOVERY-TEST.txt.
+No cosmetic theme changes precede the owner's basic recovery validation.
+
+The recovery ramdisk uses XZ with CRC32, ARM-Thumb filtering and a 32 MiB
+dictionary. The selected d2 kernel enables CONFIG_RD_XZ and the ARM-Thumb
+decoder. Plain XZ gave no useful size saving over the earlier LZMA ramdisk;
+the filter reduces the complete candidate by 90,112 bytes to 10,049,536 bytes,
+leaving 436,224 bytes of partition headroom. See twrp-compression-comparison.json.
+
+Host stream-compatibility check (requires a C compiler with ASan/UBSan):
+  python3 .repo/manifests/tools/test_kernel_xz.py kernel/samsung/d2 out/target/product/d2vzw/ramdisk-recovery.img out/target/product/d2vzw/ramdisk-recovery.cpio
+This compiles the selected kernel's original decoder and compares its output
+with the exact uncompressed CPIO. It does not establish hardware boot support.
