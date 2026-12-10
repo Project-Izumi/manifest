@@ -1,0 +1,15 @@
+{
+  "candidate": "fix4",
+  "owner_observation": "USB connects; Android ADB authentication blocks log capture; screen remains black",
+  "boot_success": false,
+  "usb_enumeration": "owner confirmed",
+  "adb_transport": "Authenticated Windows host captured logcat",
+  "display": "Blocked: composer waits on missing vendor Binder service manager",
+  "next_step": "Authorize the existing Windows host public key through official TWRP, retain ro.adb.secure=1, then capture all-buffer logcat",
+  "blur_fix": "Verified: SurfaceFlinger disables blur, initializes EGL; previous abort absent",
+  "persist_mount": "Verified successful",
+  "firmware_mount": "Verified successful, read-only",
+  "efs_mount": "Denied init mounton; mount_all returns -1",
+  "sensors": "MPU, MPU IRQ and timer IRQ node access denied before inv_mpu_open fails and null dereference",
+  "audio": "audio 2.0 factory registration completes; playback not tested"
+}

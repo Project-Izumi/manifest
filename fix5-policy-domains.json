@@ -1,0 +1,9 @@
+{
+  "permissive_domains": [
+    "su",
+    "backuptool"
+  ],
+  "unchanged_inherited_userdebug_domains": true,
+  "new_permissive_domains": [],
+  "sensors_composer_init_remain_enforcing": true
+}

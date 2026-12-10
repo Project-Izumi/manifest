@@ -1,0 +1,43 @@
+Project Izumi d2vzw fix5 — log-driven boot fixes
+
+Hardware evidence from fix4
+- Authorized USB/ADB works; all-buffer logcat captured.
+- SurfaceFlinger no longer aborts on blur, and Adreno EGL initializes.
+- Composer waits on /dev/vndbinder. init explicitly reports the missing
+  vndservicemanager service. QService::init synchronously gets that manager.
+- Persist and read-only modem firmware mounts succeed. EFS mounton is denied,
+  causing mount_all to return -1. ro.crypto.state/type and init.svc.zygote are
+  empty in the owner's follow-up; SurfaceFlinger and composer are running.
+- MPU/MPU IRQ nodes have generic device labels; timer IRQ has a historical
+  system_server-only label. Sensor HAL read/write denials precede failed
+  inv_mpu_open and the libmllite null dereference.
+- Audio 2.0 factory registration and AudioFlinger stream initialization progress;
+  actual sound has not been verified.
+
+Independent changes
+1. Package upstream vndservicemanager with its normal init definition. Existing
+   qdisplay_service context and composer permissions are retained.
+2. Permit init mounton for the already-labeled efs_file directory, matching
+   jf sepolicy/vendor/init.te at 5c8c1b8e9ec738faaa9d164e7dc80a5b65ae7831.
+   No EFS content grant, forced crypto property or encryption bypass.
+3. Label /dev/mpu, /dev/mpuirq and /dev/timerirq as sensors_device. Reuse the
+   existing dedicated sensor HAL permissions; no generic device access grant.
+
+Still pending
+Hardware retest of display, Zygote startup, EFS mount and sensors. The old
+sensor library still has poor error handling; removing the evidenced access
+failure does not prove all sensor functions work. Camera text relocations,
+netmgr library resolution, filesystem-check DAC ownership and remaining
+specific sysfs denials need follow-up. Do not bulk-apply audit2allow output.
+
+SELinux remains enforcing. SPL and firmware baseline are unchanged. Recovery
+work remains deferred. Install only with official TWRP; ZIP writes boot/system.
+
+Validation: build26 passed, ZIP CRC and development signature passed.
+ZIP 628946878 bytes, SHA256 311e187b45143661b6b9dd5f14895dcd8a1e76bd724d8a347b23092b537d7757.
+Boot 4995072 / 10485760 bytes.
+Expanded system 1572864000 / 1572864000 bytes,
+58683392 bytes free inside ext4.
+Installer unchanged, boot/system only; no recovery or firmware payload.
+Existing userdebug su/backuptool policy exceptions unchanged; no new permissive
+domains. Sensors, composer and init remain enforcing. No bundled su binary.

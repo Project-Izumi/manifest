@@ -1,0 +1,4 @@
+Properties in request order: ['', '', '', 'running', 'running']
+/dev/block/platform/msm_sdcc.1/by-name/userdata /data ext4 rw,seclabel,nosuid,nodev,noatime,journal_checksum,journal_async_commit,noauto_da_alloc,data=ordered 0 0
+/dev/block/platform/msm_sdcc.1/by-name/persist /persist ext4 rw,seclabel,nosuid,nodev,relatime,data=ordered 0 0
+/dev/block/platform/msm_sdcc.1/by-name/modem /firmware-mdm vfat ro,context=u:object_r:firmware_file:s0,relatime,fmask=0177,dmask=0177,codepage=cp437,iocharset=iso8859-1,shortname=lower,errors=remount-ro 0 0

@@ -1,18 +1,18 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL fix3: second-stage Android services run; no bootloader crash; black screen. fix4 awaiting hardware test
+Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL fix4: Zygote not started; EFS denial causes mount_all failure; fix5 pending test
 Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,NOT TESTED
 SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,NOT TESTED
-Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",FAIL fix3: SurfaceFlinger GLES3 blur abort confirmed in tombstones; opt-out integrated for fix4; hardware retest pending
+Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix4: EGL initializes and blur crash resolved; composer waits on missing vndservicemanager; display remains black
 Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",NOT TESTED
 Storage,Partition capacities measured from owner device,System/data/cache and external SD mounting; encryption,NOT TESTED
-ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",FAIL fix3: no host enumeration; FunctionFS adaptation integrated for fix4; hardware retest pending
+ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",PARTIAL fix4: USB enumeration and authenticated adb logcat confirmed; MTP not tested
 Audio,Legacy d2 policy XML validates; source HAL builds,"Speaker, wired headset, microphone and call routing",NOT TESTED
 Startup music,Native bootanimation compiled; supplied PCM and parser verified,"Cold boot, sync, early exit, toggle persistence, charging exclusion",NOT TESTED
 Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, suspend and reconnect",NOT TESTED
 Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",NOT TESTED
 GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,NOT TESTED
 Camera,Private socket directory and narrow string relocation prepared,"Front/rear capture, autofocus, video and crashes",NOT TESTED
-Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",FAIL fix3: inv_set_mpu_sensors null dereference; unresolved
+Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",FAIL fix4: read/write denied on InvenSense nodes before inv_mpu_open failure; labels corrected in fix5; retest pending
 Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",NOT TESTED
 Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,NOT TESTED
 LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
