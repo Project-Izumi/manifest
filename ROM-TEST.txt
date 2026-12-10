@@ -4,11 +4,12 @@ Project Izumi d2vzw — ROM test using official TWRP
 Recovery development is deferred at the owner's request. Use the known-working
 official TWRP 3.6.2_9-0. No Izumi recovery test is required to install this ROM.
 
-ROM: Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
-Size: 629,041,572 bytes
-SHA256: 13a0687092d311db8076115b9c75783a982440c35c0b5a343966f692597b2e26
+ROM: Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip
+Size: 629,043,115 bytes
+SHA256: 52fbf65d0bd18ae70056911c81668b45589103c183069cc649021344a2428ab9
 
-This build includes the SDCC regulator retry fix in the full ROM kernel. The
+This build retains the SDCC regulator fix, adds upstream kernel getrandom
+backports, and fixes the installer libc ENOSYS abort under official TWRP. The
 later recovery reboot has not been diagnosed and does not establish whether
 this ROM will boot. Android functionality remains untested.
 
@@ -21,7 +22,7 @@ Keep a matching Boot/System/Data backup and important files on external SD/PC.
 Preserve existing EFS/NV backups; this test does not require restoring them.
 Confirm official TWRP mounts internal storage and external SD and has working ADB.
 In Windows Command Prompt, verify the downloaded ZIP:
-  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip SHA256
+  certutil -hashfile Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip SHA256
 
 2. Install from official TWRP
 Use Advanced Wipe: System, Data, Cache and Dalvik/ART Cache ONLY. This removes
@@ -29,7 +30,7 @@ the old OS and application data. Keep Internal Storage, Micro SDcard and all
 firmware/EFS/NV partitions untouched. Do not Format Data to bypass a mount error.
 
 Install the ZIP from external SD, or select ADB Sideload and run:
-  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip
+  adb sideload Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip
 Save the installation log before reboot:
   adb pull /tmp/recovery.log izumi-rom-install.log
 If installation fails, stop and keep the log; do not reboot into an incomplete OS.

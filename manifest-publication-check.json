@@ -39,8 +39,8 @@
     "manifest": "baseline.xml",
     "path": "kernel/samsung/d2",
     "repository": "Project-Izumi/android_kernel_samsung_d2",
-    "pin": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
-    "branch_head": "14188fda3d8d5a656c9c95cc2ece4e5ac7866abf",
+    "pin": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
+    "branch_head": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
     "exact_match": true,
     "returncode": 0
   },
@@ -84,8 +84,8 @@
     "manifest": "baseline.xml",
     "path": "bionic",
     "repository": "Project-Izumi/bionic",
-    "pin": "ac0530290b5e79102255c15870f2d6b14c6e98f3",
-    "branch_head": "ac0530290b5e79102255c15870f2d6b14c6e98f3",
+    "pin": "5f9e464f449c81d20e21b258c6ffc5a6829fe85e",
+    "branch_head": "5f9e464f449c81d20e21b258c6ffc5a6829fe85e",
     "exact_match": true,
     "returncode": 0
   },

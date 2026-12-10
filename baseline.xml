@@ -891,7 +891,7 @@
   <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="01ebbd95e85bdcb151b4d9b27299caa174db4d71" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="0ffc7706c94a44578f9f8c401185863c51cb0e9d" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
-  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="14188fda3d8d5a656c9c95cc2ece4e5ac7866abf" />
+  <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="d95fbdce156db3a0b765b54dda48fcf47fb41bab" />
   <project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="434297f8334a00e529b1b7087dfc294cc15970d9" />
   <project name="Project-Izumi/frameworks_av" path="frameworks/av" remote="github" revision="0e7f5b6f4258b2a61ffb44d097751d9f5f686dc9" />
   <project name="Project-Izumi/frameworks_native" path="frameworks/native" remote="github" revision="0ab1665f879b527ee87ef3521a3007e5c7c83bf2" />
@@ -902,7 +902,7 @@
   <project name="LineageOS/android_external_sonivox" path="external/sonivox" remote="github" revision="83082a72582da67e80dc23220d7e98d5494644dc" />
   <project name="Project-Izumi/proprietary_vendor_samsung" path="vendor/samsung" remote="github" revision="129d51d9c05b4ec418393a343f1d1fb378dcbad6" />
   <project name="LineageOS/android_hardware_samsung" path="hardware/samsung" remote="github" revision="6710479da9e205360dc9097a7aa264bb40e6e5be" />
-  <project name="Project-Izumi/bionic" path="bionic" remote="github" revision="ac0530290b5e79102255c15870f2d6b14c6e98f3" />
+  <project name="Project-Izumi/bionic" path="bionic" remote="github" revision="5f9e464f449c81d20e21b258c6ffc5a6829fe85e" />
   <project name="Project-Izumi/system_core" path="system/core" remote="github" revision="ef3803acd66896794462817ee7517cd3657f2c3d" />
   <project name="Project-Izumi/android_system_netd" path="system/netd" remote="github" revision="b3f363deb5287dc3492bbc217ba25930530bb675" />
   <project name="Project-Izumi/packages_apps_Settings" path="packages/apps/Settings" remote="github" revision="62ad7c38c96908d07280a3c4fdb9ae471e041ef2" />

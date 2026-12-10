@@ -1,0 +1,61 @@
+Project Izumi d2vzw — updater SIGABRT under official TWRP
+2026-12-10
+
+Owner log from the sdcc-fix1 package:
+  getentropy failed: Function not implemented
+  libc: getentropy failed: Function not implemented
+  Updater process ended with signal: 6
+
+This is SIGABRT from libc's arc4random initialization, not an Edify parse error
+number 6. Sideload transferred the package and TWRP extracted the updater. The
+statically linked Android 11 updater runs under the CURRENT recovery kernel;
+flashing a new ROM kernel cannot supply missing syscalls to that running process.
+
+Bionic commit 5f9e464f4 restores the AOSP /dev/urandom helper from before
+73ac2987c732738e45d16ca92cff160950d54a64, restricted to getrandom returning ENOSYS.
+The helper retries EINTR and short reads, fails on EOF, uses O_NOFOLLOW and
+O_CLOEXEC, and preserves errno across ScopedFd cleanup. It does not invent
+entropy or treat other errors as a reason to bypass the syscall. The fallback
+has the legacy kernel's /dev/urandom entropy guarantees; it does not claim the
+newer syscall's initialization guarantee on a kernel that lacks that syscall.
+Source history and attribution remain in Project-Izumi/bionic.
+AOSP helper reference:
+https://android.googlesource.com/platform/bionic/+/refs/heads/android13-frc-conscrypt-release/libc/bionic/getentropy.cpp
+
+The ROM kernel now implements getrandom so normal Android userspace retains
+blocking entropy initialization semantics instead of needing that fallback.
+Existing Lineage jf backports were reused with author attribution:
+- a559847f65621b5b23e9df344882719cb528b168 -> Izumi 6c77cbcf6
+  Introduce getrandom; upstream Linux c6e9d6f38894798696f23c8084ca7edbf16ee895.
+- 9dcede8b81b5a8a18db91424b0ff902724d1209b -> Izumi 4bb6983cb
+  Wake all waiters; upstream Linux 1d9de44e268d880cbe2d0bd3be1ef0661f93fd34.
+- 4dc3c1523b9d668e3e633403be66048f418857ed -> Izumi d95fbdce1
+  ARM syscall 384; upstream Linux eb6452537b280652eee66801ec97cc369e27e5d8.
+
+Conflict adaptation: d2 lacks jf's prandom_reseed_late API. Retain d2's existing
+positive entropy-credit initialization accounting, add the getrandom wait queue
+and wake all callers on initialization, and omit the unrelated absent prandom
+reseed hook. The ARM kernel compiles and exports sys_getrandom. Existing Android
+seccomp policies permit syscall 384; no policy relaxation or SPL change is made.
+The previous SDCC regulator fix remains included. TWRP development stays deferred.
+
+Validation:
+- Actual original ARM updater under qemu-arm with getrandom forced to ENOSYS:
+  reproduces the owner's libc error and SIGABRT.
+- Patched actual ARM updater under the identical condition: uses /dev/urandom,
+  passes BoringSSL startup self-tests and reaches main's argument validation.
+- With a synthetic ZIP containing only ui_print, patched updater evaluates the
+  Edify script and exits 0 under forced ENOSYS. No partition writes or mounts.
+- Host fault injection against the actual getentropy implementation passes
+  ASan/UBSan: lengths 0..257, retries, partial reads, descriptor cleanup, EOF,
+  errno preservation, and propagation of non-ENOSYS errors.
+- Emulation is a targeted syscall-absence regression, NOT a full legacy kernel
+  or device installation test. Phone sideload and Android boot remain pending.
+
+Reproduce the binary startup test from the workspace:
+  cc -Wall -Wextra -Werror sources/izumi-manifest/tools/getrandom_enosys.c -o /tmp/izumi-no-getrandom
+  /tmp/izumi-no-getrandom qemu-arm -strace PATH_TO_UPDATE_BINARY
+The fixed binary invoked with no arguments intentionally exits 1 after printing
+"unexpected number of arguments: 1". The unfixed binary aborts before that point.
+The wrapper only applies an inherited syscall filter to its own child process.
+Do not invoke the real ROM install script on the host; the probe used ui_print only.

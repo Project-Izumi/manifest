@@ -9922,6 +9922,36 @@
       "description": "vold: add support for more filesystems for public storage",
       "validation": "git diff --check and filesystem backend review; Android build and runtime pending",
       "integration": "Use upstream filesystem detection: Exfat.cpp mounts via kernel, so do not falsely advertise FUSE exFAT support. d2 CONFIG_EXFAT_FS remains disabled; exFAT storage support is pending."
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "a559847f65621b5b23e9df344882719cb528b168",
+      "izumi_commit": "6c77cbcf67eacdddd6f189b8b5708f09d105c431",
+      "description": "Introduce getrandom with blocking pool-initialization semantics",
+      "validation": "Full ROM build passed; ARM kernel contains sys_getrandom and syscall 384 wiring; existing seccomp permits syscall; hardware RNG/boot behavior remains untested",
+      "classification": "Legacy kernel compatibility and entropy initialization; not a CVE coverage claim",
+      "adaptation": "Keep d2 positive-credit initialization accounting; omit absent prandom_reseed_late hook; preserve getrandom wait/wakeup semantics"
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "9dcede8b81b5a8a18db91424b0ff902724d1209b",
+      "izumi_commit": "4bb6983cb72939dc370ef596757147892ecf858d",
+      "description": "Wake every blocked getrandom caller when entropy pool becomes ready",
+      "validation": "Full ROM build passed; ARM kernel contains sys_getrandom and syscall 384 wiring; existing seccomp permits syscall; hardware RNG/boot behavior remains untested",
+      "classification": "Legacy kernel compatibility and entropy initialization; not a CVE coverage claim",
+      "adaptation": "Wakeup hunk adapted to retained d2 initialization block"
+    },
+    {
+      "repository": "sources/kernel-d2",
+      "upstream_repository": "https://github.com/LineageOS/android_kernel_samsung_jf",
+      "upstream_commit": "4dc3c1523b9d668e3e633403be66048f418857ed",
+      "izumi_commit": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
+      "description": "Wire getrandom into ARM syscall 384",
+      "validation": "Full ROM build passed; ARM kernel contains sys_getrandom and syscall 384 wiring; existing seccomp permits syscall; hardware RNG/boot behavior remains untested",
+      "classification": "Legacy kernel compatibility and entropy initialization; not a CVE coverage claim",
+      "adaptation": "Clean ARM syscall wiring backport"
     }
   ],
   "reported_spl_changed": false,
@@ -11267,6 +11297,14 @@
       "result": "Committed-source build passed; 10051584 bytes with 434176-byte headroom; functional XML controls preserved; kernel decoder host check passed",
       "sha256": "d6ab2e6615d72f60d353c2577900f276e69478d52045c271d8613f6b754275a2",
       "evidence": "records/recovery-build-21.log; RECOVERY-THEME.txt",
+      "hardware_validated": false
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Installer getentropy compatibility and ROM kernel getrandom",
+      "result": "Build passed; updater abort reproduced then print-only Edify probe passed under ARM QEMU/forced ENOSYS; ZIP CRC/signature and image capacities verified",
+      "sha256": "52fbf65d0bd18ae70056911c81668b45589103c183069cc649021344a2428ab9",
+      "evidence": "rom-install-fix2-audit.json; updater-enosys-validation.json; INSTALLER-GETENTROPY-FIX.txt",
       "hardware_validated": false
     }
   ]

@@ -1,0 +1,1 @@
+PASS: lengths 0..257, ENOSYS fallback, partial reads, EINTR, errno restoration, cleanup, EOF, and non-ENOSYS error propagation

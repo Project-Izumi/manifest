@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-10",
+  "tested_rom": "Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-sdcc-fix1.zip",
+  "owner_log": [
+    "getentropy failed: Function not implemented",
+    "libc: getentropy failed: Function not implemented",
+    "Updater process ended with signal: 6"
+  ],
+  "diagnosis": "Statically linked Android 11 updater calls getrandom through getentropy; running stock recovery kernel lacks syscall, libc arc4random aborts before installer script. Signal 6 is SIGABRT, not script parse error 6.",
+  "bionic_fix": "5f9e464f449c81d20e21b258c6ffc5a6829fe85e",
+  "kernel_backports": [
+    {
+      "upstream": "a559847f65621b5b23e9df344882719cb528b168",
+      "izumi": "6c77cbcf67eacdddd6f189b8b5708f09d105c431",
+      "description": "Introduce getrandom with blocking pool-initialization semantics"
+    },
+    {
+      "upstream": "9dcede8b81b5a8a18db91424b0ff902724d1209b",
+      "izumi": "4bb6983cb72939dc370ef596757147892ecf858d",
+      "description": "Wake every blocked getrandom caller when entropy pool becomes ready"
+    },
+    {
+      "upstream": "4dc3c1523b9d668e3e633403be66048f418857ed",
+      "izumi": "d95fbdce156db3a0b765b54dda48fcf47fb41bab",
+      "description": "Wire getrandom into ARM syscall 384"
+    }
+  ],
+  "fallback_scope": "Only ENOSYS; reads kernel /dev/urandom with legacy kernel entropy guarantees. No synthesized entropy, no fallback for EPERM/EFAULT/EAGAIN. Supported kernels retain blocking getrandom.",
+  "host_test": "Old actual ARM updater abort reproduced; patched actual ARM updater executes print-only Edify script under forced ENOSYS",
+  "hardware_install_status": "Build and host checks passed; awaiting stock TWRP installation",
+  "recovery_development": "Deferred; no TWRP rebuild or new recovery test",
+  "replacement_package": "Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-install-fix2.zip",
+  "replacement_sha256": "52fbf65d0bd18ae70056911c81668b45589103c183069cc649021344a2428ab9"
+}

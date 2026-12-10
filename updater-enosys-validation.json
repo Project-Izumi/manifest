@@ -1,0 +1,9 @@
+{
+  "test": "Actual ARM OTA updater under qemu-arm with host seccomp returning ENOSYS for getrandom",
+  "before": "Original updater aborts SIGABRT with exact owner getentropy error",
+  "after_no_arguments": "Reaches main argument validation and exits 1 as expected, after BoringSSL self tests",
+  "after_probe_script": "Print-only Edify script succeeds with exit 0; no partition or mount operations in probe",
+  "fallback_observed": "ENOSYS followed by /dev/urandom open/read",
+  "after_sha256": "d17e72ae301068689e68d4093f05473debdb71b0f4fe691f86ff84138f5ab075",
+  "hardware_install_validated": false
+}

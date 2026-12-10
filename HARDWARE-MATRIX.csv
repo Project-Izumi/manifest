@@ -1,5 +1,5 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED; sdcc-fix1 rebuilt and package checks passed
+Boot,Complete Android 11 ROM ZIP built; boot image and first-stage mount checked,Cold boot to Android; boot loop and recovery fallback,NOT TESTED; install-fix2 packaged; prior updater SIGABRT addressed and awaiting phone retest
 Binder / IPC,MSM8960 kernel backport compiled; policy version 30 supported,Service startup and Binder stress,NOT TESTED
 SELinux,Neverallow and file-context checks enabled; hardware services enforcing,getenforce and AVC review,NOT TESTED
 Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",NOT TESTED
@@ -22,3 +22,4 @@ ZRAM / memory,Legacy configuration retained; no kernel migration,"Swap state, pr
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
 TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 header visible then reboots; USB unrecognized; official fallback boots
+ROM installer,ARM updater ENOSYS abort reproduced; corrected binary executes print-only Edify probe under QEMU,Sideload through official TWRP and inspect install log,Prior build FAIL before script; install-fix2 NOT TESTED on device
