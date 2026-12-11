@@ -885,7 +885,7 @@
   <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="github" revision="f4dd7153a0da3d5723690e2fda7ac0e80c98b18b" />
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="44fece02cd32d6d76722158e7fa140fe523e3651" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
-  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="6e6e8eebda852efed028d00575a667a4008d357f" />
+  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="5cf7ce97a43044874487ccd75182bd0eeafd383b" />
   <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="7394b83e49558e912812cd5381b60f902c28d87a" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="3f56e39dd9bfd9a41344b75a039b7bab5639a8bb" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
