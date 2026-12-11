@@ -1,5 +1,5 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,PARTIAL fix9: moving boot animation and SetupWizard reached; SystemUI crash and watchdog restart observed; fix10 retest pending
+Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,PASS fix10 owner report: boot completes and remains stable during initial use; factory-reset setup flow still pending
 Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,PARTIAL fix9: framework and multiple HAL services register; Binder stress not tested
 SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,PARTIAL fix9: Enforcing confirmed; remaining AVCs require individual investigation
 Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix9: fullscreen animated dots and setup UI confirmed; GL abort and wake deadlock observed; fix10 wake/fade fixes pending hardware validation
@@ -8,16 +8,16 @@ Storage,Partition capacities measured from owner device,System/data/cache and ex
 ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",PARTIAL fix9: authorized USB ADB and debug root confirmed; direct Windows ADB collection works; MTP not validated
 Audio,Legacy d2 policy XML validates; source HAL builds,"Speaker, wired headset, microphone and call routing",PARTIAL fix9: owner confirms Bushido! notification playback; headset/microphone/call routing not validated
 Startup music,Native bootanimation compiled; supplied PCM and parser verified,"Cold boot, sync, early exit, toggle persistence, charging exclusion",UNCONFIRMED fix9: owner could not distinguish startup playback over ambient noise; notification playback is separate evidence
-Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, suspend and reconnect",NOT TESTED
-Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",FAIL fix9: Bluetooth process aborts because HCI service is unavailable
-GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,NOT TESTED
+Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, suspend and reconnect",FAIL fix10 owner report: no radio hardware functions; Wi-Fi not working
+Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",FAIL fix10 owner report: no radio hardware functions; Bluetooth not working; fix9 logs show HCI service unavailable
+GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,FAIL fix10 owner report: no radio/GNSS hardware functions observed
 Camera,Private socket directory and narrow string relocation prepared,"Front/rear capture, autofocus, video and crashes",NOT TESTED
 Sensors,Legacy HAL 0.1 metadata adapter compiled and registered; FIFO/injection/direct-channel unsupported,"Accelerometer, gyro, light and proximity",PARTIAL fix8/9: adapted legacy HAL registers and framework sensorservice starts; physical sensor accuracy not validated; no FIFO flush/injection/direct channel support
-Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",FAIL fix9: radio library loading reports missing libdsi_netctrl.so; registration not established
+Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",FAIL fix10 owner report: no radio hardware functions; fix9 logs show missing libdsi_netctrl.so and no RIL registration
 Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,FAIL fix9: wake_lock open blocked by DAC; no blanket dac_override grant added
-LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
+LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",FAIL fix10 owner report: no cellular/radio functions on MF1 cohort
 EFS / NV preservation,Final ZIP write list audited: system and boot; no firmware or recovery payload,Confirm unchanged provisioning after clean install,NOT TESTED
-Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",PARTIAL fix9: Health service registers; display wake deadlock reproduced and released by legacy on request; fix10 opt-in resume fix awaits repeated sleep/wake and drain tests
+Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",PARTIAL fix10 owner report: screen wake is slow but consistent; repeated wake works; resume latency and battery drain not measured
 ZRAM / memory,Legacy LMK/ZRAM retained; ashmem/IPC fixes integrated; ART uses ashmem dual mappings when memfd is unavailable,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
 Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,PARTIAL: fix9 boot animation confirmed; fix10 SetupWizard and default/picker images verified inside packaged APKs; clean-reset visual test pending

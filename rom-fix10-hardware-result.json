@@ -1,0 +1,20 @@
+{
+  "source": "Owner report after fix10 install",
+  "boot": "Stable during owner testing",
+  "wake": "Consistent but slow; resume works",
+  "radio": "No radio hardware functions work",
+  "firmware_baseline": {
+    "bootloader": "I535VRALE6",
+    "baseband": "I535VRBMF1"
+  },
+  "radio_tree_observations": [
+    "Fix9 log showed RIL cannot load libdsi_netctrl.so",
+    "Bluetooth HCI service was unavailable"
+  ],
+  "remaining_validation": [
+    "Factory-reset SetupWizard and image sizing",
+    "Measure wake latency and suspend power drain",
+    "Collect current radio logs/props when convenient"
+  ],
+  "full_hardware_validation": false
+}
