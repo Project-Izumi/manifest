@@ -13,7 +13,10 @@ with zipfile.ZipFile(a.package) as z,zipfile.ZipFile(a.previous) as old:
     assert z.testzip() is None
     assert set(z.namelist())==set(old.namelist())
     script='META-INF/com/google/android/updater-script'
-    assert z.read(script)==old.read(script), 'Installer actions changed'
+    # Permit only the generated build timestamp in the informational fingerprint.
+    def normalized_script(data):
+        return re.sub(rb'(?m)^(ui_print\("Target: samsung/izumi_d2vzw/d2vzw:11/RQ3A\.211001\.001/eng\.perido\.)[0-9]{8}\.[0-9]{6}(:userdebug/test-keys"\);)$', rb'\1<build-time>\2', data)
+    assert normalized_script(z.read(script)) == normalized_script(old.read(script)), 'Installer actions changed' 
     partitions=sorted(set(re.findall(r'/dev/block/platform/msm_sdcc\.1/by-name/([A-Za-z0-9_]+)',z.read(script).decode())))
     assert partitions==['boot','system']
     assert not any('recovery' in n.lower() for n in z.namelist())

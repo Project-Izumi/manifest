@@ -1,0 +1,11 @@
+{
+  "candidate": "fix6",
+  "owner_observation": "Animation fills screen but dots appear frozen",
+  "boot_success": false,
+  "animation_archive": "12 distinct frames verified; motion stall not yet diagnosed",
+  "jit": "Previous Cache +W abort absent in current capture; system_server proceeds to BatteryService",
+  "system_server_failure": "No IHealth service instance default or backup available",
+  "keystore_failure": "No viable keymaster device; keymaster3/4 services absent",
+  "sensor_failure": "Known legacy HAL version rejection persists",
+  "pending": "Live bootanimation backtrace; do not infer GPU or audio cause from a still frame"
+}

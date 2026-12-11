@@ -1,0 +1,27 @@
+Project Izumi fix7 hardware checkpoint
+
+Use official TWRP 3.6.2_9-0. Keep current backups. No Data wipe needed for this
+update from fix6. Firmware/bootloader/modem/EFS/NV are not installation targets.
+Recovery engineering remains deferred; this ZIP writes only boot and system.
+
+In TWRP, select Advanced > ADB Sideload, then on Windows:
+adb sideload "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix7.zip"
+
+Reboot System. The existing authorized host key remains required. This debug
+candidate starts adbd as root before SystemUI; no Developer Options toggle is
+needed. Confirm with `adb shell id` (uid=0 expected). No app su is installed.
+`adb unroot` drops privileges until next reboot. This is a temporary bring-up
+default, not a production security setting.
+
+Once the animation is visible (or the boot appears stuck), run:
+cmd /c "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\collect-fix7.cmd"
+
+The helper captures identity/enforcement/service state, bootanimation backtrace,
+logcat and dmesg to izumi-fix7-*.txt in the project folder. It does not call
+adb root or require Settings. If it waits at adb wait-for-device, check adb
+devices; report unauthorized/offline/absent status rather than repeatedly flashing.
+
+Report whether the dots animate, startup sound plays, and SetupWizard appears.
+The missing Health and Keymaster services are added; runtime functionality is
+not yet established. Sensors still need legacy ABI adaptation. No frozen
+animation or audio fix is claimed without the next device evidence.

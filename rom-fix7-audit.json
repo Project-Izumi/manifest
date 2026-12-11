@@ -1,0 +1,33 @@
+{
+  "package": "out/releases/Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix7.zip",
+  "bytes": 629121369,
+  "sha256": "ae0ee363a59fbbe03cf750f94f437b6394e9618c49cadb6c0c5afef75d1cb7b7",
+  "zip_crc_verified": true,
+  "development_signature_verified": true,
+  "installer_actions_unchanged": true,
+  "partition_references": [
+    "boot",
+    "system"
+  ],
+  "no_recovery_or_firmware_payload": true,
+  "packaged_updater_matches_enosys_test": true,
+  "updater_sha256": "d17e72ae301068689e68d4093f05473debdb71b0f4fe691f86ff84138f5ab075",
+  "boot_bytes": 4993024,
+  "boot_sha256": "1efd8c0f4924d3b105ddd18b416708e15251182a81876583ca3db5723654d2bd",
+  "boot_capacity_bytes": 10485760,
+  "first_stage_init_elf": true,
+  "first_stage_fstabs": {
+    "fstab.qcom": "# Android 11 first-stage mount. Keep recovery/data/radio mounts in fstab.qcom.\n# Android's image builder places root and /system together in system.img.\n/dev/block/platform/msm_sdcc.1/by-name/system /system ext4 ro,errors=panic wait,first_stage_mount\n"
+  },
+  "system_sparse_bytes": 1490907608,
+  "system_expanded_bytes": 1572864000,
+  "system_capacity_bytes": 1572864000,
+  "filesystem_free_bytes": 58470400,
+  "ext4_features": [
+    "0x28",
+    "0x42",
+    "0x7b"
+  ],
+  "kernel_getrandom_symbol_present": true,
+  "hardware_install_validated": false
+}
