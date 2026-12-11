@@ -818,7 +818,6 @@
   <project name="platform/system/connectivity/wificond" path="system/connectivity/wificond" remote="aosp" revision="57a054befc2a837ec8d1f63e2df6d51a9a3afd15" groups="pdk" />
   <project name="platform/system/connectivity/wifilogd" path="system/connectivity/wifilogd" remote="aosp" revision="d96bd96c699461682699628ba6bf604bf36f011a" groups="pdk" />
   <project name="platform/system/gatekeeper" path="system/gatekeeper" remote="aosp" revision="dd73a85fb461d6b6732fed1096ebd7b3e4619691" groups="pdk" />
-  <project name="platform/system/hardware/interfaces" path="system/hardware/interfaces" remote="aosp" revision="a2fe15bf96c8bb88c174ac61eab6c013a04332c4" groups="pdk" />
   <project name="platform/system/keymaster" path="system/keymaster" remote="aosp" revision="c6aaab44fee6db7c3a8bf1d473510f562aae29dd" groups="pdk" />
   <project name="platform/system/libartpalette" path="system/libartpalette" remote="aosp" revision="3468f55d442bf980af9c3e675e0edf2efe2cff11" groups="pdk" />
   <project name="platform/system/libhwbinder" path="system/libhwbinder" remote="aosp" revision="c98cc47aa6a19487e7aa6edcfdf4a37be99f6ff3" groups="pdk" />
@@ -884,11 +883,11 @@
   <project name="vendor_prebuilts" path="vendor/prebuilts" remote="kasumi" revision="f14d0971ae4cd1ce04da0255cbbf20a26f0803f0" />
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
   <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="github" revision="f4dd7153a0da3d5723690e2fda7ac0e80c98b18b" />
-  <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="953eafe229afd241f219055c58c268d8e3505f9e" />
+  <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="44fece02cd32d6d76722158e7fa140fe523e3651" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
-  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="1012ac84916bf46541b0a9e56e063bd7fbd653cc" />
+  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="ba2dd0e163afebccf4189f21b1da5488cf1a93a2" />
   <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="7394b83e49558e912812cd5381b60f902c28d87a" />
-  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="a33c88514f77878c6f472b2532da925cc1dd7bf0" />
+  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="3f56e39dd9bfd9a41344b75a039b7bab5639a8bb" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
   <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="9394c5a71bad4f4f0d16b0a6ace0ba20f4a3e0fd" />
   <project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="434297f8334a00e529b1b7087dfc294cc15970d9" />
@@ -937,11 +936,12 @@
   <project name="LineageOS/android_packages_modules_CellBroadcastService" path="packages/modules/CellBroadcastService" remote="github" revision="90f14e22b264993c1a23c83e69ecf2e093a299d0" />
   <project name="LineageOS/android_system_gsid" path="system/gsid" remote="github" revision="e7f504fe93b34d8e027af961544c0b0e92293148" />
   <project name="Project-Izumi/frameworks_ml" path="frameworks/ml" remote="github" revision="09f40e480df472a47df83616aeebe5304919dfa5" />
-  <project name="Project-Izumi/vendor_izumi" path="vendor/izumi" remote="github" revision="f778434a06880e0b92eda1defde9da77c153e12c" />
+  <project name="Project-Izumi/vendor_izumi" path="vendor/izumi" remote="github" revision="d2084851214f50ccfe5fddb90941a22525f89289" />
   <project name="Project-Izumi/android_external_stlport" path="external/stlport" remote="github" revision="8e04bea41600bba48a47fbbfb6b0f14db69e153b" />
   <project name="Project-Izumi/android_hardware_ril" path="hardware/ril" remote="github" revision="7cff2ad5a096e952fb64fef56065185f8e298068" />
   <project name="Project-Izumi/android_prebuilts_abi-dumps_vndk" path="prebuilts/abi-dumps/vndk" remote="github" revision="06f27cc83c32268cb4d27a6e9ba11c1e61f7ceac" />
   <project name="Project-Izumi/android_device_qcom_sepolicy-legacy" path="device/qcom/sepolicy-legacy" remote="github" revision="6b9b1d6defe3b78528dd9d1efe065e7f62262b4d" />
   <project name="Project-Izumi/system_sepolicy" path="system/sepolicy" remote="github" revision="e6dc3013ab91a2beea0355ae301bfd64f5a65a26" />
   <project name="Project-Izumi/device_lineage_sepolicy" path="device/lineage/sepolicy" remote="github" revision="779ab9430a47c81995482c654370041f2bbc121b" />
+  <project name="Project-Izumi/system_hardware_interfaces" path="system/hardware/interfaces" remote="github" revision="ac018bbccd55d73666a192b66fbd4ab1ea44cd9d" />
 </manifest>

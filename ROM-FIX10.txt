@@ -1,0 +1,49 @@
+Project Izumi fix10 hardware checkpoint — package validation PASSED
+
+Use official TWRP 3.6.2_9-0; recovery engineering remains deferred.
+Updating from fix9 does not require a Data wipe. For the planned clean setup
+and default-wallpaper test, use your normal TWRP factory reset; retain backups.
+The ROM installer targets boot/system only; never flash firmware to test this.
+
+In TWRP: Advanced > ADB Sideload. Windows CMD:
+adb sideload "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\Izumi-0.1-Konata-20261210-UNOFFICIAL-d2vzw-fix10.zip"
+
+If you factory reset, mount Data in TWRP after sideload and restore the previous
+ADB public-key authorization before booting (Windows CMD):
+cmd /c "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\restore-izumi-adb.cmd"
+The keys are saved locally and are not bundled in the ROM or published.
+The helper checks for TWRP and a mounted Data partition, restores only the
+previous adb_keys file with Android init's directory ownership, permissions
+and SELinux labels, and keeps authentication on.
+
+Reboot System. Authenticated debug ADB root remains enabled; no app su.
+First check SetupWizard/launcher and scrolling. Then use the power button to
+sleep and wake the screen, reporting whether it returns without UI restarts.
+Try a few sleep/wake cycles if the first works. Record startup audio separately
+from the already confirmed notification playback.
+
+Branding now covers SetupWizard and system default/picker wallpaper resources.
+An already saved wallpaper is not forcibly replaced. Select the Konata image
+through the wallpaper picker if Android retained the existing user wallpaper.
+
+After the test, capture diagnostics (Windows CMD):
+cmd /c "\\wsl.localhost\Ubuntu\home\peridot\project_izumi\out\releases\collect-fix10.cmd"
+
+This build addresses a confirmed ScrollView tracker ownership crash and the
+observed early-suspend/framebuffer wake deadlock. It also avoids EGL entirely
+for plain ColorFade screen-off animations, following the Android 12 fix.
+The separate SystemUI GL error
+abort is not yet isolated, and full UI stability/deep sleep remain unverified.
+Do not clear logs or wipe Data to work around a failure; report what happened.
+
+Package: 600537382 bytes
+SHA-256: 6e4fb0588d374e6da4c185f4fa6c6a016426bc6a01a1fb6c3fb76d5cf2137fb0
+Boot image: 4995072 / 10485760 bytes
+System image: 1572864000 / 1572864000 bytes
+Free ext4 space: 91766784 bytes
+
+Build33 PASS 04:27 (incremental after full build32 PASS 16:09).
+ZIP CRC, development signature, unchanged installer actions, tested updater,
+partition limits and actual packaged resource/binary checks passed.
+SELinux policy name/version check: 56 classes, no missing names, policy v30.
+Security SPL remains unchanged; no kernel/proprietary security completeness claim.

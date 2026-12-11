@@ -1,0 +1,10 @@
+{
+  "problem": "SetupWizard crashes in ScrollView.onTouchEvent: VelocityTracker.clear on null after parent intercept handling",
+  "cause": "Kasumi makes ScrollView velocity tracker and recycling helper static; parent and child share and recycle the same tracker",
+  "change": "Restore per-instance tracker and recycling helper as in LineageOS lineage-18.1",
+  "upstream_url": "https://github.com/LineageOS/android_frameworks_base/blob/lineage-18.1/core/java/android/widget/ScrollView.java",
+  "retrieved_source_sha256": "8747ef411ab14b980d41eecbaaaf81d74bff4b4a14dc6d374e1189fdb677118d",
+  "validation": "Upstream declarations verified; services and framework-minus-apex build PASS 05:03; hardware retest pending",
+  "upstream_revision": "d237a6cb5e162a6d945d2e09dbe6b2f0cdf0325d",
+  "fix_revision": "9c523751ad7"
+}

@@ -1,0 +1,14 @@
+{
+  "symptom": "Screen wake blocks SurfaceFlinger and leads to system_server watchdog restarts",
+  "evidence": [
+    "SurfaceFlinger main thread waits in HIDL setPowerMode",
+    "HWC worker remains in kernel msleep; msm_fb_blank waits on suspend.op_suspend",
+    "SystemSuspend repeatedly writes mem; legacy kernel request_suspend_state does not synchronously return from a full suspend/resume cycle",
+    "Explicit runtime on write released HWC: SurfaceFlinger dump answered and powerMode=On"
+  ],
+  "change": "Opt-in legacy resume on PowerManager.SuspendLockout acquisition, under existing suspend counter mutex; ordinary partial wakelocks do not wake display",
+  "security": "No new allow rules; immutable property uses exported_default_prop; existing sysfs_power rw permission",
+  "validation": "Runtime on probe released compositor; suspend service and unit test compiled; LegacyEarlySuspendTest passed on d2vzw using mock descriptors; new ROM hardware wake-cycle test pending",
+  "remaining": "Initial SystemUI GL error abort not yet identified to a specific GL call; saved stale fix8 tombstones must be distinguished by libhwui BuildId",
+  "power_limitations": "Legacy asynchronous suspend and deep-sleep accounting remain unvalidated; this change repairs the observed display resume protocol only."
+}

@@ -1,0 +1,11 @@
+Note: Google Test filter = LegacyEarlySuspendTest.*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LegacyEarlySuspendTest
+[ RUN      ] LegacyEarlySuspendTest.OnlyDisplayLockoutResumesAnOptedInKernel
+[       OK ] LegacyEarlySuspendTest.OnlyDisplayLockoutResumesAnOptedInKernel (102 ms)
+[----------] 1 test from LegacyEarlySuspendTest (105 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (109 ms total)
+[  PASSED  ] 1 test.

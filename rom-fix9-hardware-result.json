@@ -1,0 +1,10 @@
+{
+  "source": "owner report after fix9",
+  "boot_animation_moves": true,
+  "setupwizard_visible": true,
+  "startup_audio": "Unconfirmed; ambient noise prevented listening",
+  "branding_issue": "inherited SetupWizard logo.png and os_name; vendor overlay added for next ROM",
+  "full_hardware_validation": false,
+  "notification_audio": "Owner reports default Bushido! notification audio works",
+  "ui_stability": "Owner reports periodic UI restart, then UI failed to recover"
+}

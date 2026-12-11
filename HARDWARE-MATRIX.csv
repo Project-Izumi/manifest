@@ -1,25 +1,25 @@
 Component,Source or host evidence,Required hardware validation,Izumi hardware status
-Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,FAIL fix5: Zygote starts but system_server JIT aborts; ashmem dual-mapping adaptation in fix6 pending test
-Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,NOT TESTED
-SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,NOT TESTED
-Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix5: composer registers and boot animation visible; half-size canvas corrected in fix6; full UI not reached
-Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",NOT TESTED
+Boot,Android first-stage init reached; O_PATH/fstat discovery fix and generic jf compatibility audit integrated,Cold boot to Android; boot loop and recovery fallback,PARTIAL fix9: moving boot animation and SetupWizard reached; SystemUI crash and watchdog restart observed; fix10 retest pending
+Binder / IPC,"JF Binder already adapted; ambient capability, seccomp, futex and rtmutex fixes added",Service startup and Binder stress,PARTIAL fix9: framework and multiple HAL services register; Binder stress not tested
+SELinux,Neverallow checks retained; kernel class map matches policy v30; upstream validation fixes integrated,getenforce and AVC review,PARTIAL fix9: Enforcing confirmed; remaining AVCs require individual investigation
+Display / Adreno 225,Original d2 Adreno binaries retained; no S4 graphics transplant,"Panel, rotation, composition, EGL rendering",PARTIAL fix9: fullscreen animated dots and setup UI confirmed; GL abort and wake deadlock observed; fix10 wake/fade fixes pending hardware validation
+Touch,Original d2 kernel driver retained,"All edges, multitouch and navigation",PARTIAL fix9: SetupWizard touch input observed; ScrollView NPE fixed in fix10; edges/multitouch not verified
 Storage,Partition capacities measured from owner device,System/data/cache and external SD mounting; encryption,NOT TESTED
-ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",PARTIAL fix4: USB enumeration and authenticated adb logcat confirmed; MTP not tested
-Audio,Legacy d2 policy XML validates; source HAL builds,"Speaker, wired headset, microphone and call routing",NOT TESTED
-Startup music,Native bootanimation compiled; supplied PCM and parser verified,"Cold boot, sync, early exit, toggle persistence, charging exclusion",NOT TESTED
+ADB / USB / MTP,Source integration and recovery candidate built,"ADB authorization, reconnect, file transfer and sideload",PARTIAL fix9: authorized USB ADB and debug root confirmed; direct Windows ADB collection works; MTP not validated
+Audio,Legacy d2 policy XML validates; source HAL builds,"Speaker, wired headset, microphone and call routing",PARTIAL fix9: owner confirms Bushido! notification playback; headset/microphone/call routing not validated
+Startup music,Native bootanimation compiled; supplied PCM and parser verified,"Cold boot, sync, early exit, toggle persistence, charging exclusion",UNCONFIRMED fix9: owner could not distinguish startup playback over ambient noise; notification playback is separate evidence
 Wi-Fi,d2 Broadcom firmware/HAL retained; domains adapted,"Scan, connect, DHCP, suspend and reconnect",NOT TESTED
-Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",NOT TESTED
+Bluetooth,Qualcomm helper policy adapted; d2 configuration retained,"Pairing, audio and reconnect",FAIL fix9: Bluetooth process aborts because HCI service is unavailable
 GNSS,Legacy GPS dependencies build,Cold/warm fix and location accuracy,NOT TESTED
 Camera,Private socket directory and narrow string relocation prepared,"Front/rear capture, autofocus, video and crashes",NOT TESTED
-Sensors,Legacy sensor integration retained,"Accelerometer, gyro, light and proximity",FAIL fix5: HIDL wrapper rejects legacy HAL version; adaptation pending
-Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",NOT TESTED
-Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,NOT TESTED
+Sensors,Legacy HAL 0.1 metadata adapter compiled and registered; FIFO/injection/direct-channel unsupported,"Accelerometer, gyro, light and proximity",PARTIAL fix8/9: adapted legacy HAL registers and framework sensorservice starts; physical sensor accuracy not validated; no FIFO flush/injection/direct channel support
+Samsung RIL,MF1 radio cohort selected; Parcel ABI shim host tests pass,"RIL initialization, SIM/RUIM, subscription and provisioning",FAIL fix9: radio library loading reports missing libdsi_netctrl.so; registration not established
+Remote storage,Established Lineage 14.1 UIO daemon staged; dependency audit passes,MF1 QMI interoperability and UIO access under enforcing,FAIL fix9: wake_lock open blocked by DAC; no blanket dac_override grant added
 LTE / CDMA2000,MF1 modem remains selected; no firmware packaged,"Registration, data, calls and SMS where service is available",NOT TESTED
 EFS / NV preservation,Final ZIP write list audited: system and boot; no firmware or recovery payload,Confirm unchanged provisioning after clean install,NOT TESTED
-Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",NOT TESTED
-ZRAM / memory,Legacy LMK/ZRAM retained; ashmem seek and vmpressure corrections integrated; memfd deferred,"Swap state, pressure behavior and app retention",NOT TESTED
+Charging / power,Legacy kernel and d2 configuration retained,"USB/AC charging, battery status, suspend/resume and drain",PARTIAL fix9: Health service registers; display wake deadlock reproduced and released by legacy on request; fix10 opt-in resume fix awaits repeated sleep/wake and drain tests
+ZRAM / memory,Legacy LMK/ZRAM retained; ashmem/IPC fixes integrated; ART uses ashmem dual mappings when memfd is unavailable,"Swap state, pressure behavior and app retention",NOT TESTED
 microG,Pinned GmsCore/GsfProxy/FakeStore selected; no bundled su,"Self-check, permission grants and application compatibility",NOT TESTED
-Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,NOT TESTED
+Izumi customization,"System wallpaper, pastel accent, Settings identity and boot assets integrated",SystemUI/Settings/Launcher appearance and factory-reset persistence,PARTIAL: fix9 boot animation confirmed; fix10 SetupWizard and default/picker images verified inside packaged APKs; clean-reset visual test pending
 TWRP,"10,051,584-byte themed candidate; 434,176 bytes free; actions/touch definitions preserved",Display/glyphs/touch/ADB/storage/backup/restore/install,Original themed FAIL; sdcc-fix1 header visible then reboots; USB unrecognized; official fallback boots
-ROM installer,ARM updater ENOSYS abort reproduced; corrected binary executes print-only Edify probe under QEMU,Sideload through official TWRP and inspect install log,install-fix2 reached system patching; final installer log pending
+ROM installer,ARM updater ENOSYS abort reproduced; corrected binary executes print-only Edify probe under QEMU,Sideload through official TWRP and inspect install log,"PARTIAL: owner installed fix9 through official TWRP and reached SetupWizard; fix10 signature/installer/partition checks pass, device installation pending"

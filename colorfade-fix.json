@@ -1,0 +1,9 @@
+{
+  "problem": "ColorFade eglMakeCurrent returns EGL_BAD_MATCH for plain screen-off fade",
+  "adaptation": "AOSP Android 12 MODE_FADE fast path: ColorLayer alpha only, no EGL Surface; guard buffer Surface creation/destruction",
+  "source": "https://github.com/aosp-mirror/platform_frameworks_base/blob/android-12.0.0_r1/services/core/java/com/android/server/display/ColorFade.java",
+  "source_sha256": "725b938c2127687720db77b62deeeb76a6bbb962ac884e681c8ca382be46783b",
+  "host_regression": "PASS fade avoids EGL; failed color-layer allocation returns false; CRT still initializes EGL and dejanks",
+  "hardware": "Pending next ROM; separate SystemUI GL abort is not claimed resolved",
+  "build": "Full services and final otapackage build33 PASS 04:27; actual compiled services match packaged image"
+}

@@ -1,0 +1,1 @@
+PASS: fade avoids EGL, allocation failure propagates, CRT preparation retained

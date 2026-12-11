@@ -122,3 +122,17 @@ Workspace commands:
   python3 tools/check_kernel_policy_map.py
   python3 tools/record_jf_compat_audit.py
   python3 tools/lock_manifest.py
+
+Follow-up from fix9 hardware testing: legacy suspend protocol
+The jf reference power Kconfig no longer defines EARLYSUSPEND, whereas the
+built d2 kernel enables EARLYSUSPEND and FB_EARLYSUSPEND. Android 11's modern
+suspend writer does not send the legacy "on" request required by the S3
+framebuffer resume path. HWC blocked in unblank and SurfaceFlinger waited in
+setPowerMode; a runtime "on" write released the compositor.
+Classification: applicable but requires adaptation, not a wholesale jf config
+transplant. Keep S3 driver callbacks and opt into a targeted SystemSuspend
+resume operation on PowerManager.SuspendLockout. Ordinary partial wake locks
+must not wake the display. No kernel driver or firmware changes in this fix.
+See fix9-ui-diagnosis.json and legacy-suspend-device-test.txt. Deep sleep and
+long-term suspend accounting remain hardware validation items; this does not
+certify all legacy suspend behavior or resolve the separate HWUI GL abort.
