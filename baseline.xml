@@ -886,7 +886,7 @@
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="44fece02cd32d6d76722158e7fa140fe523e3651" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="ddb49971a55b974861496fef5d885dcbf6e047e3" />
-  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="5a0fe3a0c78d271a2b1fa9b4b217076650b8aad5" />
+  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="a9fb8ba715f1a103bcd93e914538771240282754" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="3f56e39dd9bfd9a41344b75a039b7bab5639a8bb" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
   <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="9394c5a71bad4f4f0d16b0a6ace0ba20f4a3e0fd" />
