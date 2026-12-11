@@ -315,7 +315,7 @@
   <project name="android_packages_services_OmniJaws" path="packages/services/OmniJaws" remote="materium" revision="485e282ab69ce5725cb05a3729e241c39e413e71" groups="pdk-cw-fs,pdk-fs" />
   <project name="android_system_hwservicemanager" path="system/hwservicemanager" remote="materium" revision="0dc763a53a4b706f5fe043d84017eece57553567" groups="pdk" />
   <project name="android_system_iorap" path="system/iorap" remote="materium" revision="4aa1e95e383321017c9aa73892dbbb37990fb241" groups="pdk" />
-  <project name="android_system_linkerconfig" path="system/linkerconfig" remote="materium" revision="3662ec89c9d1d5e60088817ce2b48b3c4831b76c" groups="pdk" />
+  <project name="Project-Izumi/android_system_linkerconfig" path="system/linkerconfig" remote="github" revision="54f8ebb609a6c8619f56ab315703003678377056" groups="pdk" />
   <project name="android_system_security" path="system/security" remote="materium" revision="050c6ff4ae02ed40cc0db58dab0ba80c3ffe5b98" groups="pdk" />
   <project name="android_tools_metalava" path="tools/metalava" remote="materium" revision="86f17c0185ead79fd14a486690162e5da61993bf" groups="pdk,tools" />
   <project name="android_vendor_abcsupport" path="vendor/abcsupport" remote="materium" revision="d11bbffa24eb9994f546c3968c79e34008371d05" />
@@ -885,7 +885,7 @@
   <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="github" revision="f4dd7153a0da3d5723690e2fda7ac0e80c98b18b" />
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="44fece02cd32d6d76722158e7fa140fe523e3651" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
-  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="ba2dd0e163afebccf4189f21b1da5488cf1a93a2" />
+  <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="6e6e8eebda852efed028d00575a667a4008d357f" />
   <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="7394b83e49558e912812cd5381b60f902c28d87a" />
   <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="3f56e39dd9bfd9a41344b75a039b7bab5639a8bb" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
