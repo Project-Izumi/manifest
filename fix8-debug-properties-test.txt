@@ -1,0 +1,3 @@
+user ro.debuggable=0
+userdebug ro.debuggable=1
+eng ro.debuggable=1

@@ -887,8 +887,8 @@
   <project name="Project-Izumi/frameworks_base" path="frameworks/base" remote="github" revision="c8b8bf7f2791e9eb74395fdee78e684b56635330" />
   <project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi" remote="github" revision="6b5d040162ba1c5d8b65d4020738ff92419a2e63" />
   <project name="Project-Izumi/android_device_samsung_d2vzw" path="device/samsung/d2vzw" remote="github" revision="ba878bc9d19564dbd29efc1e5e5942159b5b3119" />
-  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="47b58e8a4c16c1c10fb42fad58babe37fd59ac8b" />
-  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="54b0294c4985db97beaa686bbfebdde7795077b8" />
+  <project name="Project-Izumi/android_device_samsung_d2-common" path="device/samsung/d2-common" remote="github" revision="7394b83e49558e912812cd5381b60f902c28d87a" />
+  <project name="Project-Izumi/android_device_samsung_msm8960-common" path="device/samsung/msm8960-common" remote="github" revision="a33c88514f77878c6f472b2532da925cc1dd7bf0" />
   <project name="LineageOS/android_device_samsung_qcom-common" path="device/samsung/qcom-common" remote="github" revision="3f56559a5436fd7be36fc6b7010ed3506ebe6e08" />
   <project name="Project-Izumi/android_kernel_samsung_d2" path="kernel/samsung/d2" remote="github" revision="9394c5a71bad4f4f0d16b0a6ace0ba20f4a3e0fd" />
   <project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms" remote="github" revision="434297f8334a00e529b1b7087dfc294cc15970d9" />
@@ -920,7 +920,7 @@
   <project name="Project-Izumi/frameworks_opt_telephony" path="frameworks/opt/telephony" remote="github" revision="2b23c775719c6c57e0ee9905c41f99a714797a7d" />
   <project name="Project-Izumi/lineage-sdk" path="lineage-sdk" remote="github" revision="9c59adc800f715e117b6958b5449bef99499f410" />
   <project name="Project-Izumi/packages_apps_Trebuchet" path="packages/apps/Trebuchet" remote="github" revision="0bc6778890f912234ad36cb350e6bcb37a253d09" />
-  <project name="Project-Izumi/build_make" path="build/make" remote="github" revision="36e5f7df7fcafd8a422991e29f6b74f3f1f249df">
+  <project name="Project-Izumi/build_make" path="build/make" remote="github" revision="bc4dfc4cff4463a1a12bd9bbdebac4f4c57b34ae">
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />

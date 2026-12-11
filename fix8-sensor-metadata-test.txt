@@ -1,0 +1,1 @@
+PASS: actual legacy metadata adapter with poisoned reserved fields, reporting modes and null names; ASan/UBSan. ARM32 stride also compile-time asserted in device build.

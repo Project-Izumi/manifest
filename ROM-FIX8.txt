@@ -1,0 +1,47 @@
+Project Izumi d2vzw fix8 — real debug properties and legacy sensors
+
+Fix7 evidence:
+- Health 2.0 registered; BatteryService received an update and continued.
+- Keymaster 3 registered with SOFTWARE security level; keystore found it.
+- system_server waits for sensorservice; HAL wrapper aborts on version 0.1.
+- ADB stayed uid=2000. Kasumi core/main.mk forced ro.debuggable=0 for userdebug,
+  so the early-init root guard correctly did not run. Fix7 image checks missed
+  that prerequisite. No backtrace was obtained; dmesg capture was also denied.
+- bootanim's native audio thread repeatedly waits on denied media.metrics lookup.
+  This is evidence of an audio blocker, not proof of the animation stall cause.
+
+Changes:
+- Restore build-variant-derived ro.debuggable: user=0, userdebug/eng=1.
+  Preserve Kasumi's separate ro.debuggablr feature flag. Existing debug-only
+  init script enables root adbd at early-init. Keep ro.secure=1 and ro.adb.secure=1
+  for userdebug. No bundled su/app root, no new permissive domains.
+- Device-specific sensor service uses observed HAL 0.1 without falsifying its
+  version. Guard newer callbacks before access; normalize only defined metadata
+  fields, not reserved pointers/flags. Compile-time ARM32 descriptor stride check
+  against AOSP 4.2.2 header. Keep upstream Android interface attribution.
+  batch uses legacy setDelay and immediate delivery with zero advertised FIFO.
+  Normal operation allowed; injection, direct channels and flush explicitly
+  return unsupported. No fabricated flush-complete event. This is a documented
+  bring-up limitation, not a claim of full modern sensor HAL conformance.
+  The existing sensor blob and its EFS access restrictions remain unchanged.
+- Permit native startup audio to find/call the specific mediametrics service.
+  No general service lookup or broad filesystem permissions.
+
+Validation:
+Build-rule evaluation checks user/userdebug/eng values from actual core/main.mk.
+ASan/UBSan test uses actual metadata adapter, poisoned legacy reserved fields,
+reporting modes and null names. Target compilation checks descriptor stride.
+Image inspection must verify ro.debuggable=1 as well as root init/authentication,
+service executable labels and previously established boot fixes.
+Runtime sensor data, startup sound, animation motion and boot completion still
+require hardware validation. Battery fuel-gauge type-node denials remain to be
+mapped precisely; do not grant broad sysfs reads. Recovery remains deferred.
+No firmware/bootchain/EFS/NV writes; no security patch-level change.
+
+Build30 passed (05:14). ZIP CRC/signature and unchanged installer-target checks
+passed. ZIP 629101899 bytes, SHA256 764d08029806cd710681c5811dd5f25b00cdf80c85c5ed61254f1345e04dbd91.
+Boot 4993024 / 10485760 bytes; system expanded
+1572864000 / 1572864000 bytes, ext4 free
+58507264 bytes. Actual-image checks include debuggable=1,
+authentication, new sensor service/label and removal of old service/init rc.
+This is the next hardware checkpoint; no runtime success claimed.
