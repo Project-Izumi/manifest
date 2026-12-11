@@ -1,0 +1,2 @@
+Kernel classes: 56; missing class/permission names: 0; binary policy version: 30
+Static policy name/version compatibility only; policy load and enforcement require target validation.

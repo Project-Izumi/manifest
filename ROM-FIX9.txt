@@ -1,0 +1,49 @@
+Project Izumi d2vzw fix9 — EGL surfaces and HWC1 frame progression
+
+Fix8 physical-device evidence:
+Authenticated ADB root works, SELinux enforcing. Health/Keymaster/sensor HIDL
+services register and framework sensorservice starts. Later sys.boot_completed=1,
+but there is NO usable UI: Settings FallbackHome and SystemUI RenderThread
+repeatedly abort with 'drawRenderNode called on a context with no surface'.
+Vendor EGL logs EGL_BAD_ATTRIBUTE when creating window surfaces.
+
+Per-thread native dumps work; ordinary all-thread dumps fail reading other
+threads' registers (GETREGSET EIO). The S3 and jf reference kernel gate GETREGSET
+behind CONFIG_HAVE_ARCH_TRACEHOOK, absent in this S3 configuration. This diagnostic
+interface limitation remains; direct per-TID signal-context capture is usable.
+
+BootAnimation waits in eglSwapBuffers -> Surface::dequeueBuffer -> Binder.
+SurfaceFlinger Binder worker waits for a free BufferQueue slot; main thread is
+not stuck in a GPU call. Dump shows two queued animation frames, only a few
+frames displayed, 24032 HWC-missed frames, zero GPU-missed frames. HWC2On1Adapter
+advertises PresentFenceIsNotReliable. SF's present-fence backpressure can keep
+returning before consuming the next buffer when the HWC1 fence stays pending.
+BootAudio thread is idle at capture, not blocking the animation thread.
+
+Changes:
+- HWUI retries an explicit LINEAR, non-wide window-surface request without the
+  color attribute only after EGL_BAD_ATTRIBUTE. Default EGL surfaces are linear.
+  Other errors and wide-color requests are not bypassed; retry failure preserves
+  its EGL error. Diagnostic marker logs each exercised fallback.
+- d2vzw debug.sf.disable_backpressure=1 avoids SF skipping each new frame while
+  waiting on the HWC1-derived present fence. This is an existing SF option, not
+  removal of buffer acquire/release synchronization or fake signaled fences.
+  Runtime animation progression/tearing/frame pacing still require testing.
+
+Validation:
+Actual extracted fallback code tested under ASan/UBSan with success/no retry,
+legacy retry, wide-color exclusion, no-attribute exclusion, non-attribute errors,
+and failed retry. Image checks require rebuilt libhwui with diagnostic marker,
+expected d2 property, and retained authentication/debug/init/service fixes.
+No new policy grants, firmware changes, recovery updates or SPL changes.
+Camera, Bluetooth, radio, CPU hotplug helper and battery type-node issues remain.
+No startup audio, usable UI or full sensor functionality claimed yet.
+
+Build31 otapackage passed (04:36). CRC, development signature, installer actions
+and boot/system-only target checks passed. ZIP 629097538 bytes.
+SHA256 16dfb609e29747d1c1631b09693232d9c6770b53c563a7e09267a4aad7e3b694
+Boot 4993024 / 10485760 bytes; expanded system
+1572864000 / 1572864000 bytes, ext4 free
+58507264 bytes. Actual-image and fallback sanitizer checks
+passed. The initial broad libhwui build was stopped in favor of the OTA target.
+Ready for hardware test; no usable UI, animation-motion or sound success assumed.

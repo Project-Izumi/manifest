@@ -1,0 +1,1 @@
+PASS: actual fallback block; success, legacy retry, wide-color exclusion, no-attribute exclusion, other error, retry failure; ASan/UBSan.

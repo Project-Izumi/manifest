@@ -1,0 +1,26 @@
+{
+  "hardware_validated": false,
+  "mountpoints": {
+    "efs": "efs_file",
+    "persist": "persist_file",
+    "firmware-mdm": "firmware_file"
+  },
+  "vndservicemanager_packaged": true,
+  "sensor_labels_verified": true,
+  "qservice_context_verified": true,
+  "fullscreen_canvas": true,
+  "original_audio": true,
+  "rebuilt_art_in_image": true,
+  "legacy_egl_fallback_packaged": true,
+  "present_backpressure_disabled": true,
+  "debuggable_verified": true,
+  "legacy_sensor_adapter_packaged": true,
+  "adb_root_debug_init": true,
+  "health_service_packaged": true,
+  "keymaster_service_packaged": true,
+  "blur_opt_out": true,
+  "adb_authenticated": true,
+  "adb_debug_default": true,
+  "functionfs_init": true,
+  "functionfs_kernel_symbols": true
+}

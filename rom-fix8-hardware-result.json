@@ -1,0 +1,29 @@
+{
+  "source": "izumi-fix8-logcat.txt",
+  "adb_uid": 0,
+  "selinux": "Enforcing",
+  "ro_debuggable": "1",
+  "ro_adb_secure": "1",
+  "sensor_hidl_registered": true,
+  "framework_sensor_service_started": true,
+  "sensor_data_validated": false,
+  "system_server_sample": "ART verification while constructing WifiService; not evidence of a deadlock",
+  "boot_completed_at_capture": false,
+  "native_dump_limitation": "Only signaled thread captured; other threads PTRACE register reads fail EIO",
+  "kernel_evidence": "CONFIG_HAVE_ARCH_TRACEHOOK absent; GETREGSET dispatch gated by it in kernel/ptrace.c; jf reference has same gating",
+  "next_capture": "fix9 graphics-integrated collector after testing EGL fallback and d2 backpressure property",
+  "followup_boot_completed": true,
+  "usable_ui": false,
+  "animation_thread": "eglSwapBuffers -> Surface::dequeueBuffer -> Binder wait",
+  "audio_thread": "AudioPlaybackThread condition wait (idle)",
+  "ui_failure": "SystemUI/Settings RenderThread abort: drawRenderNode called on a context with no surface; vendor eglCreateWindowSurface reports EGL_BAD_ATTRIBUTE",
+  "display_capture_received": true,
+  "display_evidence": {
+    "hwc_missed_frames": 24032,
+    "gpu_missed_frames": 0,
+    "animation_queued_frames": 2,
+    "hwc_adapter": "HWC2On1: HWC1.4, PresentFenceIsNotReliable",
+    "surfaceflinger_worker": "BufferQueueProducer::waitForFreeSlotThenRelock",
+    "main_thread": "message loop epoll wait"
+  }
+}
