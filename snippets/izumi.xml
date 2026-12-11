@@ -90,7 +90,7 @@
   <project name="LineageOS/android_system_gsid" path="system/gsid" remote="github" revision="e7f504fe93b34d8e027af961544c0b0e92293148" />
   <remove-project name="frameworks_ml" />
   <project name="Project-Izumi/frameworks_ml" path="frameworks/ml" remote="github" revision="09f40e480df472a47df83616aeebe5304919dfa5" />
-  <project name="Project-Izumi/vendor_izumi" path="vendor/izumi" remote="github" revision="d2084851214f50ccfe5fddb90941a22525f89289" />
+  <project name="Project-Izumi/vendor_izumi" path="vendor/izumi" remote="github" revision="c8d2a45dde3d1e585714773f1c68ae4ed1ebc9c3" />
   <project name="Project-Izumi/android_external_stlport" path="external/stlport" remote="github" revision="8e04bea41600bba48a47fbbfb6b0f14db69e153b" />
   <remove-project name="android_hardware_ril" />
   <project name="Project-Izumi/android_hardware_ril" path="hardware/ril" remote="github" revision="7cff2ad5a096e952fb64fef56065185f8e298068" />
