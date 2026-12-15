@@ -13,11 +13,11 @@
 
   <!-- Pin revisions and provide branch hints for shallow sync. -->
   <project name="Project-Izumi/android_device_motorola_ocean" path="device/motorola/ocean"
-      remote="github" revision="1d815be856d62b16cdd8eead4587a1c7d9681e0f" upstream="refs/heads/izumi-11" />
+      remote="github" revision="57ebc782f5fa07d0da306e71346d11f983bd7a07" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_device_motorola_sdm632-common" path="device/motorola/sdm632-common"
-      remote="github" revision="75687c7ffdb235ca2ffb42eb35bdbd9748727e4c" upstream="refs/heads/izumi-11" />
+      remote="github" revision="6a224eef2aaf123535633fd56e538b4e0cc6e640" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_vendor_motorola_sdm632" path="vendor/motorola"
-      remote="github" revision="b826b9289752889560e7fad32ae1d4263fba42f7" upstream="refs/heads/izumi-11" />
+      remote="github" revision="4a896e0cf98ae1cd9ab39ec233f7f408edd639b6" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_hardware_motorola" path="hardware/motorola"
       remote="github" revision="648cb2b0b3ec46e74625ad44689c2db3d7c5d865" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_kernel_motorola_sdm632" path="kernel/motorola/sdm632"
@@ -43,4 +43,7 @@
       remote="github" revision="c5719040c8e718de0ab6d969f34493f72615615c" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/packages_apps_Trebuchet" path="packages/apps/Trebuchet"
       remote="github" revision="63f2e824fe6a6ec9b56c3f4393b38b8e3d570485" upstream="refs/heads/izumi-11-ocean" />
+  <remove-project name="LineageOS/android_packages_providers_TelephonyProvider" />
+  <project name="Project-Izumi/android_packages_providers_TelephonyProvider" path="packages/providers/TelephonyProvider"
+      remote="github" revision="de5c79befff73e6e2457ee1b2ae34808e0ceba35" upstream="refs/heads/izumi-11" groups="pdk-cw-fs,pdk-fs" />
 </manifest>

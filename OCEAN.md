@@ -19,6 +19,22 @@ m -j8 otapackage
 The OTA and recovery-as-boot image are under `out/target/product/ocean/`.
 The device uses A/B slots. Keep build signing keys outside the checkout.
 
+## Ocean maintenance update · 2026-12-15
+
+Ocean now uses the Izumi TelephonyProvider fork. The provider checks for
+APN file changes even when a maintenance build retains its Android build ID.
+Assurance Wireless SIMs matching 310240 and GID1 1A53 select carrier ID
+2433, four dedicated APNs and the Assurance Wireless display name.
+
+Wi-Fi calling worked on the tested Assurance line in airplane mode with
+Wi-Fi enabled. The signed CarrierConfig update also displayed Assurance
+Wireless Wi-Fi after reboot. Cellular MMS worked. MMS over Wi-Fi failed
+on this line and remains unsupported for this release.
+
+The SDM632 updates include the matching CNE components and SELinux rules,
+FSG path aliases, boot control write synchronization, brightness conversion,
+Wi-Fi band selection and earlier NFC property setup for XT1955-7.
+
 ## Snapshot scope
 
 The owner reports stable daily use, including modem, calls and data on the
