@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="baseline.xml" />
+
+  <!-- Leave the Samsung device and vendor trees out of the Ocean checkout. -->
+  <remove-project name="Project-Izumi/android_device_samsung_d2vzw" />
+  <remove-project name="Project-Izumi/android_device_samsung_d2-common" />
+  <remove-project name="Project-Izumi/android_device_samsung_msm8960-common" />
+  <remove-project name="LineageOS/android_device_samsung_qcom-common" />
+  <remove-project name="Project-Izumi/android_kernel_samsung_d2" />
+  <remove-project name="Project-Izumi/proprietary_vendor_samsung" />
+  <remove-project name="LineageOS/android_hardware_samsung" />
+
+  <!-- Pin revisions and provide branch hints for shallow sync. -->
+  <project name="Project-Izumi/android_device_motorola_ocean" path="device/motorola/ocean"
+      remote="github" revision="95b60e9eeb55595c52369e89813daa305d08d1e2" upstream="refs/heads/izumi-11" />
+  <project name="Project-Izumi/android_device_motorola_sdm632-common" path="device/motorola/sdm632-common"
+      remote="github" revision="d04547f9046f8232464b99a43793235cdf49ece5" upstream="refs/heads/izumi-11" />
+  <project name="Project-Izumi/android_vendor_motorola_sdm632" path="vendor/motorola"
+      remote="github" revision="b826b9289752889560e7fad32ae1d4263fba42f7" upstream="refs/heads/izumi-11" />
+  <project name="Project-Izumi/android_hardware_motorola" path="hardware/motorola"
+      remote="github" revision="648cb2b0b3ec46e74625ad44689c2db3d7c5d865" upstream="refs/heads/izumi-11" />
+  <project name="Project-Izumi/android_kernel_motorola_sdm632" path="kernel/motorola/sdm632"
+      remote="github" revision="8e6b87395bd0c8c9e8517b361499665b93f3fedf" upstream="refs/heads/izumi-11" />
+  <project name="Project-Izumi/android_external_bson" path="external/bson"
+      remote="github" revision="ec09ff2859b4f2b1d5591b2e595d3b586c391f59" upstream="refs/heads/izumi-11" />
+  <extend-project name="Project-Izumi/build_make" path="build/make"
+      remote="github" revision="27e56d2a5112425e2f081cf8f14b7b9047eab91a" upstream="refs/heads/izumi-11" />
+  <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
+      remote="github" revision="34c28a96ecf83b82ad05281fa247c67d8fa0b220" upstream="refs/heads/izumi-11-ocean" />
+  <extend-project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi"
+      remote="github" revision="7e553726b129bb6acbc636c017cc12514b3453a7" upstream="refs/heads/izumi-11-ocean" />
+  <extend-project name="Project-Izumi/frameworks_base" path="frameworks/base"
+      remote="github" revision="8795fa3347794dc6c353fb3c7d9ef24fcaf949a0" upstream="refs/heads/izumi-11-ocean" />
+  <extend-project name="Project-Izumi/frameworks_av" path="frameworks/av"
+      remote="github" revision="27a2dd90c1b5a0209f3ee4fa53831d3ef4b9e661" upstream="refs/heads/izumi-11-ocean" />
+</manifest>

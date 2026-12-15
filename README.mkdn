@@ -1,7 +1,10 @@
-# Project Izumi — d2vzw Android 11 bring-up
+# Project Izumi — Android 11
 
+For the Moto G7 Power, see [Ocean build instructions](OCEAN.md) and [ocean.xml](ocean.xml).
+
+## Galaxy S3
 Project Izumi is an independent Lucky Star-themed distribution based on Project
-Kasumi and LineageOS 18.1. The initial and current target is SCH-I535 (`d2vzw`).
+Kasumi and LineageOS 18.1. The initial target was SCH-I535 (`d2vzw`).
 Original upstream licenses, contributors and Kasumi attribution are retained.
 See README.kasumi.mkdn for the original foundation documentation.
 
