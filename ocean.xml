@@ -13,7 +13,7 @@
 
   <!-- Pin revisions and provide branch hints for shallow sync. -->
   <project name="Project-Izumi/android_device_motorola_ocean" path="device/motorola/ocean"
-      remote="github" revision="2ba34b94744bb86f7c951c714789277b7694b106" upstream="refs/heads/izumi-11" />
+      remote="github" revision="1d815be856d62b16cdd8eead4587a1c7d9681e0f" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_device_motorola_sdm632-common" path="device/motorola/sdm632-common"
       remote="github" revision="75687c7ffdb235ca2ffb42eb35bdbd9748727e4c" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_vendor_motorola_sdm632" path="vendor/motorola"
@@ -27,15 +27,15 @@
   <extend-project name="Project-Izumi/build_make" path="build/make"
       remote="github" revision="27e56d2a5112425e2f081cf8f14b7b9047eab91a" upstream="refs/heads/izumi-11" />
   <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
-      remote="github" revision="659d2ff6a897313585292a81e69668bf98082ff5" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="f19de3e57936b69e756bb67ecba950fcce447147" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi"
-      remote="github" revision="4fbea66466d362958a7549b01527bf92682513ef" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="16e260009cf922c1e35d3c058e2f674072bee598" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/frameworks_base" path="frameworks/base"
       remote="github" revision="8795fa3347794dc6c353fb3c7d9ef24fcaf949a0" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/frameworks_av" path="frameworks/av"
       remote="github" revision="27a2dd90c1b5a0209f3ee4fa53831d3ef4b9e661" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms"
-      remote="github" revision="1d452dd9fd030fd5f1c3e2538229d8057540221e" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="d4b13647a3e8821c77dd5e0cbd925b2b78ce6b21" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/packages_apps_Settings" path="packages/apps/Settings"
       remote="github" revision="a9e8918706aa5be554c913861417ce0d66e7337a" upstream="refs/heads/izumi-11-ocean" />
   <remove-project name="packages_apps_Updater" />

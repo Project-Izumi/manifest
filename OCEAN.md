@@ -25,7 +25,9 @@ The owner reports stable daily use, including modem, calls and data on the
 unlocked T-Mobile model with final stock firmware. The exact installed build
 ID was not recorded. This source snapshot includes the silent boot animation
 and Izumi artwork. The launcher is unmodified LineageOS 18.1 Trebuchet at 63f2e824. F-Droid and Aurora Store are included alongside microG.
-A clean rebuild and hardware validation of this exact snapshot remain pending.
+The OFFICIAL userdebug target-files build passed in the existing workspace.
+The inherited vendor build environment exports `SKIP_ABI_CHECKS=true`.
+A fresh sync and hardware validation of this exact snapshot remain pending.
 The legacy vendor and kernel security baselines remain incomplete.
 
 The Motorola vendor tree comes from Materium-Devices. Proprietary files
