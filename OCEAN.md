@@ -8,7 +8,7 @@ Motorola SDM632 hardware and vendor sources. No separate blob extraction
 or local manifest is required.
 
 ```sh
-repo init -u https://github.com/Project-Izumi/manifest -b izumi-11 -m ocean.xml --depth=1 --git-lfs --no-clone-bundle
+repo init -u https://github.com/Project-Izumi/manifest -b izumi-11-ocean -m ocean.xml --depth=1 --git-lfs --no-clone-bundle
 repo sync -c --no-clone-bundle --no-tags -j6
 python3 vendor/partner_gms/tools/fetch_apks.py --android-root .
 source build/envsetup.sh
@@ -18,6 +18,19 @@ m -j8 otapackage
 
 The OTA and recovery-as-boot image are under `out/target/product/ocean/`.
 The device uses A/B slots. Keep build signing keys outside the checkout.
+
+## Ocean release branch
+
+This branch starts a new signing identity. Do not publish these OTAs as
+updates to previous official or test-key installations. The izumi-11
+branch retains the historical certificate fingerprints. Back up data
+before migration. No in-place migration has been verified.
+
+The manifest pins Fenrir and Project-Izumi/IzumiSU separately. The driver
+is enabled by default and uses the upstream Manager 33760 certificate.
+Global SELinux enforcement remains enabled. The privileged ksu domain
+is permissive. Install only trusted modules. The signed ROM requires
+its own device testing, separate from the candidate 6 boot checkpoint.
 
 ## Ocean maintenance update · 2026-12-15
 
@@ -55,12 +68,19 @@ and the Motorola hardware and BSON projects from LineageOS.
 
 ## Signing an official userdebug build
 
+The signing tool checks 27 certificates and 20 APEX payload keys against
+the branch's public pins. The five ROM identities plus com.android.wifi.resources
+and com.android.hotspot2.osulogin are at the key root. The apex subdirectory
+holds one .pk8, .x509.pem and .pem set per entry in tools/ocean/apex-packages.txt,
+with the .apex suffix removed. The presigned CTS shim remains unchanged.
+The separate Manager keystore is never used by the ROM signer.
+
 Keep the release keys outside the source tree. The official build requires
 the matching Izumi signing identities. Run these commands from the Android
 root after the sync and app preparation steps above.
 
 ```sh
-export IZUMI_SIGNING_DIR="$HOME/.local/share/izumi-signing"
+export IZUMI_SIGNING_DIR="$HOME/.android-certs/izumi"
 export LINEAGE_BUILDTYPE=OFFICIAL
 source build/envsetup.sh
 lunch izumi_ocean-userdebug

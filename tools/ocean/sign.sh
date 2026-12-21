@@ -2,9 +2,9 @@
 # Run from the Android source root with the unsigned target-files ZIP and output directory.
 set -euo pipefail
 tools=$(cd "$(dirname "$0")" && pwd)
-keys=$(realpath "${IZUMI_SIGNING_DIR:-$HOME/.local/share/izumi-signing}")
-python3 "$tools/verify-keys.py" "$keys"
+keys=$(realpath "${IZUMI_SIGNING_DIR:-$HOME/.android-certs/izumi}")
 input=$(realpath "${1:?target-files ZIP required}")
+python3 "$tools/verify-keys.py" "$keys" "$input"
 mkdir -p "${2:?output directory required}"
 dest=$(realpath "$2")
 host=$(realpath "${OUT_DIR:-out}/host/linux-x86")
@@ -29,12 +29,12 @@ args=(-o -d "$keys"
     -k "build/make/target/product/security/devkey=$stage/releasekey"
     -k "frameworks/base/packages/OsuLogin/certs/com.android.hotspot2.osulogin=$keys/com.android.hotspot2.osulogin"
     -k "frameworks/opt/net/wifi/service/resources-certs/com.android.wifi.resources=$keys/com.android.wifi.resources")
-for module in adbd art.release cellbroadcast conscrypt extservices i18n ipsec media media.swcodec mediaprovider neuralnetworks os.statsd permission resolv runtime sdkext tethering tzdata vndk.current wifi; do
-    name=com.android.$module
-    key=${name%.release}
-    args+=(-e "$name.apex=$keys/$key" --extra_apex_payload_key "$name.apex=$keys/payload/$key.pem")
-done
+while IFS= read -r package; do
+    key="$keys/apex/${package%.apex}"
+    args+=(-e "$package=$key" --extra_apex_payload_key "$package=$key.pem")
+done < "$tools/apex-packages.txt"
 "$host/bin/sign_target_files_apks" "${args[@]}" "$input" "$signed"
 "$host/bin/ota_from_target_files" -k "$stage/releasekey" "$signed" "$ota"
 unzip -p "$signed" IMAGES/boot.img > "$prefix-boot.img"
-(cd "$dest" && sha256sum "$(basename "$ota")" "$(basename "$prefix")-boot.img" > SHA256SUMS)
+unzip -p "$signed" IMAGES/dtbo.img > "$prefix-dtbo.img"
+(cd "$dest" && sha256sum "$(basename "$ota")" "$(basename "$prefix")-boot.img" "$(basename "$prefix")-dtbo.img" "$(basename "$signed")" > SHA256SUMS)
