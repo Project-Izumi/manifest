@@ -8,7 +8,7 @@ python3 "$tools/verify-keys.py" "$keys" "$input"
 mkdir -p "${2:?output directory required}"
 dest=$(realpath "$2")
 host=$(realpath "${OUT_DIR:-out}/host/linux-x86")
-export PATH="$host/bin:$(realpath "${OUT_DIR:-out}/soong/host/linux-x86/bin"):$PWD/prebuilts/jdk/jdk11/linux-x86/bin:$PATH"
+export PATH="$host/bin:$(realpath "${OUT_DIR:-out}/soong/host/linux-x86/bin"):$PWD/prebuilts/jdk/jdk11/linux-x86/bin:$PATH:$PWD/prebuilts/build-tools/path/linux-x86"
 export LD_LIBRARY_PATH="$host/lib64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export TMPDIR="$dest/tmp"
 mkdir -p "$TMPDIR"
