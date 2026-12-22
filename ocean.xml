@@ -26,6 +26,8 @@
       remote="github" revision="9a30118cfad609a5c5ec87c560ee7eb9d8fc3d81" upstream="refs/heads/izumi-legacy" />
   <project name="Project-Izumi/android_external_bson" path="external/bson"
       remote="github" revision="ec09ff2859b4f2b1d5591b2e595d3b586c391f59" upstream="refs/heads/izumi-11" />
+  <extend-project name="LineageOS/android_system_ca-certificates" path="system/ca-certificates"
+      revision="dba31ea36277a31b8b3ed1ce42945aba723f3f1b" upstream="refs/heads/lineage-18.1" />
   <extend-project name="Project-Izumi/build_make" path="build/make"
       remote="github" revision="27e56d2a5112425e2f081cf8f14b7b9047eab91a" upstream="refs/heads/izumi-11" />
   <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
