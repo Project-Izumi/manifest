@@ -74,6 +74,30 @@ empty directory. Only distribute the signed OTA and matching boot image.
 Back up personal data before switching from a test-key installation. The
 Updater reads `updates/ocean.json`, which is empty until an OTA is offered.
 
+## Publish an Ocean OTA
+
+Use the publisher from the manifest's `izumi-11` branch with Python 3.11+,
+OpenSSL, and an authenticated GitHub CLI with contents write access to
+`Project-Izumi/manifest`. Run the normal release validation first. Supply
+the original signed full OTA filename produced by Ocean's signing script.
+
+```bash
+python3 tools/ocean/publish-ota.py --publish /path/to/Izumi-1.0-Konata-YYYYMMDD-OFFICIAL-ocean.zip
+```
+
+Omit `--publish` for a local preview against the feed in your checkout.
+The publisher verifies the whole-file Ocean release signature and reads
+the device and timestamp from the OTA metadata. Updater requires a strictly
+newer build timestamp. Keep the ROM version at 1.0 for an in-series update.
+Both initial December 22 builds share timestamp 1797939140.
+
+The ZIP is uploaded to a draft release with a content-specific tag. After
+verifying the draft download, the publisher makes the release public,
+checks the public download by SHA-256, then updates `updates/ocean.json`
+on `izumi-11`. Rerun the same command after an interruption. A completed
+matching asset is reused. The feed update checks the previous Git blob SHA
+so a concurrent publication cannot silently overwrite a newer entry.
+
 ## Branding
 
 Ocean uses `izumi.dependencies` and `overlay-izumi`. The Settings keys and
