@@ -21,7 +21,7 @@
   <project name="Project-Izumi/android_hardware_motorola" path="hardware/motorola"
       remote="github" revision="648cb2b0b3ec46e74625ad44689c2db3d7c5d865" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_kernel_motorola_sdm632" path="kernel/motorola/sdm632"
-      remote="github" revision="7d815703279124c1d90b1906e41af0014cb1241e" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="76c2db6c5d449cbf69849c4caa3636a66e84e2e2" upstream="refs/heads/izumi-11-ocean" />
   <project name="Project-Izumi/IzumiSU" path="kernel/motorola/sdm632/KernelSU-Next"
       remote="github" revision="9a30118cfad609a5c5ec87c560ee7eb9d8fc3d81" upstream="refs/heads/izumi-legacy" />
   <project name="Project-Izumi/android_external_bson" path="external/bson"
