@@ -37,7 +37,7 @@ history.update({(d['checkout'], d['baseline'], d['upstream_revision']): d
                 for d in comparisons})
 ledger['comparisons'] = list(history.values())
 path.write_text(json.dumps(ledger, indent=2) + '\n')
-manifest_ledger = root / 'sources/izumi-manifest/security-integration.json'
+manifest_ledger = root / 'sources/izumi-manifest/docs/security/security-integration.json'
 if manifest_ledger.parent.is_dir():
     manifest_ledger.write_text(path.read_text())
 print(f'{len(complete)} recorded repository comparisons completed; validation remains as recorded')

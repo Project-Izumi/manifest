@@ -42,7 +42,7 @@ Repeat this procedure when upstream changes; no scheduled automation is installe
 Published maintenance tools (run from the workspace root):
   mkdir -p records
   # Seed a new workspace once; never overwrite an existing maintenance ledger.
-  test -e records/security-integration.json || cp sources/izumi-manifest/security-integration.json records/security-integration.json
+  test -e records/security-integration.json || cp sources/izumi-manifest/docs/security/security-integration.json records/security-integration.json
   python3 sources/izumi-manifest/tools/manifest_inventory.py sources/kasumi-manifest sources/lineage-manifest
   python3 sources/izumi-manifest/tools/merge_lineage.py android/PATH UPSTREAM_GIT_URL --baseline-remote REMOTE --baseline-branch BRANCH
   python3 sources/izumi-manifest/tools/refresh_security_ledger.py
