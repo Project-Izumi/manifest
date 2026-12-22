@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": 1797945148,
-      "filename": "Izumi-1.0-Konata-20261222-OFFICIAL-ocean.zip",
-      "id": "f76598a1e568a8d513f4ab20ea4ae4eae4a35c89f442407ba4eb02d969bed3d7",
+      "datetime": 1797955849,
+      "filename": "Izumi-1.0.1-Konata-20261222-OFFICIAL-ocean.zip",
+      "id": "84bd8f557fbcc8d26f4a013ec97a6eb5d85084f6ef8c5075bd1943b5fe4ac5ab",
       "romtype": "OFFICIAL",
-      "size": 814445815,
-      "url": "https://github.com/Project-Izumi/manifest/releases/download/ocean-1.0-20261222-f76598a1e568/Izumi-1.0-Konata-20261222-OFFICIAL-ocean.zip",
+      "size": 814476249,
+      "url": "https://github.com/Project-Izumi/manifest/releases/download/ocean-1.0.1-20261222-84bd8f557fbc/Izumi-1.0.1-Konata-20261222-OFFICIAL-ocean.zip",
       "version": "1.0"
     }
   ]
