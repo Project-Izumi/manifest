@@ -13,7 +13,7 @@
 
   <!-- Pin revisions and provide branch hints for shallow sync. -->
   <project name="Project-Izumi/android_device_motorola_ocean" path="device/motorola/ocean"
-      remote="github" revision="57ebc782f5fa07d0da306e71346d11f983bd7a07" upstream="refs/heads/izumi-11" />
+      remote="github" revision="350990bd3ed838f289e650b0937445c526975719" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_device_motorola_sdm632-common" path="device/motorola/sdm632-common"
       remote="github" revision="6a224eef2aaf123535633fd56e538b4e0cc6e640" upstream="refs/heads/izumi-11" />
   <project name="Project-Izumi/android_vendor_motorola_sdm632" path="vendor/motorola"
@@ -29,7 +29,7 @@
   <extend-project name="Project-Izumi/build_make" path="build/make"
       remote="github" revision="27e56d2a5112425e2f081cf8f14b7b9047eab91a" upstream="refs/heads/izumi-11" />
   <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
-      remote="github" revision="f19de3e57936b69e756bb67ecba950fcce447147" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="4d203319572d260662ac6e04578ba1c97560295e" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi"
       remote="github" revision="16e260009cf922c1e35d3c058e2f674072bee598" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/frameworks_base" path="frameworks/base"
