@@ -29,7 +29,7 @@
   <extend-project name="LineageOS/android_system_ca-certificates" path="system/ca-certificates"
       revision="dba31ea36277a31b8b3ed1ce42945aba723f3f1b" upstream="refs/heads/lineage-18.1" />
   <extend-project name="Project-Izumi/build_make" path="build/make"
-      remote="github" revision="27e56d2a5112425e2f081cf8f14b7b9047eab91a" upstream="refs/heads/izumi-11" />
+      remote="github" revision="0752650778b334278e92b05babefcf05e7cb6719" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
       remote="github" revision="c6f96ae5fb9339157011ad313c836adf2056ba53" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi"
@@ -39,7 +39,7 @@
   <extend-project name="Project-Izumi/frameworks_av" path="frameworks/av"
       remote="github" revision="27a2dd90c1b5a0209f3ee4fa53831d3ef4b9e661" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms"
-      remote="github" revision="d4b13647a3e8821c77dd5e0cbd925b2b78ce6b21" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="b00bb0a4d64ccf267e9f1b26fb8de5d916683b97" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/packages_apps_Settings" path="packages/apps/Settings"
       remote="github" revision="a9e8918706aa5be554c913861417ce0d66e7337a" upstream="refs/heads/izumi-11-ocean" />
   <remove-project name="packages_apps_Updater" />
@@ -50,4 +50,12 @@
   <remove-project name="LineageOS/android_packages_providers_TelephonyProvider" />
   <project name="Project-Izumi/android_packages_providers_TelephonyProvider" path="packages/providers/TelephonyProvider"
       remote="github" revision="de5c79befff73e6e2457ee1b2ae34808e0ceba35" upstream="refs/heads/izumi-11" groups="pdk-cw-fs,pdk-fs" />
+  <remove-project name="packages_apps_SetupWizard" />
+  <project name="Project-Izumi/packages_apps_SetupWizard" path="packages/apps/SetupWizard"
+      remote="github" revision="57565523621d44d1a7059094bc8649e341906a96" upstream="refs/heads/izumi-11-ocean" />
+  <remove-project name="platform/external/noto-fonts" />
+  <project name="Project-Izumi/android_external_noto-fonts" path="external/noto-fonts"
+      remote="github" revision="698f9ec0f1fd62a466e5b311b48a7351a1e1840b" upstream="refs/heads/izumi-11-ocean" />
+  <project name="Project-Izumi/android_vendor_partner_gms_prebuilts" path="vendor/partner_gms/prebuilts"
+      remote="github" revision="316ccee0c8b8e38f6a08d3db0a606a6a4b1a5b8e" upstream="refs/heads/izumi-11-ocean" />
 </manifest>

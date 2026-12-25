@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Fully pinned development source snapshot; not a hardware-validated release. -->
-  <include name="baseline.xml" />
+  <include name="ocean.xml" />
 </manifest>

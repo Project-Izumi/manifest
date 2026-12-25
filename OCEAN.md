@@ -2,22 +2,31 @@
 
 Device maintainer — Airi Kozume
 
-Use an empty directory with Git LFS and repo installed. The Ocean manifest
-uses the pinned Izumi platform, omits Samsung device trees and selects
-Motorola SDM632 hardware and vendor sources. No separate blob extraction
-or local manifest is required.
+Follow the [LineageOS Ocean build guide](https://wiki.lineageos.org/devices/ocean/build/) for the Linux host, repo launcher, Git LFS and Android 11 host dependencies. Izumi uses the LineageOS 18.1 platform and its own manifest and product name.
 
-```sh
-repo init -u https://github.com/Project-Izumi/manifest -b izumi-11-ocean -m ocean.xml --depth=1 --git-lfs --no-clone-bundle
-repo sync -c --no-clone-bundle --no-tags -j6
-python3 vendor/partner_gms/tools/fetch_apks.py --android-root .
-source build/envsetup.sh
-lunch izumi_ocean-userdebug
-m -j8 otapackage
+### First checkout
+
+```bash
+mkdir -p ~/android/lineage
+cd ~/android/lineage
+repo init -u https://github.com/Project-Izumi/manifest -b izumi-11-ocean --git-lfs --no-clone-bundle
+repo sync
 ```
 
-The OTA and recovery-as-boot image are under `out/target/product/ocean/`.
-The device uses A/B slots. Keep build signing keys outside the checkout.
+The Ocean branch defaults to the Ocean manifest. Sync populates the Motorola device and vendor trees, Fenrir, IzumiSU, and the pinned partner app APKs and JNI libraries. A phone is optional for compiling. On older branches RenderScript uses the ncurses 5 ABI. Debian builders need the amd64 libncurses5 and libtinfo5 runtime packages; install host packages through the operating system.
+
+### Build
+
+```bash
+cd ~/android/lineage
+source build/envsetup.sh
+breakfast ocean
+croot
+brunch ocean
+cd "$OUT"
+```
+
+Use `lunch izumi_ocean-userdebug` for explicit target selection. Plain brunch builds an UNOFFICIAL userdebug package. The resulting Izumi ZIP and recovery-as-boot image (`boot.img`) live in `out/target/product/ocean/`. Re-enter the environment in each fresh shell. Use `repo status` to inspect local edits before syncing updates. Use `repo start <topic> <project-path>` for development and update the relevant revision in `ocean.xml` when promoting a component commit.
 
 ## Ocean release branch
 
@@ -27,7 +36,7 @@ branch retains the historical certificate fingerprints. Back up data
 before migration. No in-place migration has been verified.
 
 The manifest pins Fenrir and Project-Izumi/IzumiSU separately. The driver
-is enabled by default and uses the upstream Manager 33760 certificate.
+is enabled by default and uses the IzumiSU Manager release certificate.
 Global SELinux enforcement remains enabled. The privileged ksu domain
 is permissive. Install only trusted modules. The signed ROM requires
 its own device testing, separate from the candidate 6 boot checkpoint.
@@ -77,7 +86,7 @@ The separate Manager keystore is never used by the ROM signer.
 
 Keep the release keys outside the source tree. The official build requires
 the matching Izumi signing identities. Run these commands from the Android
-root after the sync and app preparation steps above.
+root after the sync above.
 
 ```sh
 export IZUMI_SIGNING_DIR="$HOME/.android-certs/izumi"
@@ -92,7 +101,7 @@ Set TARGET_FILES to the new unsigned ZIP in
 `$OUT/obj/PACKAGING/target_files_intermediates/` and NEW_OUTPUT_DIR to an
 empty directory. Only distribute the signed OTA and matching boot image.
 Back up personal data before switching from a test-key installation. The
-Updater reads `updates/ocean.json`, which is empty until an OTA is offered.
+Updater reads `updates/ocean.json`, on the configured updater feed branch.
 
 ## Branding
 
