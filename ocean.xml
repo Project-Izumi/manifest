@@ -39,7 +39,7 @@
   <extend-project name="Project-Izumi/frameworks_av" path="frameworks/av"
       remote="github" revision="27a2dd90c1b5a0209f3ee4fa53831d3ef4b9e661" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/android_vendor_partner_gms" path="vendor/partner_gms"
-      remote="github" revision="b00bb0a4d64ccf267e9f1b26fb8de5d916683b97" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="7b409d469c51d985b2d0cc9365f6530d9dbde690" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/packages_apps_Settings" path="packages/apps/Settings"
       remote="github" revision="a9e8918706aa5be554c913861417ce0d66e7337a" upstream="refs/heads/izumi-11-ocean" />
   <remove-project name="packages_apps_Updater" />
