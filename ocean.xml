@@ -31,7 +31,7 @@
   <extend-project name="Project-Izumi/build_make" path="build/make"
       remote="github" revision="0752650778b334278e92b05babefcf05e7cb6719" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_izumi" path="vendor/izumi"
-      remote="github" revision="c6f96ae5fb9339157011ad313c836adf2056ba53" upstream="refs/heads/izumi-11-ocean" />
+      remote="github" revision="ea826c1bfea77155598de713e6ed4b44d0a4c09c" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/vendor_kasumi" path="vendor/kasumi"
       remote="github" revision="16e260009cf922c1e35d3c058e2f674072bee598" upstream="refs/heads/izumi-11-ocean" />
   <extend-project name="Project-Izumi/frameworks_base" path="frameworks/base"

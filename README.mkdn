@@ -1,6 +1,6 @@
 # Project Izumi — Android 11
 
-For the Moto G7 Power, see [Ocean build instructions](OCEAN.md) and [ocean.xml](ocean.xml).
+This branch builds the Moto G7 Power (Ocean). Start with the [Ocean build guide](OCEAN.md) for host setup, repo sync, breakfast, lunch, brunch and release signing. The device manifest is [ocean.xml](ocean.xml). The Galaxy S3 information below describes the separate izumi-11 branch.
 
 ## Galaxy S3
 Project Izumi is an independent Lucky Star-themed distribution based on Project

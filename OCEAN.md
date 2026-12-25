@@ -77,31 +77,54 @@ and the Motorola hardware and BSON projects from LineageOS.
 
 ## Signing an official userdebug build
 
-The signing tool checks 27 certificates and 20 APEX payload keys against
-the branch's public pins. The five ROM identities plus com.android.wifi.resources
-and com.android.hotspot2.osulogin are at the key root. The apex subdirectory
-holds one .pk8, .x509.pem and .pem set per entry in tools/ocean/apex-packages.txt,
-with the .apex suffix removed. The presigned CTS shim remains unchanged.
-The separate Manager keystore is never used by the ROM signer.
+Release signing is separate from development builds. Keep the established ROM signing keys outside the checkout. Match the public certificates and APEX keys to the checked-in pins in `tools/ocean/IZUMI-PUBLIC-FINGERPRINTS.txt`. The Manager keystore is independent.
 
-Keep the release keys outside the source tree. The official build requires
-the matching Izumi signing identities. Run these commands from the Android
-root after the sync above.
+From the Android root in a fresh Bash shell, build the official target files and host release tools:
 
-```sh
+```bash
 export IZUMI_SIGNING_DIR="$HOME/.android-certs/izumi"
 export LINEAGE_BUILDTYPE=OFFICIAL
 source build/envsetup.sh
-lunch izumi_ocean-userdebug
-m -j8 target-files-package sign_target_files_apks ota_from_target_files avbtool
-bash .repo/manifests/tools/ocean/sign.sh "$TARGET_FILES" "$NEW_OUTPUT_DIR"
+brunch ocean
 ```
 
-Set TARGET_FILES to the new unsigned ZIP in
-`$OUT/obj/PACKAGING/target_files_intermediates/` and NEW_OUTPUT_DIR to an
-empty directory. Only distribute the signed OTA and matching boot image.
-Back up personal data before switching from a test-key installation. The
-Updater reads `updates/ocean.json`, on the configured updater feed branch.
+Use Android’s host release tools directly for signing. Pick the target-files ZIP from this build and a fresh release directory. The example expects exactly one unsigned ZIP matching the product in the target-files output directory.
+
+```bash
+keys="$IZUMI_SIGNING_DIR"
+host="$ANDROID_HOST_OUT"
+export PATH="$host/bin:$ANDROID_BUILD_TOP/prebuilts/build-tools/path/linux-x86:$PATH"
+unsigned=( "$OUT"/obj/PACKAGING/target_files_intermediates/izumi_ocean-target_files-*.zip )
+release=$(mktemp -d "$HOME/ocean-release.XXXXXX")
+public=$(mktemp -d)
+cp "$keys/releasekey.x509.pem" "$public/releasekey.x509.pem"
+ln -s "$keys/releasekey.pk8" "$public/releasekey.pk8"
+```
+
+Android 11’s ZIP writer adjusts certificate metadata. The temporary public certificate above keeps those changes away from the original. The 20 platform APEXes use separate APK and payload signing keys. Build their releasetools arguments from the checked-in package list:
+
+```bash
+apex_args=()
+while read -r package; do
+    key="$keys/apex/${package%.apex}"
+    apex_args+=( -e "$package=$key" --extra_apex_payload_key "$package=$key.pem" )
+done < .repo/manifests/tools/ocean/apex-packages.txt
+
+version=$(get_build_var LINEAGE_VERSION)
+prefix="$release/Izumi-$version"
+test "${#unsigned[@]}" -eq 1 && test -f "${unsigned[0]}" &&
+"$host/bin/sign_target_files_apks" -o -d "$keys" \
+    -k "build/make/target/product/security/testkey=$public/releasekey" \
+    -k "build/make/target/product/security/devkey=$public/releasekey" \
+    -k "frameworks/base/packages/OsuLogin/certs/com.android.hotspot2.osulogin=$keys/com.android.hotspot2.osulogin" \
+    -k "frameworks/opt/net/wifi/service/resources-certs/com.android.wifi.resources=$keys/com.android.wifi.resources" \
+    "${apex_args[@]}" "${unsigned[0]}" "$prefix-target-files.zip" &&
+"$host/bin/ota_from_target_files" -k "$public/releasekey" "$prefix-target-files.zip" "$prefix.zip" &&
+unzip -p "$prefix-target-files.zip" IMAGES/boot.img > "$prefix-boot.img"
+unlink "$public/releasekey.pk8"
+```
+
+Keep the release ZIP and its matching recovery-as-boot image. The updater feed is managed separately.
 
 ## Branding
 
